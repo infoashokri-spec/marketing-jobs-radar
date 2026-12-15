@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-15T06:29:44+00:00",
+  "generatedAt": "2026-12-15T06:53:00+00:00",
   "sources": {
     "Baaeed": {
-      "ok": false,
-      "checkedAt": "2026-12-15T06:29:44+00:00",
-      "lastSuccess": null
+      "ok": true,
+      "checkedAt": "2026-12-15T06:53:00+00:00",
+      "lastSuccess": "2026-12-15T06:53:00+00:00"
     },
     "Mostaql": {
-      "ok": false,
-      "checkedAt": "2026-12-15T06:29:44+00:00",
-      "lastSuccess": null
+      "ok": true,
+      "checkedAt": "2026-12-15T06:53:00+00:00",
+      "lastSuccess": "2026-12-15T06:53:00+00:00"
     },
     "WWR Marketing": {
       "ok": true,
@@ -39,11 +39,28 @@
     },
     "Mourjan Jeddah": {
       "ok": true,
-      "checkedAt": "2026-12-15T06:12:08+00:00",
-      "lastSuccess": "2026-12-15T06:12:08+00:00"
+      "checkedAt": "2026-12-15T06:53:00+00:00",
+      "lastSuccess": "2026-12-15T06:53:00+00:00"
+    },
+    "Forasna": {
+      "ok": false,
+      "checkedAt": "2026-12-15T06:53:00+00:00",
+      "lastSuccess": null
     }
   },
   "jobs": [
+    {
+      "title": "تصميم فيديو على أدوبي بريمير",
+      "url": "https://mostaql.com/go/1299084",
+      "source": "Mostaql",
+      "published": "2026-12-15T06:39:55+00:00"
+    },
+    {
+      "title": "متجر مستلزمات",
+      "url": "https://mostaql.com/go/1299015",
+      "source": "Mostaql",
+      "published": "2026-12-15T06:37:42+00:00"
+    },
     {
       "title": "Social Media & Community Manager",
       "url": "https://himalayas.app/companies/vvd/jobs/social-media-community-manager",
@@ -75,6 +92,12 @@
       "published": "2026-12-15T03:26:48+00:00"
     },
     {
+      "title": "حملة تسويق متكاملة",
+      "url": "https://mostaql.com/go/1297545",
+      "source": "Mostaql",
+      "published": "2026-12-15T02:02:41+00:00"
+    },
+    {
       "title": "DTC Growth Marketing Specialist | Part-time",
       "url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/04b2eda3-2e8a-4652-ac88-480c47717122",
       "source": "Scale Army",
@@ -87,16 +110,64 @@
       "published": "2026-12-14T23:47:56+00:00"
     },
     {
+      "title": "مطلوب محاسب عن بعد لمتابعة مبيعات متجر",
+      "url": "https://mostaql.com/go/1299076",
+      "source": "Mostaql",
+      "published": "2026-12-14T21:17:08+00:00"
+    },
+    {
+      "title": "خبير تسويق وإبداع لتطوير المنتجات وزيادة المبيعات عبر TikTok",
+      "url": "https://mostaql.com/go/1299059",
+      "source": "Mostaql",
+      "published": "2026-12-14T20:59:49+00:00"
+    },
+    {
+      "title": "تصميم وتطوير موقع تعريفي تفاعلي ثنائي اللغة وتحسين محركات البحث (SEO)",
+      "url": "https://mostaql.com/go/1299073",
+      "source": "Mostaql",
+      "published": "2026-12-14T20:58:49+00:00"
+    },
+    {
       "title": "Digital Marketing & Growth Specialist",
       "url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/89be925e-99df-4623-a079-366eb88d60ca",
       "source": "Scale Army",
       "published": "2026-12-14T20:37:03.831000+00:00"
     },
     {
+      "title": "استشارة في بناء العلامة التجارية واستراتيجية التسويق الرقمي",
+      "url": "https://mostaql.com/go/1299065",
+      "source": "Mostaql",
+      "published": "2026-12-14T20:11:39+00:00"
+    },
+    {
+      "title": "تصميم تغليف وعبوات احترافية لعلامة تجارية لفرش الأسنان (خبرة FMCG)",
+      "url": "https://mostaql.com/go/1299060",
+      "source": "Mostaql",
+      "published": "2026-12-14T20:10:23+00:00"
+    },
+    {
+      "title": "تطوير متجر على منصة سلة وتحسين تجربة الشراء والمحتوى التجاري وSEO",
+      "url": "https://mostaql.com/go/1299049",
+      "source": "Mostaql",
+      "published": "2026-12-14T20:06:11+00:00"
+    },
+    {
       "title": "مسوق ووسيط بالعمولة لجلب عقود تشغيل وصيانة بجدة",
       "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30824948/",
       "source": "Mourjan Jeddah",
       "published": "2026-12-14T19:46:19+00:00"
+    },
+    {
+      "title": "مسوق الكتروني",
+      "url": "https://mostaql.com/go/1299056",
+      "source": "Mostaql",
+      "published": "2026-12-14T19:36:42+00:00"
+    },
+    {
+      "title": "خبير SEO لتحسين ظهور متجر إلكتروني وتصدر نتائج البحث في جوجل",
+      "url": "https://mostaql.com/go/1299050",
+      "source": "Mostaql",
+      "published": "2026-12-14T18:50:04+00:00"
     },
     {
       "title": "مطلوب مسؤول مبيعات وتسويق عقاري بدوام جزئي في جدة – بالعمولة",
@@ -111,10 +182,34 @@
       "published": "2026-12-14T18:20:21+00:00"
     },
     {
+      "title": "تصميم شعار لشركة ذكاء صناعي وأتمتة",
+      "url": "https://mostaql.com/go/1299042",
+      "source": "Mostaql",
+      "published": "2026-12-14T17:21:02+00:00"
+    },
+    {
+      "title": "تصميم فيلا سكنية مودرن (٢–٣ أفكار مبدئية)",
+      "url": "https://mostaql.com/go/1299041",
+      "source": "Mostaql",
+      "published": "2026-12-14T17:20:45+00:00"
+    },
+    {
       "title": "مجتمع تسويق وريادة أعمال في جدة – تبادل أفكار وخبرات",
       "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30751863/",
       "source": "Mourjan Jeddah",
       "published": "2026-12-14T16:27:04+00:00"
+    },
+    {
+      "title": "تصميم داخل وخارجي",
+      "url": "https://mostaql.com/go/1299029",
+      "source": "Mostaql",
+      "published": "2026-12-14T16:07:50+00:00"
+    },
+    {
+      "title": "تصميم حديقة منزلية",
+      "url": "https://mostaql.com/go/1299023",
+      "source": "Mostaql",
+      "published": "2026-12-14T16:01:37+00:00"
     },
     {
       "title": "وظيفة تسويق ميداني للإناث في جدة – ٤ ساعات يوميًا",
@@ -141,10 +236,28 @@
       "published": "2026-12-14T08:38:34+00:00"
     },
     {
+      "title": "Ai Gomaa Group INC : أخصائية سوشيال ميديا وإعلانات ممولة",
+      "url": "https://baaeed.com/remote-jobs/ai24ai-%D8%A3%D8%AE%D8%B5%D8%A7%D8%A6%D9%8A%D8%A9-%D8%B3%D9%88%D8%B4%D9%8A%D8%A7%D9%84-%D9%85%D9%8A%D8%AF%D9%8A%D8%A7-%D9%88%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D8%A7%D8%AA-%D9%85%D9%85%D9%88%D9%84%D8%A9",
+      "source": "Baaeed",
+      "published": "2026-12-14T08:35:42+00:00"
+    },
+    {
+      "title": "Komonoya Store : صانع محتوى",
+      "url": "https://baaeed.com/remote-jobs/komonoyasa-%D8%B5%D8%A7%D9%86%D8%B9-%D9%85%D8%AD%D8%AA%D9%88%D9%89",
+      "source": "Baaeed",
+      "published": "2026-12-14T07:49:55+00:00"
+    },
+    {
       "title": "Elavate: Social Media Manager (Europe)",
       "url": "https://weworkremotely.com/remote-jobs/elavate-social-media-manager-europe",
       "source": "WWR Marketing",
       "published": "2026-12-13T00:20:48+00:00"
+    },
+    {
+      "title": "اكاديميه اتصالاتي : كاتب محتوى ومتخصص إدارة وتطوير قنوات يوتيوب YouTube Content Specialist",
+      "url": "https://baaeed.com/remote-jobs/livemy-communication-%D9%83%D8%A7%D8%AA%D8%A8-%D9%85%D8%AD%D8%AA%D9%88%D9%89-%D9%88%D9%85%D8%AA%D8%AE%D8%B5%D8%B5-%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D9%88%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D9%8A%D9%88%D8%AA%D9%8A%D9%88%D8%A8-youtube-content-specialist",
+      "source": "Baaeed",
+      "published": "2026-12-12T19:46:32+00:00"
     },
     {
       "title": "CircleCI: Head of Brand Marketing",
@@ -375,10 +488,22 @@
       "published": "2026-12-05T14:40:05+00:00"
     },
     {
+      "title": "Usert cards : مدير تسويق لتطبيق إلكتروني",
+      "url": "https://baaeed.com/remote-jobs/user-cards-%D9%85%D8%AF%D9%8A%D8%B1-%D8%AA%D8%B3%D9%88%D9%8A%D9%82-%D9%84%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A",
+      "source": "Baaeed",
+      "published": "2026-12-05T12:02:37+00:00"
+    },
+    {
       "title": "Deepwatch: Senior Product Marketing Consultant - MDR",
       "url": "https://weworkremotely.com/remote-jobs/deepwatch-senior-product-marketing-consultant-mdr",
       "source": "WWR Marketing",
       "published": "2026-12-05T08:20:04+00:00"
+    },
+    {
+      "title": "موقع حكمة لي : صانع محتوى و مدير موقع",
+      "url": "https://baaeed.com/remote-jobs/hikmetli-%D8%B5%D8%A7%D9%86%D8%B9-%D9%85%D8%AD%D8%AA%D9%88%D9%89-%D9%88-%D9%85%D8%AF%D9%8A%D8%B1-%D9%85%D9%88%D9%82%D8%B9",
+      "source": "Baaeed",
+      "published": "2026-12-05T07:27:37+00:00"
     },
     {
       "title": "Descript: Senior Campaign Marketing Manager",
@@ -481,6 +606,12 @@
       "url": "https://weworkremotely.com/remote-jobs/disco-lifecycle-marketing-manager",
       "source": "WWR Marketing",
       "published": "2026-12-02T12:20:17+00:00"
+    },
+    {
+      "title": "موجة - MAWJA : مونتيرة وصانعة محتوى رقمي",
+      "url": "https://baaeed.com/remote-jobs/mawjaacademy-%D9%85%D9%88%D9%86%D8%AA%D9%8A%D8%B1%D8%A9-%D9%88%D8%B5%D8%A7%D9%86%D8%B9%D8%A9-%D9%85%D8%AD%D8%AA%D9%88%D9%89-%D8%B1%D9%82%D9%85%D9%8A",
+      "source": "Baaeed",
+      "published": "2026-12-02T07:34:13+00:00"
     },
     {
       "title": "Pinterest: Sr. Manager, Ads Product Marketing- PerformanceAutomation",
