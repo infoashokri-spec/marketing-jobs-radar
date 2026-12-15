@@ -6,6 +6,8 @@ import html
 import json
 import os
 import re
+import time
+from urllib.error import HTTPError, URLError
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit
@@ -128,14 +130,29 @@ def select(source, rows, now):
     return found
 
 
+def fetch(source):
+    req = Request(source[1], headers={"User-Agent": "PublicMarketingJobsRadar/1.0"})
+    for attempt in range(2):
+        try:
+            with urlopen(req, timeout=18) as response:
+                data = response.read(8_000_001)
+            if len(data) > 8_000_000:
+                raise ValueError("size limit")
+            if not data.strip():
+                raise EOFError("empty response")
+            return read_rows(source[0], data)
+        except HTTPError as exc:
+            if attempt or exc.code not in (502, 503, 504) or exc.headers.get("Retry-After"):
+                raise
+        except (ET.ParseError, EOFError, TimeoutError, URLError, json.JSONDecodeError):
+            if attempt:
+                raise
+        time.sleep(10)
+
+
 def scan(source):
     try:
-        req = Request(source[1], headers={"User-Agent": "PublicMarketingJobsRadar/1.0"})
-        with urlopen(req, timeout=18) as response:
-            data = response.read(8_000_001)
-        if len(data) > 8_000_000:
-            return {}, "size limit"
-        rows = read_rows(source[0], data)
+        rows = fetch(source)
         if not rows:
             return {}, "empty feed or changed format"
         found = select(source, rows, dt.datetime.now(UTC))
@@ -149,13 +166,17 @@ def main():
     lines = ["# فرص التسويق والتصميم", "", "آخر 14 يومًا · راجع قيود البلد وشروط العمل في الإعلان الأصلي.",
              "", "| المصدر | مطابق / مفحوص |", "|---|---|"]
     jobs = {}
-    healthy = 0
+    missing = []
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
         for source, (items, status) in zip(SOURCES, pool.map(scan, SOURCES)):
             lines.append(f"| {source[0]} | {status} |")
             print(source[0], status)
-            healthy += int(status[0].isdigit())
+            if not status[0].isdigit():
+                missing.append(source[0])
+                print(f"::warning::Could not read {source[0]} - review the original source")
             jobs.update(items)
+    if missing:
+        lines.insert(2, "**فحص جزئي** · تعذّرت قراءة " + "، ".join(missing) + ". راجع المصادر يدويًا.\n")
     ranked = sorted(jobs.values(), key=lambda j: (bool(PRIORITY.search(j["title"])), j["published"]), reverse=True)
     lines.extend(["", f"## فرص فريدة حسب الرابط ({len(ranked)})", ""])
     for j in ranked:
@@ -164,7 +185,7 @@ def main():
     Path("jobs.json").write_text(json.dumps(ranked, ensure_ascii=False, indent=2), encoding="utf-8")
     Path(os.environ.get("GITHUB_STEP_SUMMARY", "report.md")).write_text("\n".join(lines)+"\n", encoding="utf-8")
     print("Unique links:", len(ranked))
-    if not healthy:
+    if len(missing) == len(SOURCES):
         raise SystemExit("No readable source")
 
 

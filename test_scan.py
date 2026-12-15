@@ -1,9 +1,28 @@
 import datetime as dt
 import unittest
+from io import BytesIO
+from unittest.mock import patch
+from urllib.error import HTTPError
+from scan import fetch
 from scan import SOURCES, UTC, read_rows, select
 
 
 class TestScan(unittest.TestCase):
+    @patch("scan.time.sleep")
+    def test_empty_feed_is_retried_once(self, wait):
+        xml = b"<rss><channel><item><title>SEO</title></item></channel></rss>"
+        with patch("scan.urlopen", side_effect=[BytesIO(b""), BytesIO(xml)]) as call:
+            self.assertEqual(fetch(SOURCES[0])[0][0], "SEO")
+            self.assertEqual(call.call_count, 2)
+            wait.assert_called_once_with(10)
+
+    def test_access_denied_is_not_retried(self):
+        for code in (403, 429):
+            with patch("scan.urlopen", side_effect=HTTPError("", code, "", {}, None)) as call:
+                with self.assertRaises(HTTPError):
+                    fetch(SOURCES[0])
+                self.assertEqual(call.call_count, 1)
+
     def test_selection(self):
         today = dt.datetime(2026, 1, 20, tzinfo=UTC)
         url = "https://baaeed.com/remote-jobs/marketing"
