@@ -5,9 +5,55 @@ import json
 import os
 from pathlib import Path
 
-from scan import SOURCES, UTC, date_of, scan, select
+from html.parser import HTMLParser
+from urllib.parse import quote
+from urllib.request import Request, urlopen
+from scan import SOURCES as BASE, UTC, date_of, scan as original_scan, select
 
-MINUTES = {"Baaeed": 15, "Mostaql": 15, "Mourjan Jeddah": 30,
+SOURCES = [*BASE, ("Forasna", "https://forasna.com/a/" + quote("وظائف-تسويق-الكتروني-في-مصر"),
+                  "forasna.com", "/job/")]
+
+
+class EgyptJobs(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.rows = []
+        self.heading = False
+        self.card = None
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if tag == "h2":
+            self.heading = "job-title" in (a.get("class") or "").split()
+            self.card = None
+        if tag == "a" and self.heading and a.get("title") and a.get("href"):
+            self.card = a["title"], a["href"]
+        if self.card and tag == "time" and a.get("datetime"):
+            self.rows.append((*self.card, a["datetime"]))
+            self.card = None
+
+    def handle_endtag(self, tag):
+        if tag == "h2":
+            self.heading = False
+
+
+def scan(source):
+    if source[0] != "Forasna":
+        return original_scan(source)
+    try:
+        req = Request(source[1], headers={"User-Agent": "PublicMarketingJobsRadar/1.0"})
+        with urlopen(req, timeout=12) as resp:
+            parser = EgyptJobs()
+            parser.feed(resp.read(2000000).decode("utf8", "replace"))
+        if not parser.rows:
+            return {}, "page needs manual review"
+        matches = select(source, parser.rows, dt.datetime.now(UTC))
+        return matches, f"{len(matches)} / {len(parser.rows)}"
+    except Exception as err:
+        return {}, f"unavailable ({type(err).__name__} {getattr(err, 'code', '')})"
+
+
+MINUTES = {"Forasna": 180, "Baaeed": 15, "Mostaql": 15, "Mourjan Jeddah": 30,
            "WWR Marketing": 60, "WWR Design": 60, "Scale Army": 120,
            "Remotive": 360, "Himalayas": 1440}
 
