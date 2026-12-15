@@ -1,0 +1,8 @@
+*
+!.gitignore
+!README.md
+!scan.py
+!test_scan.py
+!.github/
+!.github/workflows/
+!.github/workflows/scan.yml
