@@ -3,12 +3,12 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['scan.py', 'test_scan.py', '.github/workflows/scan.yml']
+    paths: ['scan.py', 'test_scan.py', 'snapshot.py', '.github/workflows/scan.yml']
   schedule:
-    - cron: '17 0,6,12,18 * * *'
+    - cron: '7,22,37,52 * * * *'
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: marketing-jobs
@@ -16,16 +16,30 @@ concurrency:
 
 jobs:
   scan:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v6
-        with:
-          persist-credentials: false
       - run: python3 -m unittest -v
-      - run: python3 scan.py
-      - uses: actions/upload-artifact@v7
-        with:
-          name: marketing-jobs
-          path: jobs.json
-          retention-days: 1
+      - name: Read prior public results
+        run: |
+          if git ls-remote --exit-code --heads origin feed; then
+            git fetch --depth=1 origin refs/heads/feed:refs/remotes/origin/feed
+            git show origin/feed:jobs.json > previous.json
+          else
+            test "$?" = 2
+          fi
+      - run: python3 snapshot.py
+      - name: Publish only the public job feed
+        run: |
+          mv jobs.json "$RUNNER_TEMP/jobs.json"
+          if git rev-parse --verify --quiet origin/feed; then
+            git switch --detach origin/feed
+          else
+            git switch --orphan feed
+          fi
+          cp "$RUNNER_TEMP/jobs.json" jobs.json
+          git add -f -- jobs.json
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Refresh public listings"
+          git push origin HEAD:refs/heads/feed
