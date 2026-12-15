@@ -1,0 +1,31 @@
+name: Marketing jobs
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scan.py', 'test_scan.py', '.github/workflows/scan.yml']
+  schedule:
+    - cron: '17 0,6,12,18 * * *'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: marketing-jobs
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest -v
+      - run: python3 scan.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: marketing-jobs
+          path: jobs.json
+          retention-days: 1
