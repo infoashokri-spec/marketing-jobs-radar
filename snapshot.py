@@ -1,0 +1,55 @@
+"""Refresh only due sources and publish a small, public-only snapshot."""
+import concurrent.futures
+import datetime as dt
+import json
+import os
+from pathlib import Path
+
+from scan import SOURCES, UTC, date_of, scan, select
+
+MINUTES = {"Baaeed": 15, "Mostaql": 15, "Mourjan Jeddah": 30,
+           "WWR Marketing": 60, "WWR Design": 60, "Scale Army": 120,
+           "Remotive": 360, "Himalayas": 1440}
+
+
+def build(previous, now, reader=scan):
+    previous_sources = previous.get("sources", {})
+    def due(source):
+        last = date_of(previous_sources.get(source[0], {}).get("checkedAt", ""))
+        return not last or now >= last + dt.timedelta(minutes=MINUTES[source[0]])
+    pending = [s for s in SOURCES if due(s)]
+    with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+        updates = dict(zip([s[0] for s in pending], pool.map(reader, pending)))
+    jobs, states = {}, {}
+    for source in SOURCES:
+        name = source[0]
+        old = previous_sources.get(name, {})
+        items = select(source, [(j["title"], j["url"], j["published"])
+                                for j in previous.get("jobs", []) if j["source"] == name], now)
+        if name in updates:
+            new, status = updates[name]
+            ok = status[0].isdigit()
+            states[name] = dict(ok=ok, checkedAt=now.isoformat(),
+                                lastSuccess=now.isoformat() if ok else old.get("lastSuccess"))
+            if ok:
+                items.update(new)
+            else:
+                print(f"::warning::{name} - {status}")
+        else:
+            states[name] = old
+        jobs.update(items)
+    return dict(version=1, generatedAt=now.isoformat(), sources=states,
+                jobs=sorted(jobs.values(), key=lambda j: j["published"], reverse=True)[:1500])
+
+
+if __name__ == "__main__":
+    path = Path("previous.json")
+    prior = json.loads(path.read_text(encoding="utf-8")) if path.is_file() else {}
+    feed = build(prior, dt.datetime.now(UTC).replace(microsecond=0))
+    Path("jobs.json").write_text(json.dumps(feed, ensure_ascii=False, indent=2), encoding="utf-8")
+    lines = ["# فرص التسويق والتصميم", "", "| المصدر | آخر محاولة | الحالة |", "|---|---|---|"]
+    for name, state in feed["sources"].items():
+        label = "متاح" if state["ok"] else "تعذّر التحديث"
+        lines.append(f'| {name} | {state["checkedAt"][:16]} UTC | {label} |')
+    lines.append(f'\nإجمالي الروابط الفريدة خلال آخر 14 يومًا · {len(feed["jobs"])}')
+    Path(os.environ.get("GITHUB_STEP_SUMMARY", "report.md")).write_text("\n".join(lines)+"\n", encoding="utf-8")
