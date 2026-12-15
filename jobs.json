@@ -1,0 +1,516 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-15T06:12:08+00:00",
+  "sources": {
+    "Baaeed": {
+      "ok": false,
+      "checkedAt": "2026-12-15T06:12:08+00:00",
+      "lastSuccess": null
+    },
+    "Mostaql": {
+      "ok": false,
+      "checkedAt": "2026-12-15T06:12:08+00:00",
+      "lastSuccess": null
+    },
+    "WWR Marketing": {
+      "ok": true,
+      "checkedAt": "2026-12-15T06:12:08+00:00",
+      "lastSuccess": "2026-12-15T06:12:08+00:00"
+    },
+    "WWR Design": {
+      "ok": true,
+      "checkedAt": "2026-12-15T06:12:08+00:00",
+      "lastSuccess": "2026-12-15T06:12:08+00:00"
+    },
+    "Himalayas": {
+      "ok": true,
+      "checkedAt": "2026-12-15T06:12:08+00:00",
+      "lastSuccess": "2026-12-15T06:12:08+00:00"
+    },
+    "Remotive": {
+      "ok": true,
+      "checkedAt": "2026-12-15T06:12:08+00:00",
+      "lastSuccess": "2026-12-15T06:12:08+00:00"
+    },
+    "Scale Army": {
+      "ok": true,
+      "checkedAt": "2026-12-15T06:12:08+00:00",
+      "lastSuccess": "2026-12-15T06:12:08+00:00"
+    },
+    "Mourjan Jeddah": {
+      "ok": true,
+      "checkedAt": "2026-12-15T06:12:08+00:00",
+      "lastSuccess": "2026-12-15T06:12:08+00:00"
+    }
+  },
+  "jobs": [
+    {
+      "title": "Social Media & Community Manager",
+      "url": "https://himalayas.app/companies/vvd/jobs/social-media-community-manager",
+      "source": "Himalayas",
+      "published": "2026-12-15T04:41:02+00:00"
+    },
+    {
+      "title": "Specialist, Marketing Operations (Remote location, US)",
+      "url": "https://himalayas.app/companies/columbus-mckinnon/jobs/specialist-marketing-operations-remote-location-us",
+      "source": "Himalayas",
+      "published": "2026-12-15T04:35:52+00:00"
+    },
+    {
+      "title": "Graphic Designer",
+      "url": "https://himalayas.app/companies/majjara/jobs/graphic-designer",
+      "source": "Himalayas",
+      "published": "2026-12-15T03:56:57+00:00"
+    },
+    {
+      "title": "Social Media Producer",
+      "url": "https://himalayas.app/companies/weareamplify/jobs/social-media-producer-9969312855",
+      "source": "Himalayas",
+      "published": "2026-12-15T03:43:39+00:00"
+    },
+    {
+      "title": "Especialista em Marketing Procurement e Strategic Sourcing",
+      "url": "https://himalayas.app/companies/aurengrowth/jobs/especialista-em-marketing-procurement-e-strategic-sourcing",
+      "source": "Himalayas",
+      "published": "2026-12-15T03:26:48+00:00"
+    },
+    {
+      "title": "DTC Growth Marketing Specialist | Part-time",
+      "url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/04b2eda3-2e8a-4652-ac88-480c47717122",
+      "source": "Scale Army",
+      "published": "2026-12-15T00:08:41.427000+00:00"
+    },
+    {
+      "title": "مسوق عقاري في الطائف – راتب 2000 ريال وسكن وسيارة",
+      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30825693/",
+      "source": "Mourjan Jeddah",
+      "published": "2026-12-14T23:47:56+00:00"
+    },
+    {
+      "title": "Digital Marketing & Growth Specialist",
+      "url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/89be925e-99df-4623-a079-366eb88d60ca",
+      "source": "Scale Army",
+      "published": "2026-12-14T20:37:03.831000+00:00"
+    },
+    {
+      "title": "مسوق ووسيط بالعمولة لجلب عقود تشغيل وصيانة بجدة",
+      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30824948/",
+      "source": "Mourjan Jeddah",
+      "published": "2026-12-14T19:46:19+00:00"
+    },
+    {
+      "title": "مطلوب مسؤول مبيعات وتسويق عقاري بدوام جزئي في جدة – بالعمولة",
+      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30450230/",
+      "source": "Mourjan Jeddah",
+      "published": "2026-12-14T18:39:03+00:00"
+    },
+    {
+      "title": "ProperExpression: Senior SEO Strategist",
+      "url": "https://weworkremotely.com/remote-jobs/properexpression-senior-seo-strategist",
+      "source": "WWR Marketing",
+      "published": "2026-12-14T18:20:21+00:00"
+    },
+    {
+      "title": "مجتمع تسويق وريادة أعمال في جدة – تبادل أفكار وخبرات",
+      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30751863/",
+      "source": "Mourjan Jeddah",
+      "published": "2026-12-14T16:27:04+00:00"
+    },
+    {
+      "title": "وظيفة تسويق ميداني للإناث في جدة – ٤ ساعات يوميًا",
+      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30808676/",
+      "source": "Mourjan Jeddah",
+      "published": "2026-12-14T12:33:11+00:00"
+    },
+    {
+      "title": "مدير تسويق ومبيعات في إدارة المرافق والخدمات المساندة – السعودية",
+      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30821950/",
+      "source": "Mourjan Jeddah",
+      "published": "2026-12-14T11:09:36+00:00"
+    },
+    {
+      "title": "أخصائي خدمات حكومية إلكترونية وتسويق في جدة – الحمرا",
+      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/27917345/",
+      "source": "Mourjan Jeddah",
+      "published": "2026-12-14T11:06:43+00:00"
+    },
+    {
+      "title": "مسوقين عقاريين بجدة حي السلامة – دوام كامل وعمولات عالية",
+      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30742118/",
+      "source": "Mourjan Jeddah",
+      "published": "2026-12-14T08:38:34+00:00"
+    },
+    {
+      "title": "Elavate: Social Media Manager (Europe)",
+      "url": "https://weworkremotely.com/remote-jobs/elavate-social-media-manager-europe",
+      "source": "WWR Marketing",
+      "published": "2026-12-13T00:20:48+00:00"
+    },
+    {
+      "title": "CircleCI: Head of Brand Marketing",
+      "url": "https://weworkremotely.com/remote-jobs/circleci-head-of-brand-marketing",
+      "source": "WWR Marketing",
+      "published": "2026-12-12T18:33:07+00:00"
+    },
+    {
+      "title": "AI Content Creator & Production Specialist",
+      "url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/77a752f2-5cc9-4a0d-aa4f-b2d98872e535",
+      "source": "Scale Army",
+      "published": "2026-12-11T20:44:54.006000+00:00"
+    },
+    {
+      "title": "VergeSense: Senior Content Marketing Manager",
+      "url": "https://weworkremotely.com/remote-jobs/vergesense-senior-content-marketing-manager",
+      "source": "WWR Marketing",
+      "published": "2026-12-11T18:40:16+00:00"
+    },
+    {
+      "title": "Upgrade: Partner Marketing Manager",
+      "url": "https://weworkremotely.com/remote-jobs/upgrade-partner-marketing-manager",
+      "source": "WWR Marketing",
+      "published": "2026-12-11T18:31:59+00:00"
+    },
+    {
+      "title": "Influencer Marketing Specialist",
+      "url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/c18a6403-54ab-42d3-b403-65a5614578be",
+      "source": "Scale Army",
+      "published": "2026-12-11T17:55:50.870000+00:00"
+    },
+    {
+      "title": "Content & Social Media Manager",
+      "url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/dd9b7ae3-4187-476b-aae5-517ca2df5515",
+      "source": "Scale Army",
+      "published": "2026-12-11T16:59:34.054000+00:00"
+    },
+    {
+      "title": "SentiLink: Account Executive, E-Commerce",
+      "url": "https://weworkremotely.com/remote-jobs/sentilink-account-executive-e-commerce",
+      "source": "WWR Marketing",
+      "published": "2026-12-10T22:20:19+00:00"
+    },
+    {
+      "title": "LiveKit: Customer Marketing Lead",
+      "url": "https://weworkremotely.com/remote-jobs/livekit-customer-marketing-lead",
+      "source": "WWR Marketing",
+      "published": "2026-12-10T21:20:19+00:00"
+    },
+    {
+      "title": "SEO / AEO Specialist",
+      "url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/b79ade4d-3db9-4b35-ba61-d5b6e24a1f70",
+      "source": "Scale Army",
+      "published": "2026-12-10T20:09:06.285000+00:00"
+    },
+    {
+      "title": "Social Media & Video Content Manager",
+      "url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/8e13356b-3318-463b-afc5-08c875abce04",
+      "source": "Scale Army",
+      "published": "2026-12-10T19:26:09.669000+00:00"
+    },
+    {
+      "title": "Descript: Director, Revenue Marketing",
+      "url": "https://weworkremotely.com/remote-jobs/descript-director-revenue-marketing",
+      "source": "WWR Marketing",
+      "published": "2026-12-10T18:34:34+00:00"
+    },
+    {
+      "title": "TransPerfect: SEO Specialist",
+      "url": "https://weworkremotely.com/remote-jobs/transperfect-seo-specialist",
+      "source": "WWR Marketing",
+      "published": "2026-12-10T12:40:23+00:00"
+    },
+    {
+      "title": "Workfuel: Digital Marketing Client Account Manager (Remote)",
+      "url": "https://weworkremotely.com/remote-jobs/workfuel-digital-marketing-client-account-manager-remote",
+      "source": "WWR Marketing",
+      "published": "2026-12-09T22:04:53+00:00"
+    },
+    {
+      "title": "Connection Inc.: Media Buyer - AI Experience (Remote)",
+      "url": "https://weworkremotely.com/remote-jobs/connection-inc-media-buyer-ai-experience-remote",
+      "source": "WWR Marketing",
+      "published": "2026-12-09T22:04:44+00:00"
+    },
+    {
+      "title": "FIVE RINGS FINANCIAL: Sales & Marketing Representative - Financial Services - Mentorship",
+      "url": "https://weworkremotely.com/remote-jobs/five-rings-financial-sales-marketing-representative-financial-services-mentorship",
+      "source": "WWR Marketing",
+      "published": "2026-12-09T21:39:36+00:00"
+    },
+    {
+      "title": "Reddit: Senior Manager, Growth Marketing Strategy & Analytics",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-manager-growth-marketing-strategy-analytics",
+      "source": "WWR Marketing",
+      "published": "2026-12-09T18:34:22+00:00"
+    },
+    {
+      "title": "Stripe: Platform Partner Marketing Manager",
+      "url": "https://weworkremotely.com/remote-jobs/stripe-platform-partner-marketing-manager",
+      "source": "WWR Marketing",
+      "published": "2026-12-09T18:32:26+00:00"
+    },
+    {
+      "title": "GitLab: Executive Assistant, Marketing",
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-executive-assistant-marketing",
+      "source": "WWR Marketing",
+      "published": "2026-12-09T18:32:22+00:00"
+    },
+    {
+      "title": "Keeper Security: Senior SEO/GEO Specialist",
+      "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-seo-geo-specialist",
+      "source": "WWR Marketing",
+      "published": "2026-12-09T18:32:13+00:00"
+    },
+    {
+      "title": "Bybit: Social Media Intern",
+      "url": "https://weworkremotely.com/remote-jobs/bybit-social-media-intern",
+      "source": "WWR Marketing",
+      "published": "2026-12-09T18:30:54+00:00"
+    },
+    {
+      "title": "DigitalOcean: Director of Product Marketing",
+      "url": "https://weworkremotely.com/remote-jobs/digitalocean-director-of-product-marketing",
+      "source": "WWR Marketing",
+      "published": "2026-12-09T08:00:22+00:00"
+    },
+    {
+      "title": "Dropbox: Senior Field Event Marketing Manager",
+      "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-field-event-marketing-manager-1",
+      "source": "WWR Marketing",
+      "published": "2026-12-09T06:02:50+00:00"
+    },
+    {
+      "title": "Dropbox: Senior Field Event Marketing Manager",
+      "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-field-event-marketing-manager",
+      "source": "WWR Marketing",
+      "published": "2026-12-09T06:02:41+00:00"
+    },
+    {
+      "title": "Kit: Brand Marketing Manager",
+      "url": "https://weworkremotely.com/remote-jobs/kit-brand-marketing-manager",
+      "source": "WWR Marketing",
+      "published": "2026-12-08T21:00:21+00:00"
+    },
+    {
+      "title": "Pinterest: Staff Motion Designer, Design Innovation",
+      "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-motion-designer-design-innovation",
+      "source": "WWR Design",
+      "published": "2026-12-08T18:30:46+00:00"
+    },
+    {
+      "title": "CVEDIA: Marketing Manager - Remote - Full Time",
+      "url": "https://weworkremotely.com/remote-jobs/cvedia-marketing-manager-remote-full-time",
+      "source": "WWR Marketing",
+      "published": "2026-12-08T15:04:22+00:00"
+    },
+    {
+      "title": "OKX: Sr. Product Marketing Manager, LATAM",
+      "url": "https://weworkremotely.com/remote-jobs/okx-sr-product-marketing-manager-latam",
+      "source": "WWR Marketing",
+      "published": "2026-12-08T06:02:57+00:00"
+    },
+    {
+      "title": "Juniper Square: Senior Product Marketing Manager, Real Assets",
+      "url": "https://weworkremotely.com/remote-jobs/juniper-square-senior-product-marketing-manager-real-assets",
+      "source": "WWR Marketing",
+      "published": "2026-12-07T23:20:08+00:00"
+    },
+    {
+      "title": "Pulse iD: Regional Marketing Communications Manager - APAC",
+      "url": "https://weworkremotely.com/remote-jobs/pulse-id-regional-marketing-communications-manager-apac",
+      "source": "WWR Marketing",
+      "published": "2026-12-07T20:40:08+00:00"
+    },
+    {
+      "title": "Shopify Merchandising Specialist (E-Commerce)",
+      "url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/f43c4711-e7ec-4fd4-8416-8cc298748259",
+      "source": "Scale Army",
+      "published": "2026-12-07T20:27:14.279000+00:00"
+    },
+    {
+      "title": "Pulse iD: APAC Lead Generation Manager – E-commerce & Digital Platforms",
+      "url": "https://weworkremotely.com/remote-jobs/pulse-id-apac-lead-generation-manager-e-commerce-digital-platforms",
+      "source": "WWR Marketing",
+      "published": "2026-12-07T20:20:08+00:00"
+    },
+    {
+      "title": "Grafana Labs: Regional Marketing Associate | East or Central US | Remote",
+      "url": "https://weworkremotely.com/remote-jobs/grafana-labs-regional-marketing-associate-east-or-central-us-remote",
+      "source": "WWR Marketing",
+      "published": "2026-12-07T18:32:49+00:00"
+    },
+    {
+      "title": "Marketing Operations & Automation Specialist",
+      "url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/c68d590f-4797-4a5f-8a54-4aa0eef76bcf",
+      "source": "Scale Army",
+      "published": "2026-12-07T17:27:23.413000+00:00"
+    },
+    {
+      "title": "Lunavia: AI Drama Video Editor - $2.5K–$3K/mo Base + % of Ad Spend + Uncapped Bonuses (Full-Time, Remote)",
+      "url": "https://weworkremotely.com/remote-jobs/lunavia-ai-drama-video-editor-2-5k-3k-mo-base-of-ad-spend-uncapped",
+      "source": "WWR Marketing",
+      "published": "2026-12-07T14:11:25+00:00"
+    },
+    {
+      "title": "Coinbase: Product Marketing Manager - EMEA",
+      "url": "https://weworkremotely.com/remote-jobs/coinbase-product-marketing-manager-emea",
+      "source": "WWR Marketing",
+      "published": "2026-12-07T06:01:44+00:00"
+    },
+    {
+      "title": "Stripe: Marketing Technology Program Manager",
+      "url": "https://weworkremotely.com/remote-jobs/stripe-marketing-technology-program-manager",
+      "source": "WWR Marketing",
+      "published": "2026-12-06T18:33:13+00:00"
+    },
+    {
+      "title": "Mercury: Senior Product Marketing Manager - Lending",
+      "url": "https://weworkremotely.com/remote-jobs/mercury-senior-product-marketing-manager-lending",
+      "source": "WWR Marketing",
+      "published": "2026-12-05T18:33:54+00:00"
+    },
+    {
+      "title": "Silverback Strategies: SEO Team Lead",
+      "url": "https://weworkremotely.com/remote-jobs/silverback-strategies-seo-team-lead",
+      "source": "WWR Marketing",
+      "published": "2026-12-05T14:40:05+00:00"
+    },
+    {
+      "title": "Deepwatch: Senior Product Marketing Consultant - MDR",
+      "url": "https://weworkremotely.com/remote-jobs/deepwatch-senior-product-marketing-consultant-mdr",
+      "source": "WWR Marketing",
+      "published": "2026-12-05T08:20:04+00:00"
+    },
+    {
+      "title": "Descript: Senior Campaign Marketing Manager",
+      "url": "https://weworkremotely.com/remote-jobs/descript-senior-campaign-marketing-manager",
+      "source": "WWR Marketing",
+      "published": "2026-12-04T18:32:18+00:00"
+    },
+    {
+      "title": "Plan Left: Senior Ads & SEO Manager (Full-Time, Remote)",
+      "url": "https://weworkremotely.com/remote-jobs/plan-left-senior-ads-seo-manager-full-time-remote",
+      "source": "WWR Marketing",
+      "published": "2026-12-03T21:00:06+00:00"
+    },
+    {
+      "title": "OKX: Social & Motion Brand Designer",
+      "url": "https://weworkremotely.com/remote-jobs/okx-social-motion-brand-designer",
+      "source": "WWR Design",
+      "published": "2026-12-03T18:32:18+00:00"
+    },
+    {
+      "title": "OKX: Global Social Media Lead",
+      "url": "https://weworkremotely.com/remote-jobs/okx-global-social-media-lead",
+      "source": "WWR Marketing",
+      "published": "2026-12-03T18:32:08+00:00"
+    },
+    {
+      "title": "Provision Living: Marketing Intern: PT, 15–20 Hours/Week",
+      "url": "https://weworkremotely.com/remote-jobs/provision-living-marketing-intern-pt-15-20-hours-week",
+      "source": "WWR Marketing",
+      "published": "2026-12-03T08:20:18+00:00"
+    },
+    {
+      "title": "Dropbox: Developer Marketing Manager, Campaigns & Ecosystem",
+      "url": "https://weworkremotely.com/remote-jobs/dropbox-developer-marketing-manager-campaigns-ecosystem",
+      "source": "WWR Marketing",
+      "published": "2026-12-03T06:04:40+00:00"
+    },
+    {
+      "title": "Coinbase: Marketing Insights Analyst, Growth Marketing",
+      "url": "https://weworkremotely.com/remote-jobs/coinbase-marketing-insights-analyst-growth-marketing",
+      "source": "WWR Marketing",
+      "published": "2026-12-03T06:01:47+00:00"
+    },
+    {
+      "title": "Freelance Copywriter",
+      "url": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306",
+      "source": "Remotive",
+      "published": "2026-12-02T20:02:27+00:00"
+    },
+    {
+      "title": "Global Influencer & Creator Marketing Coordinator",
+      "url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/e03b8ae3-251a-46bf-a813-4eb46472b09f",
+      "source": "Scale Army",
+      "published": "2026-12-02T18:47:12.317000+00:00"
+    },
+    {
+      "title": "Dropbox: Product Marketing Manager, Dropbox Platform",
+      "url": "https://weworkremotely.com/remote-jobs/dropbox-product-marketing-manager-dropbox-platform",
+      "source": "WWR Marketing",
+      "published": "2026-12-02T18:32:55+00:00"
+    },
+    {
+      "title": "Dropbox: Product Marketing Manager, DBX Platforms",
+      "url": "https://weworkremotely.com/remote-jobs/dropbox-product-marketing-manager-dbx-platforms",
+      "source": "WWR Marketing",
+      "published": "2026-12-02T18:32:55+00:00"
+    },
+    {
+      "title": "Tines: Sr. Field Marketing Manager - West",
+      "url": "https://weworkremotely.com/remote-jobs/tines-sr-field-marketing-manager-west",
+      "source": "WWR Marketing",
+      "published": "2026-12-02T18:31:22+00:00"
+    },
+    {
+      "title": "Marketing Generalist (Luxury Brands/Goods)",
+      "url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/b6674144-583e-4d2c-ab06-751053585933",
+      "source": "Scale Army",
+      "published": "2026-12-02T17:01:14.214000+00:00"
+    },
+    {
+      "title": "E-commerce Growth Marketer",
+      "url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/036ff701-e3e6-41d2-bd6d-75352823a80e",
+      "source": "Scale Army",
+      "published": "2026-12-02T15:32:51.616000+00:00"
+    },
+    {
+      "title": "B2B Growth Marketing Specialist | Part-time",
+      "url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/f06afe7d-e71a-4d0b-98a5-bc3e633dc5e2",
+      "source": "Scale Army",
+      "published": "2026-12-02T15:15:51.872000+00:00"
+    },
+    {
+      "title": "E-commerce Marketing & Design Specialist",
+      "url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/a0b94fea-1231-4838-aecf-06341412dbb0",
+      "source": "Scale Army",
+      "published": "2026-12-02T15:03:14.182000+00:00"
+    },
+    {
+      "title": "DISCO: Lifecycle Marketing Manager",
+      "url": "https://weworkremotely.com/remote-jobs/disco-lifecycle-marketing-manager",
+      "source": "WWR Marketing",
+      "published": "2026-12-02T12:20:17+00:00"
+    },
+    {
+      "title": "Pinterest: Sr. Manager, Ads Product Marketing- PerformanceAutomation",
+      "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-manager-ads-product-marketing-performanceautomation",
+      "source": "WWR Marketing",
+      "published": "2026-12-02T06:03:51+00:00"
+    },
+    {
+      "title": "Reddit: Principal UX Engineer, Ads",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-principal-ux-engineer-ads",
+      "source": "WWR Design",
+      "published": "2026-12-02T06:03:48+00:00"
+    },
+    {
+      "title": "Veta Virtual: Digital Marketing Specialist",
+      "url": "https://weworkremotely.com/remote-jobs/veta-virtual-digital-marketing-specialist",
+      "source": "WWR Marketing",
+      "published": "2026-12-02T04:20:48+00:00"
+    },
+    {
+      "title": "EULER: Founding Product Marketing Manager",
+      "url": "https://weworkremotely.com/remote-jobs/euler-founding-product-marketing-manager",
+      "source": "WWR Marketing",
+      "published": "2026-12-02T03:20:48+00:00"
+    },
+    {
+      "title": "Forward Push Law Firm Marketing: Video Editor (Full Time, Remote)",
+      "url": "https://weworkremotely.com/remote-jobs/forward-push-law-firm-marketing-video-editor-full-time-remote-1",
+      "source": "WWR Marketing",
+      "published": "2026-12-01T17:44:01+00:00"
+    }
+  ]
+}
