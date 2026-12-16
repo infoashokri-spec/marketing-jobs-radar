@@ -1,54 +1,78 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T02:28:10+00:00",
+  "generatedAt": "2026-12-16T13:42:23+00:00",
   "sources": {
     "Baaeed": {
       "ok": false,
-      "checkedAt": "2026-12-16T02:28:10+00:00",
+      "checkedAt": "2026-12-16T13:42:23+00:00",
       "lastSuccess": "2026-12-15T06:53:00+00:00"
     },
     "Mostaql": {
       "ok": false,
-      "checkedAt": "2026-12-16T02:28:10+00:00",
+      "checkedAt": "2026-12-16T13:42:23+00:00",
       "lastSuccess": "2026-12-15T06:53:00+00:00"
     },
     "WWR Marketing": {
       "ok": true,
-      "checkedAt": "2026-12-16T02:28:10+00:00",
-      "lastSuccess": "2026-12-16T02:28:10+00:00"
+      "checkedAt": "2026-12-16T13:42:23+00:00",
+      "lastSuccess": "2026-12-16T13:42:23+00:00"
     },
     "WWR Design": {
       "ok": true,
-      "checkedAt": "2026-12-16T02:28:10+00:00",
-      "lastSuccess": "2026-12-16T02:28:10+00:00"
+      "checkedAt": "2026-12-16T13:42:23+00:00",
+      "lastSuccess": "2026-12-16T13:42:23+00:00"
     },
     "Himalayas": {
       "ok": true,
-      "checkedAt": "2026-12-15T06:12:08+00:00",
-      "lastSuccess": "2026-12-15T06:12:08+00:00"
+      "checkedAt": "2026-12-16T13:42:23+00:00",
+      "lastSuccess": "2026-12-16T13:42:23+00:00"
     },
     "Remotive": {
       "ok": true,
-      "checkedAt": "2026-12-16T02:28:10+00:00",
-      "lastSuccess": "2026-12-16T02:28:10+00:00"
+      "checkedAt": "2026-12-16T13:42:23+00:00",
+      "lastSuccess": "2026-12-16T13:42:23+00:00"
     },
     "Scale Army": {
       "ok": true,
-      "checkedAt": "2026-12-16T02:28:10+00:00",
-      "lastSuccess": "2026-12-16T02:28:10+00:00"
+      "checkedAt": "2026-12-16T13:42:23+00:00",
+      "lastSuccess": "2026-12-16T13:42:23+00:00"
     },
     "Mourjan Jeddah": {
       "ok": true,
-      "checkedAt": "2026-12-16T02:28:10+00:00",
-      "lastSuccess": "2026-12-16T02:28:10+00:00"
+      "checkedAt": "2026-12-16T13:42:23+00:00",
+      "lastSuccess": "2026-12-16T13:42:23+00:00"
     },
     "Forasna": {
       "ok": false,
-      "checkedAt": "2026-12-16T02:28:10+00:00",
+      "checkedAt": "2026-12-16T13:42:23+00:00",
       "lastSuccess": null
     }
   },
   "jobs": [
+    {
+      "title": "مسوقة لمعرض مستلزمات النوم في جدة سوبر دوم لمدة 3 أيام",
+      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30835367/",
+      "source": "Mourjan Jeddah",
+      "published": "2026-12-16T12:09:29+00:00"
+    },
+    {
+      "title": "مبيعات وتسويق بشركة دعاية وإعلان بجدة – خبرة وكفاءة وللبنات فقط",
+      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30834774/",
+      "source": "Mourjan Jeddah",
+      "published": "2026-12-16T10:45:15+00:00"
+    },
+    {
+      "title": "وظيفة مسوقة عبر الهاتف لشركة إيطالية في جدة",
+      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30646235/",
+      "source": "Mourjan Jeddah",
+      "published": "2026-12-16T08:07:08+00:00"
+    },
+    {
+      "title": "مسوقين ووسطاء عقاريين بالرياض – عمل بنظام العمولة",
+      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30201129/",
+      "source": "Mourjan Jeddah",
+      "published": "2026-12-16T07:16:09+00:00"
+    },
     {
       "title": "E-commerce Operations Coordinator",
       "url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/18d1a600-e002-4684-8d61-f185017f4fae",
@@ -630,42 +654,6 @@
       "url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/a0b94fea-1231-4838-aecf-06341412dbb0",
       "source": "Scale Army",
       "published": "2026-12-02T15:03:14.182000+00:00"
-    },
-    {
-      "title": "DISCO: Lifecycle Marketing Manager",
-      "url": "https://weworkremotely.com/remote-jobs/disco-lifecycle-marketing-manager",
-      "source": "WWR Marketing",
-      "published": "2026-12-02T12:20:17+00:00"
-    },
-    {
-      "title": "موجة - MAWJA : مونتيرة وصانعة محتوى رقمي",
-      "url": "https://baaeed.com/remote-jobs/mawjaacademy-%D9%85%D9%88%D9%86%D8%AA%D9%8A%D8%B1%D8%A9-%D9%88%D8%B5%D8%A7%D9%86%D8%B9%D8%A9-%D9%85%D8%AD%D8%AA%D9%88%D9%89-%D8%B1%D9%82%D9%85%D9%8A",
-      "source": "Baaeed",
-      "published": "2026-12-02T07:34:13+00:00"
-    },
-    {
-      "title": "Pinterest: Sr. Manager, Ads Product Marketing- PerformanceAutomation",
-      "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-manager-ads-product-marketing-performanceautomation",
-      "source": "WWR Marketing",
-      "published": "2026-12-02T06:03:51+00:00"
-    },
-    {
-      "title": "Reddit: Principal UX Engineer, Ads",
-      "url": "https://weworkremotely.com/remote-jobs/reddit-principal-ux-engineer-ads",
-      "source": "WWR Design",
-      "published": "2026-12-02T06:03:48+00:00"
-    },
-    {
-      "title": "Veta Virtual: Digital Marketing Specialist",
-      "url": "https://weworkremotely.com/remote-jobs/veta-virtual-digital-marketing-specialist",
-      "source": "WWR Marketing",
-      "published": "2026-12-02T04:20:48+00:00"
-    },
-    {
-      "title": "EULER: Founding Product Marketing Manager",
-      "url": "https://weworkremotely.com/remote-jobs/euler-founding-product-marketing-manager",
-      "source": "WWR Marketing",
-      "published": "2026-12-02T03:20:48+00:00"
     }
   ]
 }
