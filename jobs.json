@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-15T06:53:00+00:00",
+  "generatedAt": "2026-12-16T02:28:10+00:00",
   "sources": {
     "Baaeed": {
-      "ok": true,
-      "checkedAt": "2026-12-15T06:53:00+00:00",
+      "ok": false,
+      "checkedAt": "2026-12-16T02:28:10+00:00",
       "lastSuccess": "2026-12-15T06:53:00+00:00"
     },
     "Mostaql": {
-      "ok": true,
-      "checkedAt": "2026-12-15T06:53:00+00:00",
+      "ok": false,
+      "checkedAt": "2026-12-16T02:28:10+00:00",
       "lastSuccess": "2026-12-15T06:53:00+00:00"
     },
     "WWR Marketing": {
       "ok": true,
-      "checkedAt": "2026-12-15T06:12:08+00:00",
-      "lastSuccess": "2026-12-15T06:12:08+00:00"
+      "checkedAt": "2026-12-16T02:28:10+00:00",
+      "lastSuccess": "2026-12-16T02:28:10+00:00"
     },
     "WWR Design": {
       "ok": true,
-      "checkedAt": "2026-12-15T06:12:08+00:00",
-      "lastSuccess": "2026-12-15T06:12:08+00:00"
+      "checkedAt": "2026-12-16T02:28:10+00:00",
+      "lastSuccess": "2026-12-16T02:28:10+00:00"
     },
     "Himalayas": {
       "ok": true,
@@ -29,26 +29,56 @@
     },
     "Remotive": {
       "ok": true,
-      "checkedAt": "2026-12-15T06:12:08+00:00",
-      "lastSuccess": "2026-12-15T06:12:08+00:00"
+      "checkedAt": "2026-12-16T02:28:10+00:00",
+      "lastSuccess": "2026-12-16T02:28:10+00:00"
     },
     "Scale Army": {
       "ok": true,
-      "checkedAt": "2026-12-15T06:12:08+00:00",
-      "lastSuccess": "2026-12-15T06:12:08+00:00"
+      "checkedAt": "2026-12-16T02:28:10+00:00",
+      "lastSuccess": "2026-12-16T02:28:10+00:00"
     },
     "Mourjan Jeddah": {
       "ok": true,
-      "checkedAt": "2026-12-15T06:53:00+00:00",
-      "lastSuccess": "2026-12-15T06:53:00+00:00"
+      "checkedAt": "2026-12-16T02:28:10+00:00",
+      "lastSuccess": "2026-12-16T02:28:10+00:00"
     },
     "Forasna": {
       "ok": false,
-      "checkedAt": "2026-12-15T06:53:00+00:00",
+      "checkedAt": "2026-12-16T02:28:10+00:00",
       "lastSuccess": null
     }
   },
   "jobs": [
+    {
+      "title": "E-commerce Operations Coordinator",
+      "url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/18d1a600-e002-4684-8d61-f185017f4fae",
+      "source": "Scale Army",
+      "published": "2026-12-15T19:59:06.379000+00:00"
+    },
+    {
+      "title": "Outreach: Director, Product Marketing - Portfolio",
+      "url": "https://weworkremotely.com/remote-jobs/outreach-director-product-marketing-portfolio",
+      "source": "WWR Marketing",
+      "published": "2026-12-15T19:40:10+00:00"
+    },
+    {
+      "title": "Numrah: Motion Designer / Animator - Advertising Creatives",
+      "url": "https://weworkremotely.com/remote-jobs/numrah-motion-designer-animator-advertising-creatives",
+      "source": "WWR Marketing",
+      "published": "2026-12-15T19:00:07+00:00"
+    },
+    {
+      "title": "مطلوب موظفات تسويق بالعمولة للعمل عن بعد في السعودية",
+      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30828564/",
+      "source": "Mourjan Jeddah",
+      "published": "2026-12-15T11:28:59+00:00"
+    },
+    {
+      "title": "مسوق إلكتروني وسوشيال ميديا في جدة حي الصفا – خبرة قوية",
+      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30778871/",
+      "source": "Mourjan Jeddah",
+      "published": "2026-12-15T10:23:58+00:00"
+    },
     {
       "title": "تصميم فيديو على أدوبي بريمير",
       "url": "https://mostaql.com/go/1299084",
@@ -636,12 +666,6 @@
       "url": "https://weworkremotely.com/remote-jobs/euler-founding-product-marketing-manager",
       "source": "WWR Marketing",
       "published": "2026-12-02T03:20:48+00:00"
-    },
-    {
-      "title": "Forward Push Law Firm Marketing: Video Editor (Full Time, Remote)",
-      "url": "https://weworkremotely.com/remote-jobs/forward-push-law-firm-marketing-video-editor-full-time-remote-1",
-      "source": "WWR Marketing",
-      "published": "2026-12-01T17:44:01+00:00"
     }
   ]
 }
