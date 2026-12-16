@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T13:42:23+00:00",
+  "generatedAt": "2026-12-16T21:57:03+00:00",
   "sources": {
     "Baaeed": {
       "ok": false,
-      "checkedAt": "2026-12-16T13:42:23+00:00",
+      "checkedAt": "2026-12-16T21:57:03+00:00",
       "lastSuccess": "2026-12-15T06:53:00+00:00"
     },
     "Mostaql": {
       "ok": false,
-      "checkedAt": "2026-12-16T13:42:23+00:00",
+      "checkedAt": "2026-12-16T21:57:03+00:00",
       "lastSuccess": "2026-12-15T06:53:00+00:00"
     },
     "WWR Marketing": {
       "ok": true,
-      "checkedAt": "2026-12-16T13:42:23+00:00",
-      "lastSuccess": "2026-12-16T13:42:23+00:00"
+      "checkedAt": "2026-12-16T21:57:03+00:00",
+      "lastSuccess": "2026-12-16T21:57:03+00:00"
     },
     "WWR Design": {
       "ok": true,
-      "checkedAt": "2026-12-16T13:42:23+00:00",
-      "lastSuccess": "2026-12-16T13:42:23+00:00"
+      "checkedAt": "2026-12-16T21:57:03+00:00",
+      "lastSuccess": "2026-12-16T21:57:03+00:00"
     },
     "Himalayas": {
       "ok": true,
@@ -29,26 +29,74 @@
     },
     "Remotive": {
       "ok": true,
-      "checkedAt": "2026-12-16T13:42:23+00:00",
-      "lastSuccess": "2026-12-16T13:42:23+00:00"
+      "checkedAt": "2026-12-16T21:57:03+00:00",
+      "lastSuccess": "2026-12-16T21:57:03+00:00"
     },
     "Scale Army": {
       "ok": true,
-      "checkedAt": "2026-12-16T13:42:23+00:00",
-      "lastSuccess": "2026-12-16T13:42:23+00:00"
+      "checkedAt": "2026-12-16T21:57:03+00:00",
+      "lastSuccess": "2026-12-16T21:57:03+00:00"
     },
     "Mourjan Jeddah": {
       "ok": true,
-      "checkedAt": "2026-12-16T13:42:23+00:00",
-      "lastSuccess": "2026-12-16T13:42:23+00:00"
+      "checkedAt": "2026-12-16T21:57:03+00:00",
+      "lastSuccess": "2026-12-16T21:57:03+00:00"
     },
     "Forasna": {
       "ok": false,
-      "checkedAt": "2026-12-16T13:42:23+00:00",
+      "checkedAt": "2026-12-16T21:57:03+00:00",
       "lastSuccess": null
     }
   },
   "jobs": [
+    {
+      "title": "H1: Events Marketing Specialist",
+      "url": "https://weworkremotely.com/remote-jobs/h1-events-marketing-specialist",
+      "source": "WWR Marketing",
+      "published": "2026-12-16T21:00:06+00:00"
+    },
+    {
+      "title": "E-commerce Support Rep",
+      "url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/a54394ed-6c0d-47eb-9769-989785b482d9",
+      "source": "Scale Army",
+      "published": "2026-12-16T19:08:36.040000+00:00"
+    },
+    {
+      "title": "أخصائي تسويق في جدة – حملات سوشيال ميديا، يفضل خبرة طبية",
+      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30837695/",
+      "source": "Mourjan Jeddah",
+      "published": "2026-12-16T19:07:48+00:00"
+    },
+    {
+      "title": "مشرفة تشغيل وتسويق في جدة – يُفضَّل رخصة قيادة",
+      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30836899/",
+      "source": "Mourjan Jeddah",
+      "published": "2026-12-16T16:19:28+00:00"
+    },
+    {
+      "title": "أخصائي ومخطط تسويق في جدة – دوام كامل براتب 2500 ريال ومكافآت",
+      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30700639/",
+      "source": "Mourjan Jeddah",
+      "published": "2026-12-16T16:13:49+00:00"
+    },
+    {
+      "title": "أخصائي تسويق إلكتروني في جدة – حي الرويس، خبرة 5 سنوات",
+      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/28968617/",
+      "source": "Mourjan Jeddah",
+      "published": "2026-12-16T15:48:26+00:00"
+    },
+    {
+      "title": "مصمم دعاية وإعلان في جدة – خبرة 3 سنوات وسكن مؤمَّن",
+      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/28489338/",
+      "source": "Mourjan Jeddah",
+      "published": "2026-12-16T15:33:11+00:00"
+    },
+    {
+      "title": "موظفة تسويق إلكتروني وباريستا محترفة في جدة حي الصفا",
+      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30836376/",
+      "source": "Mourjan Jeddah",
+      "published": "2026-12-16T14:51:28+00:00"
+    },
     {
       "title": "مسوقة لمعرض مستلزمات النوم في جدة سوبر دوم لمدة 3 أيام",
       "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30835367/",
@@ -600,60 +648,6 @@
       "url": "https://weworkremotely.com/remote-jobs/coinbase-marketing-insights-analyst-growth-marketing",
       "source": "WWR Marketing",
       "published": "2026-12-03T06:01:47+00:00"
-    },
-    {
-      "title": "Freelance Copywriter",
-      "url": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306",
-      "source": "Remotive",
-      "published": "2026-12-02T20:02:27+00:00"
-    },
-    {
-      "title": "Global Influencer & Creator Marketing Coordinator",
-      "url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/e03b8ae3-251a-46bf-a813-4eb46472b09f",
-      "source": "Scale Army",
-      "published": "2026-12-02T18:47:12.317000+00:00"
-    },
-    {
-      "title": "Dropbox: Product Marketing Manager, Dropbox Platform",
-      "url": "https://weworkremotely.com/remote-jobs/dropbox-product-marketing-manager-dropbox-platform",
-      "source": "WWR Marketing",
-      "published": "2026-12-02T18:32:55+00:00"
-    },
-    {
-      "title": "Dropbox: Product Marketing Manager, DBX Platforms",
-      "url": "https://weworkremotely.com/remote-jobs/dropbox-product-marketing-manager-dbx-platforms",
-      "source": "WWR Marketing",
-      "published": "2026-12-02T18:32:55+00:00"
-    },
-    {
-      "title": "Tines: Sr. Field Marketing Manager - West",
-      "url": "https://weworkremotely.com/remote-jobs/tines-sr-field-marketing-manager-west",
-      "source": "WWR Marketing",
-      "published": "2026-12-02T18:31:22+00:00"
-    },
-    {
-      "title": "Marketing Generalist (Luxury Brands/Goods)",
-      "url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/b6674144-583e-4d2c-ab06-751053585933",
-      "source": "Scale Army",
-      "published": "2026-12-02T17:01:14.214000+00:00"
-    },
-    {
-      "title": "E-commerce Growth Marketer",
-      "url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/036ff701-e3e6-41d2-bd6d-75352823a80e",
-      "source": "Scale Army",
-      "published": "2026-12-02T15:32:51.616000+00:00"
-    },
-    {
-      "title": "B2B Growth Marketing Specialist | Part-time",
-      "url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/f06afe7d-e71a-4d0b-98a5-bc3e633dc5e2",
-      "source": "Scale Army",
-      "published": "2026-12-02T15:15:51.872000+00:00"
-    },
-    {
-      "title": "E-commerce Marketing & Design Specialist",
-      "url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/a0b94fea-1231-4838-aecf-06341412dbb0",
-      "source": "Scale Army",
-      "published": "2026-12-02T15:03:14.182000+00:00"
     }
   ]
 }
