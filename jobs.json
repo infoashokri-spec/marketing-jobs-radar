@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T19:50:08+00:00",
+  "generatedAt": "2026-12-17T23:10:10+00:00",
   "sources": {
     "Baaeed": {
-      "ok": true,
-      "checkedAt": "2026-12-17T19:50:08+00:00",
+      "ok": false,
+      "checkedAt": "2026-12-17T23:10:10+00:00",
       "lastSuccess": "2026-12-17T19:50:08+00:00"
     },
     "Mostaql": {
-      "ok": true,
-      "checkedAt": "2026-12-17T19:50:08+00:00",
+      "ok": false,
+      "checkedAt": "2026-12-17T23:10:10+00:00",
       "lastSuccess": "2026-12-17T19:50:08+00:00"
     },
     "WWR Marketing": {
       "ok": true,
-      "checkedAt": "2026-12-17T19:50:08+00:00",
-      "lastSuccess": "2026-12-17T19:50:08+00:00"
+      "checkedAt": "2026-12-17T23:10:10+00:00",
+      "lastSuccess": "2026-12-17T23:10:10+00:00"
     },
     "WWR Design": {
       "ok": true,
-      "checkedAt": "2026-12-17T19:50:08+00:00",
-      "lastSuccess": "2026-12-17T19:50:08+00:00"
+      "checkedAt": "2026-12-17T23:10:10+00:00",
+      "lastSuccess": "2026-12-17T23:10:10+00:00"
     },
     "Himalayas": {
       "ok": true,
@@ -29,26 +29,32 @@
     },
     "Remotive": {
       "ok": true,
-      "checkedAt": "2026-12-17T15:21:23+00:00",
-      "lastSuccess": "2026-12-17T15:21:23+00:00"
+      "checkedAt": "2026-12-17T23:10:10+00:00",
+      "lastSuccess": "2026-12-17T23:10:10+00:00"
     },
     "Scale Army": {
       "ok": true,
-      "checkedAt": "2026-12-17T19:50:08+00:00",
-      "lastSuccess": "2026-12-17T19:50:08+00:00"
+      "checkedAt": "2026-12-17T23:10:10+00:00",
+      "lastSuccess": "2026-12-17T23:10:10+00:00"
     },
     "Mourjan Jeddah": {
       "ok": true,
-      "checkedAt": "2026-12-17T19:50:08+00:00",
-      "lastSuccess": "2026-12-17T19:50:08+00:00"
+      "checkedAt": "2026-12-17T23:10:10+00:00",
+      "lastSuccess": "2026-12-17T23:10:10+00:00"
     },
     "Forasna": {
       "ok": false,
-      "checkedAt": "2026-12-17T19:50:08+00:00",
+      "checkedAt": "2026-12-17T23:10:10+00:00",
       "lastSuccess": null
     }
   },
   "jobs": [
+    {
+      "title": "Senior Growth Marketing Strategist",
+      "url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/b2cb75a0-cb49-454e-b4d5-3a0b4a1de80e",
+      "source": "Scale Army",
+      "published": "2026-12-17T21:57:37.036000+00:00"
+    },
     {
       "title": "إدارة حملات إعلانية وحسابات تواصل اجتماعي",
       "url": "https://mostaql.com/go/1299423",
@@ -840,12 +846,6 @@
       "url": "https://weworkremotely.com/remote-jobs/descript-senior-campaign-marketing-manager",
       "source": "WWR Marketing",
       "published": "2026-12-04T18:32:18+00:00"
-    },
-    {
-      "title": "Plan Left: Senior Ads & SEO Manager (Full-Time, Remote)",
-      "url": "https://weworkremotely.com/remote-jobs/plan-left-senior-ads-seo-manager-full-time-remote",
-      "source": "WWR Marketing",
-      "published": "2026-12-03T21:00:06+00:00"
     }
   ]
 }
