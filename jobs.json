@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T02:14:22+00:00",
+  "generatedAt": "2026-12-17T08:36:01+00:00",
   "sources": {
     "Baaeed": {
       "ok": true,
-      "checkedAt": "2026-12-17T02:14:22+00:00",
-      "lastSuccess": "2026-12-17T02:14:22+00:00"
+      "checkedAt": "2026-12-17T08:36:01+00:00",
+      "lastSuccess": "2026-12-17T08:36:01+00:00"
     },
     "Mostaql": {
       "ok": true,
-      "checkedAt": "2026-12-17T02:14:22+00:00",
-      "lastSuccess": "2026-12-17T02:14:22+00:00"
+      "checkedAt": "2026-12-17T08:36:01+00:00",
+      "lastSuccess": "2026-12-17T08:36:01+00:00"
     },
     "WWR Marketing": {
       "ok": true,
-      "checkedAt": "2026-12-17T02:14:22+00:00",
-      "lastSuccess": "2026-12-17T02:14:22+00:00"
+      "checkedAt": "2026-12-17T08:36:01+00:00",
+      "lastSuccess": "2026-12-17T08:36:01+00:00"
     },
     "WWR Design": {
       "ok": true,
-      "checkedAt": "2026-12-17T02:14:22+00:00",
-      "lastSuccess": "2026-12-17T02:14:22+00:00"
+      "checkedAt": "2026-12-17T08:36:01+00:00",
+      "lastSuccess": "2026-12-17T08:36:01+00:00"
     },
     "Himalayas": {
       "ok": true,
@@ -29,26 +29,50 @@
     },
     "Remotive": {
       "ok": true,
-      "checkedAt": "2026-12-16T21:57:03+00:00",
-      "lastSuccess": "2026-12-16T21:57:03+00:00"
+      "checkedAt": "2026-12-17T08:36:01+00:00",
+      "lastSuccess": "2026-12-17T08:36:01+00:00"
     },
     "Scale Army": {
       "ok": true,
-      "checkedAt": "2026-12-17T02:14:22+00:00",
-      "lastSuccess": "2026-12-17T02:14:22+00:00"
+      "checkedAt": "2026-12-17T08:36:01+00:00",
+      "lastSuccess": "2026-12-17T08:36:01+00:00"
     },
     "Mourjan Jeddah": {
       "ok": true,
-      "checkedAt": "2026-12-17T02:14:22+00:00",
-      "lastSuccess": "2026-12-17T02:14:22+00:00"
+      "checkedAt": "2026-12-17T08:36:01+00:00",
+      "lastSuccess": "2026-12-17T08:36:01+00:00"
     },
     "Forasna": {
       "ok": false,
-      "checkedAt": "2026-12-17T02:14:22+00:00",
+      "checkedAt": "2026-12-17T08:36:01+00:00",
       "lastSuccess": null
     }
   },
   "jobs": [
+    {
+      "title": "أخصائي تسويق رقمي (Klaviyo + واتساب + SEO محلي)",
+      "url": "https://mostaql.com/go/1299451",
+      "source": "Mostaql",
+      "published": "2026-12-17T06:57:28+00:00"
+    },
+    {
+      "title": "تصميم علبتين كرتون لوجبات إفطار صائم بمناسبة شهر رمضان",
+      "url": "https://mostaql.com/go/1299442",
+      "source": "Mostaql",
+      "published": "2026-12-17T06:36:49+00:00"
+    },
+    {
+      "title": "تنفيذ فيديو إعلاني 3D بأسلوب سينمائي احترافي لمدة 40 ثانية",
+      "url": "https://mostaql.com/go/1299434",
+      "source": "Mostaql",
+      "published": "2026-12-17T06:32:31+00:00"
+    },
+    {
+      "title": "موظفة اتصال وتسويق بالعزيزية جدة – تجيد اللهجة السعودية والإنجليزية",
+      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30838904/",
+      "source": "Mourjan Jeddah",
+      "published": "2026-12-17T04:59:34+00:00"
+    },
     {
       "title": "تصميم بروفايل احترافي لمؤسسة مقاولات مع كتابة المحتوى",
       "url": "https://mostaql.com/go/1288311",
@@ -720,24 +744,6 @@
       "url": "https://weworkremotely.com/remote-jobs/okx-global-social-media-lead",
       "source": "WWR Marketing",
       "published": "2026-12-03T18:32:08+00:00"
-    },
-    {
-      "title": "Provision Living: Marketing Intern: PT, 15–20 Hours/Week",
-      "url": "https://weworkremotely.com/remote-jobs/provision-living-marketing-intern-pt-15-20-hours-week",
-      "source": "WWR Marketing",
-      "published": "2026-12-03T08:20:18+00:00"
-    },
-    {
-      "title": "Dropbox: Developer Marketing Manager, Campaigns & Ecosystem",
-      "url": "https://weworkremotely.com/remote-jobs/dropbox-developer-marketing-manager-campaigns-ecosystem",
-      "source": "WWR Marketing",
-      "published": "2026-12-03T06:04:40+00:00"
-    },
-    {
-      "title": "Coinbase: Marketing Insights Analyst, Growth Marketing",
-      "url": "https://weworkremotely.com/remote-jobs/coinbase-marketing-insights-analyst-growth-marketing",
-      "source": "WWR Marketing",
-      "published": "2026-12-03T06:01:47+00:00"
     }
   ]
 }
