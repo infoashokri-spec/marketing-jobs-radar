@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T21:57:03+00:00",
+  "generatedAt": "2026-12-17T02:14:22+00:00",
   "sources": {
     "Baaeed": {
-      "ok": false,
-      "checkedAt": "2026-12-16T21:57:03+00:00",
-      "lastSuccess": "2026-12-15T06:53:00+00:00"
+      "ok": true,
+      "checkedAt": "2026-12-17T02:14:22+00:00",
+      "lastSuccess": "2026-12-17T02:14:22+00:00"
     },
     "Mostaql": {
-      "ok": false,
-      "checkedAt": "2026-12-16T21:57:03+00:00",
-      "lastSuccess": "2026-12-15T06:53:00+00:00"
+      "ok": true,
+      "checkedAt": "2026-12-17T02:14:22+00:00",
+      "lastSuccess": "2026-12-17T02:14:22+00:00"
     },
     "WWR Marketing": {
       "ok": true,
-      "checkedAt": "2026-12-16T21:57:03+00:00",
-      "lastSuccess": "2026-12-16T21:57:03+00:00"
+      "checkedAt": "2026-12-17T02:14:22+00:00",
+      "lastSuccess": "2026-12-17T02:14:22+00:00"
     },
     "WWR Design": {
       "ok": true,
-      "checkedAt": "2026-12-16T21:57:03+00:00",
-      "lastSuccess": "2026-12-16T21:57:03+00:00"
+      "checkedAt": "2026-12-17T02:14:22+00:00",
+      "lastSuccess": "2026-12-17T02:14:22+00:00"
     },
     "Himalayas": {
       "ok": true,
@@ -34,26 +34,50 @@
     },
     "Scale Army": {
       "ok": true,
-      "checkedAt": "2026-12-16T21:57:03+00:00",
-      "lastSuccess": "2026-12-16T21:57:03+00:00"
+      "checkedAt": "2026-12-17T02:14:22+00:00",
+      "lastSuccess": "2026-12-17T02:14:22+00:00"
     },
     "Mourjan Jeddah": {
       "ok": true,
-      "checkedAt": "2026-12-16T21:57:03+00:00",
-      "lastSuccess": "2026-12-16T21:57:03+00:00"
+      "checkedAt": "2026-12-17T02:14:22+00:00",
+      "lastSuccess": "2026-12-17T02:14:22+00:00"
     },
     "Forasna": {
       "ok": false,
-      "checkedAt": "2026-12-16T21:57:03+00:00",
+      "checkedAt": "2026-12-17T02:14:22+00:00",
       "lastSuccess": null
     }
   },
   "jobs": [
     {
+      "title": "تصميم بروفايل احترافي لمؤسسة مقاولات مع كتابة المحتوى",
+      "url": "https://mostaql.com/go/1288311",
+      "source": "Mostaql",
+      "published": "2026-12-17T02:09:02+00:00"
+    },
+    {
+      "title": "مسوق لاستقطاب عارضين في معرض أوتليت جدة البوادي – عمولة 10%",
+      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30838436/",
+      "source": "Mourjan Jeddah",
+      "published": "2026-12-16T23:16:00+00:00"
+    },
+    {
+      "title": "تصميم css لمتجر على سلة",
+      "url": "https://mostaql.com/go/1299422",
+      "source": "Mostaql",
+      "published": "2026-12-16T21:39:38+00:00"
+    },
+    {
       "title": "H1: Events Marketing Specialist",
       "url": "https://weworkremotely.com/remote-jobs/h1-events-marketing-specialist",
       "source": "WWR Marketing",
       "published": "2026-12-16T21:00:06+00:00"
+    },
+    {
+      "title": "مصمم صور لخدمة سبا منزلي",
+      "url": "https://mostaql.com/go/1299413",
+      "source": "Mostaql",
+      "published": "2026-12-16T20:29:06+00:00"
     },
     {
       "title": "E-commerce Support Rep",
@@ -68,6 +92,54 @@
       "published": "2026-12-16T19:07:48+00:00"
     },
     {
+      "title": "تصميم موقع إلكتروني تعريفي",
+      "url": "https://mostaql.com/go/1299402",
+      "source": "Mostaql",
+      "published": "2026-12-16T19:03:36+00:00"
+    },
+    {
+      "title": "تطوير تصميم باكيت صابون طبيعي وملصقاته وتحويله لملفات طباعة احترافية",
+      "url": "https://mostaql.com/go/1299390",
+      "source": "Mostaql",
+      "published": "2026-12-16T18:04:28+00:00"
+    },
+    {
+      "title": "مسؤولة أو مسؤول إدارة حسابات سوشيال ميديا وحملات إعلانية لمنصة تعليمية (عمل مستمر)",
+      "url": "https://mostaql.com/go/1299383",
+      "source": "Mostaql",
+      "published": "2026-12-16T17:36:06+00:00"
+    },
+    {
+      "title": "متخصص مبيعات B2B وتسويق هاتفي (Cold Calling)",
+      "url": "https://mostaql.com/go/1299378",
+      "source": "Mostaql",
+      "published": "2026-12-16T17:01:26+00:00"
+    },
+    {
+      "title": "مصمم هويات بصرية محترف للعمل عن بعد",
+      "url": "https://mostaql.com/go/1299327",
+      "source": "Mostaql",
+      "published": "2026-12-16T16:58:52+00:00"
+    },
+    {
+      "title": "خبير WordPress وSEO وهندسة التتبع الإعلاني GTM وGA4 وTikTok وSnapchat",
+      "url": "https://mostaql.com/go/1299379",
+      "source": "Mostaql",
+      "published": "2026-12-16T16:53:32+00:00"
+    },
+    {
+      "title": "إدارة إعلانات لمكتب محاسب قانوني",
+      "url": "https://mostaql.com/go/1299376",
+      "source": "Mostaql",
+      "published": "2026-12-16T16:39:06+00:00"
+    },
+    {
+      "title": "ميديا باير لإدارة إعلانات متجر فساتين نسائية لمدة شهر",
+      "url": "https://mostaql.com/go/1299377",
+      "source": "Mostaql",
+      "published": "2026-12-16T16:32:14+00:00"
+    },
+    {
       "title": "مشرفة تشغيل وتسويق في جدة – يُفضَّل رخصة قيادة",
       "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30836899/",
       "source": "Mourjan Jeddah",
@@ -80,10 +152,22 @@
       "published": "2026-12-16T16:13:49+00:00"
     },
     {
+      "title": "Cloudinity : Digital Marketing & Growth Manager",
+      "url": "https://baaeed.com/remote-jobs/cloudinitysa-digital-marketing-growth-manager",
+      "source": "Baaeed",
+      "published": "2026-12-16T15:56:40+00:00"
+    },
+    {
       "title": "أخصائي تسويق إلكتروني في جدة – حي الرويس، خبرة 5 سنوات",
       "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/28968617/",
       "source": "Mourjan Jeddah",
       "published": "2026-12-16T15:48:26+00:00"
+    },
+    {
+      "title": "أنطلاقة للأعمال الأدارية : مدير تسويق ومبيعات",
+      "url": "https://baaeed.com/remote-jobs/entelaka-%D9%85%D8%AF%D9%8A%D8%B1-%D8%AA%D8%B3%D9%88%D9%8A%D9%82-%D9%88%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA",
+      "source": "Baaeed",
+      "published": "2026-12-16T15:35:17+00:00"
     },
     {
       "title": "مصمم دعاية وإعلان في جدة – خبرة 3 سنوات وسكن مؤمَّن",
@@ -138,6 +222,12 @@
       "url": "https://weworkremotely.com/remote-jobs/numrah-motion-designer-animator-advertising-creatives",
       "source": "WWR Marketing",
       "published": "2026-12-15T19:00:07+00:00"
+    },
+    {
+      "title": "جاك : مصمم جرافيك",
+      "url": "https://baaeed.com/remote-jobs/jaaksa-%D9%85%D8%B5%D9%85%D9%85-%D8%AC%D8%B1%D8%A7%D9%81%D9%8A%D9%83",
+      "source": "Baaeed",
+      "published": "2026-12-15T12:51:50+00:00"
     },
     {
       "title": "مطلوب موظفات تسويق بالعمولة للعمل عن بعد في السعودية",
