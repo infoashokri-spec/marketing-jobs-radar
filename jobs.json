@@ -1,54 +1,90 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T08:36:01+00:00",
+  "generatedAt": "2026-12-17T15:21:23+00:00",
   "sources": {
     "Baaeed": {
-      "ok": true,
-      "checkedAt": "2026-12-17T08:36:01+00:00",
+      "ok": false,
+      "checkedAt": "2026-12-17T15:21:23+00:00",
       "lastSuccess": "2026-12-17T08:36:01+00:00"
     },
     "Mostaql": {
-      "ok": true,
-      "checkedAt": "2026-12-17T08:36:01+00:00",
+      "ok": false,
+      "checkedAt": "2026-12-17T15:21:23+00:00",
       "lastSuccess": "2026-12-17T08:36:01+00:00"
     },
     "WWR Marketing": {
       "ok": true,
-      "checkedAt": "2026-12-17T08:36:01+00:00",
-      "lastSuccess": "2026-12-17T08:36:01+00:00"
+      "checkedAt": "2026-12-17T15:21:23+00:00",
+      "lastSuccess": "2026-12-17T15:21:23+00:00"
     },
     "WWR Design": {
       "ok": true,
-      "checkedAt": "2026-12-17T08:36:01+00:00",
-      "lastSuccess": "2026-12-17T08:36:01+00:00"
+      "checkedAt": "2026-12-17T15:21:23+00:00",
+      "lastSuccess": "2026-12-17T15:21:23+00:00"
     },
     "Himalayas": {
       "ok": true,
-      "checkedAt": "2026-12-16T13:42:23+00:00",
-      "lastSuccess": "2026-12-16T13:42:23+00:00"
+      "checkedAt": "2026-12-17T15:21:23+00:00",
+      "lastSuccess": "2026-12-17T15:21:23+00:00"
     },
     "Remotive": {
       "ok": true,
-      "checkedAt": "2026-12-17T08:36:01+00:00",
-      "lastSuccess": "2026-12-17T08:36:01+00:00"
+      "checkedAt": "2026-12-17T15:21:23+00:00",
+      "lastSuccess": "2026-12-17T15:21:23+00:00"
     },
     "Scale Army": {
       "ok": true,
-      "checkedAt": "2026-12-17T08:36:01+00:00",
-      "lastSuccess": "2026-12-17T08:36:01+00:00"
+      "checkedAt": "2026-12-17T15:21:23+00:00",
+      "lastSuccess": "2026-12-17T15:21:23+00:00"
     },
     "Mourjan Jeddah": {
       "ok": true,
-      "checkedAt": "2026-12-17T08:36:01+00:00",
-      "lastSuccess": "2026-12-17T08:36:01+00:00"
+      "checkedAt": "2026-12-17T15:21:23+00:00",
+      "lastSuccess": "2026-12-17T15:21:23+00:00"
     },
     "Forasna": {
       "ok": false,
-      "checkedAt": "2026-12-17T08:36:01+00:00",
+      "checkedAt": "2026-12-17T15:21:23+00:00",
       "lastSuccess": null
     }
   },
   "jobs": [
+    {
+      "title": "Graphic Designer (Contract)",
+      "url": "https://himalayas.app/companies/pepper-construction/jobs/graphic-designer-contract",
+      "source": "Himalayas",
+      "published": "2026-12-17T15:15:30+00:00"
+    },
+    {
+      "title": "Digital Marketing Specialist - AI & Automation",
+      "url": "https://himalayas.app/companies/legalmatch-com/jobs/digital-marketing-specialist-ai-automation",
+      "source": "Himalayas",
+      "published": "2026-12-17T15:08:52+00:00"
+    },
+    {
+      "title": "Senior EMEA Marketing Manager",
+      "url": "https://himalayas.app/companies/flare-io/jobs/senior-emea-marketing-manager",
+      "source": "Himalayas",
+      "published": "2026-12-17T15:05:27+00:00"
+    },
+    {
+      "title": "Head of Global Downstream Marketing- Fertility Solutions",
+      "url": "https://himalayas.app/companies/coopercompanies/jobs/head-of-global-downstream-marketing-fertility-solutions",
+      "source": "Himalayas",
+      "published": "2026-12-17T15:03:59+00:00"
+    },
+    {
+      "title": "Director, Product Marketing - Portfolio",
+      "url": "https://himalayas.app/companies/outreach-io/jobs/director-product-marketing-portfolio",
+      "source": "Himalayas",
+      "published": "2026-12-17T14:49:33+00:00"
+    },
+    {
+      "title": "SEO and Partnerships Lead",
+      "url": "https://himalayas.app/companies/awesome-solutions/jobs/marketing-and-partnerships-manager",
+      "source": "Himalayas",
+      "published": "2026-12-17T14:19:44+00:00"
+    },
     {
       "title": "أخصائي تسويق رقمي (Klaviyo + واتساب + SEO محلي)",
       "url": "https://mostaql.com/go/1299451",
