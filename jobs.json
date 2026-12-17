@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T15:21:23+00:00",
+  "generatedAt": "2026-12-17T19:50:08+00:00",
   "sources": {
     "Baaeed": {
-      "ok": false,
-      "checkedAt": "2026-12-17T15:21:23+00:00",
-      "lastSuccess": "2026-12-17T08:36:01+00:00"
+      "ok": true,
+      "checkedAt": "2026-12-17T19:50:08+00:00",
+      "lastSuccess": "2026-12-17T19:50:08+00:00"
     },
     "Mostaql": {
-      "ok": false,
-      "checkedAt": "2026-12-17T15:21:23+00:00",
-      "lastSuccess": "2026-12-17T08:36:01+00:00"
+      "ok": true,
+      "checkedAt": "2026-12-17T19:50:08+00:00",
+      "lastSuccess": "2026-12-17T19:50:08+00:00"
     },
     "WWR Marketing": {
       "ok": true,
-      "checkedAt": "2026-12-17T15:21:23+00:00",
-      "lastSuccess": "2026-12-17T15:21:23+00:00"
+      "checkedAt": "2026-12-17T19:50:08+00:00",
+      "lastSuccess": "2026-12-17T19:50:08+00:00"
     },
     "WWR Design": {
       "ok": true,
-      "checkedAt": "2026-12-17T15:21:23+00:00",
-      "lastSuccess": "2026-12-17T15:21:23+00:00"
+      "checkedAt": "2026-12-17T19:50:08+00:00",
+      "lastSuccess": "2026-12-17T19:50:08+00:00"
     },
     "Himalayas": {
       "ok": true,
@@ -34,21 +34,87 @@
     },
     "Scale Army": {
       "ok": true,
-      "checkedAt": "2026-12-17T15:21:23+00:00",
-      "lastSuccess": "2026-12-17T15:21:23+00:00"
+      "checkedAt": "2026-12-17T19:50:08+00:00",
+      "lastSuccess": "2026-12-17T19:50:08+00:00"
     },
     "Mourjan Jeddah": {
       "ok": true,
-      "checkedAt": "2026-12-17T15:21:23+00:00",
-      "lastSuccess": "2026-12-17T15:21:23+00:00"
+      "checkedAt": "2026-12-17T19:50:08+00:00",
+      "lastSuccess": "2026-12-17T19:50:08+00:00"
     },
     "Forasna": {
       "ok": false,
-      "checkedAt": "2026-12-17T15:21:23+00:00",
+      "checkedAt": "2026-12-17T19:50:08+00:00",
       "lastSuccess": null
     }
   },
   "jobs": [
+    {
+      "title": "إدارة حملات إعلانية وحسابات تواصل اجتماعي",
+      "url": "https://mostaql.com/go/1299423",
+      "source": "Mostaql",
+      "published": "2026-12-17T19:32:37+00:00"
+    },
+    {
+      "title": "مطلوب ميديا باير لإعلانات سناب وتيك توك وانستقرام وقوقل بدوام جزئي ومقابل شهري",
+      "url": "https://mostaql.com/go/1299558",
+      "source": "Mostaql",
+      "published": "2026-12-17T19:09:37+00:00"
+    },
+    {
+      "title": "إعداد وتنفيذ خطة تسويقية تستهدف المصانع والموردين والشركات السعودية",
+      "url": "https://mostaql.com/go/1299053",
+      "source": "Mostaql",
+      "published": "2026-12-17T18:59:17+00:00"
+    },
+    {
+      "title": "تصميم معماري متكامل لفيلا",
+      "url": "https://mostaql.com/go/1299546",
+      "source": "Mostaql",
+      "published": "2026-12-17T18:19:10+00:00"
+    },
+    {
+      "title": "تصميم 3 منتجات",
+      "url": "https://mostaql.com/go/1299540",
+      "source": "Mostaql",
+      "published": "2026-12-17T17:35:31+00:00"
+    },
+    {
+      "title": "تصميم أثاث و اختيار ألوان الديكورات",
+      "url": "https://mostaql.com/go/1299526",
+      "source": "Mostaql",
+      "published": "2026-12-17T17:12:06+00:00"
+    },
+    {
+      "title": "خبير متجر سلة في السعودية – شحن وتغليف ومراقبة المخزون",
+      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30843156/",
+      "source": "Mourjan Jeddah",
+      "published": "2026-12-17T16:50:29+00:00"
+    },
+    {
+      "title": "مطلوب مسوق رقمي محترف لإدارة الحملات الإعلانية وتحليل الأداء",
+      "url": "https://mostaql.com/go/1299532",
+      "source": "Mostaql",
+      "published": "2026-12-17T16:09:28+00:00"
+    },
+    {
+      "title": "garden3d: Head of Marketing & Communications",
+      "url": "https://weworkremotely.com/remote-jobs/garden3d-head-of-marketing-communications-1",
+      "source": "WWR Marketing",
+      "published": "2026-12-17T16:06:01+00:00"
+    },
+    {
+      "title": "مفلح الحربي : أخصائية مبيعات وتسويق إلكتروني",
+      "url": "https://baaeed.com/remote-jobs/alha-rbi-%D8%A3%D8%AE%D8%B5%D8%A7%D8%A6%D9%8A%D8%A9-%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA-%D9%88%D8%AA%D8%B3%D9%88%D9%8A%D9%82-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A",
+      "source": "Baaeed",
+      "published": "2026-12-17T15:59:00+00:00"
+    },
+    {
+      "title": "مطلوب مصمم UI/UX لتطبيق تواصل اجتماعي وغرف صوتيه",
+      "url": "https://mostaql.com/go/1299527",
+      "source": "Mostaql",
+      "published": "2026-12-17T15:28:19+00:00"
+    },
     {
       "title": "Graphic Designer (Contract)",
       "url": "https://himalayas.app/companies/pepper-construction/jobs/graphic-designer-contract",
@@ -80,10 +146,22 @@
       "published": "2026-12-17T14:49:33+00:00"
     },
     {
+      "title": "تصميم شعار مؤسسة فاعل خير",
+      "url": "https://mostaql.com/go/1299349",
+      "source": "Mostaql",
+      "published": "2026-12-17T14:20:27+00:00"
+    },
+    {
       "title": "SEO and Partnerships Lead",
       "url": "https://himalayas.app/companies/awesome-solutions/jobs/marketing-and-partnerships-manager",
       "source": "Himalayas",
       "published": "2026-12-17T14:19:44+00:00"
+    },
+    {
+      "title": "متجر واو تريند Wow Trend : أخصائية إدارة وتشغيل متاجر شوبيفاي",
+      "url": "https://baaeed.com/remote-jobs/wowtrend-store-%D8%A3%D8%AE%D8%B5%D8%A7%D8%A6%D9%8A%D8%A9-%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D9%88%D8%AA%D8%B4%D8%BA%D9%8A%D9%84-%D9%85%D8%AA%D8%A7%D8%AC%D8%B1-%D8%B4%D9%88%D8%A8%D9%8A%D9%81%D8%A7%D9%8A",
+      "source": "Baaeed",
+      "published": "2026-12-17T11:32:00+00:00"
     },
     {
       "title": "أخصائي تسويق رقمي (Klaviyo + واتساب + SEO محلي)",
@@ -768,18 +846,6 @@
       "url": "https://weworkremotely.com/remote-jobs/plan-left-senior-ads-seo-manager-full-time-remote",
       "source": "WWR Marketing",
       "published": "2026-12-03T21:00:06+00:00"
-    },
-    {
-      "title": "OKX: Social & Motion Brand Designer",
-      "url": "https://weworkremotely.com/remote-jobs/okx-social-motion-brand-designer",
-      "source": "WWR Design",
-      "published": "2026-12-03T18:32:18+00:00"
-    },
-    {
-      "title": "OKX: Global Social Media Lead",
-      "url": "https://weworkremotely.com/remote-jobs/okx-global-social-media-lead",
-      "source": "WWR Marketing",
-      "published": "2026-12-03T18:32:08+00:00"
     }
   ]
 }
