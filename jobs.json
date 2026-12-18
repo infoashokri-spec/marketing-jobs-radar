@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T19:59:59+00:00",
+  "generatedAt": "2026-12-18T23:34:16+00:00",
   "sources": {
     "Baaeed": {
       "ok": true,
-      "checkedAt": "2026-12-18T19:59:59+00:00",
-      "lastSuccess": "2026-12-18T19:59:59+00:00"
+      "checkedAt": "2026-12-18T23:34:16+00:00",
+      "lastSuccess": "2026-12-18T23:34:16+00:00"
     },
     "Mostaql": {
       "ok": true,
-      "checkedAt": "2026-12-18T19:59:59+00:00",
-      "lastSuccess": "2026-12-18T19:59:59+00:00"
+      "checkedAt": "2026-12-18T23:34:16+00:00",
+      "lastSuccess": "2026-12-18T23:34:16+00:00"
     },
     "WWR Marketing": {
       "ok": true,
-      "checkedAt": "2026-12-18T19:59:59+00:00",
-      "lastSuccess": "2026-12-18T19:59:59+00:00"
+      "checkedAt": "2026-12-18T23:34:16+00:00",
+      "lastSuccess": "2026-12-18T23:34:16+00:00"
     },
     "WWR Design": {
       "ok": true,
-      "checkedAt": "2026-12-18T19:59:59+00:00",
-      "lastSuccess": "2026-12-18T19:59:59+00:00"
+      "checkedAt": "2026-12-18T23:34:16+00:00",
+      "lastSuccess": "2026-12-18T23:34:16+00:00"
     },
     "Himalayas": {
       "ok": true,
@@ -29,26 +29,32 @@
     },
     "Remotive": {
       "ok": true,
-      "checkedAt": "2026-12-18T15:25:04+00:00",
-      "lastSuccess": "2026-12-18T15:25:04+00:00"
+      "checkedAt": "2026-12-18T23:34:16+00:00",
+      "lastSuccess": "2026-12-18T23:34:16+00:00"
     },
     "Scale Army": {
       "ok": true,
-      "checkedAt": "2026-12-18T19:59:59+00:00",
-      "lastSuccess": "2026-12-18T19:59:59+00:00"
+      "checkedAt": "2026-12-18T23:34:16+00:00",
+      "lastSuccess": "2026-12-18T23:34:16+00:00"
     },
     "Mourjan Jeddah": {
       "ok": true,
-      "checkedAt": "2026-12-18T19:59:59+00:00",
-      "lastSuccess": "2026-12-18T19:59:59+00:00"
+      "checkedAt": "2026-12-18T23:34:16+00:00",
+      "lastSuccess": "2026-12-18T23:34:16+00:00"
     },
     "Forasna": {
       "ok": false,
-      "checkedAt": "2026-12-18T19:59:59+00:00",
+      "checkedAt": "2026-12-18T23:34:16+00:00",
       "lastSuccess": null
     }
   },
   "jobs": [
+    {
+      "title": "تطوير تطبيق موبايل متكامل (نظام نقاط ومهام، أدوات AI، سوق، وتعاون صناع المحتوى) + لوحة تحكم",
+      "url": "https://mostaql.com/go/1299368",
+      "source": "Mostaql",
+      "published": "2026-12-18T21:37:11+00:00"
+    },
     {
       "title": "تصميم فيديوهات إعلانية قصيرة بالذكاء الاصطناعي لمنتجات أطفال وإضاءة (بطابع سعودي)",
       "url": "https://mostaql.com/go/1299735",
