@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T15:25:04+00:00",
+  "generatedAt": "2026-12-18T19:59:59+00:00",
   "sources": {
     "Baaeed": {
-      "ok": false,
-      "checkedAt": "2026-12-18T15:25:04+00:00",
-      "lastSuccess": "2026-12-17T19:50:08+00:00"
+      "ok": true,
+      "checkedAt": "2026-12-18T19:59:59+00:00",
+      "lastSuccess": "2026-12-18T19:59:59+00:00"
     },
     "Mostaql": {
-      "ok": false,
-      "checkedAt": "2026-12-18T15:25:04+00:00",
-      "lastSuccess": "2026-12-17T19:50:08+00:00"
+      "ok": true,
+      "checkedAt": "2026-12-18T19:59:59+00:00",
+      "lastSuccess": "2026-12-18T19:59:59+00:00"
     },
     "WWR Marketing": {
       "ok": true,
-      "checkedAt": "2026-12-18T15:25:04+00:00",
-      "lastSuccess": "2026-12-18T15:25:04+00:00"
+      "checkedAt": "2026-12-18T19:59:59+00:00",
+      "lastSuccess": "2026-12-18T19:59:59+00:00"
     },
     "WWR Design": {
       "ok": true,
-      "checkedAt": "2026-12-18T15:25:04+00:00",
-      "lastSuccess": "2026-12-18T15:25:04+00:00"
+      "checkedAt": "2026-12-18T19:59:59+00:00",
+      "lastSuccess": "2026-12-18T19:59:59+00:00"
     },
     "Himalayas": {
       "ok": true,
@@ -34,21 +34,75 @@
     },
     "Scale Army": {
       "ok": true,
-      "checkedAt": "2026-12-18T15:25:04+00:00",
-      "lastSuccess": "2026-12-18T15:25:04+00:00"
+      "checkedAt": "2026-12-18T19:59:59+00:00",
+      "lastSuccess": "2026-12-18T19:59:59+00:00"
     },
     "Mourjan Jeddah": {
       "ok": true,
-      "checkedAt": "2026-12-18T15:25:04+00:00",
-      "lastSuccess": "2026-12-18T15:25:04+00:00"
+      "checkedAt": "2026-12-18T19:59:59+00:00",
+      "lastSuccess": "2026-12-18T19:59:59+00:00"
     },
     "Forasna": {
       "ok": false,
-      "checkedAt": "2026-12-18T15:25:04+00:00",
+      "checkedAt": "2026-12-18T19:59:59+00:00",
       "lastSuccess": null
     }
   },
   "jobs": [
+    {
+      "title": "تصميم فيديوهات إعلانية قصيرة بالذكاء الاصطناعي لمنتجات أطفال وإضاءة (بطابع سعودي)",
+      "url": "https://mostaql.com/go/1299735",
+      "source": "Mostaql",
+      "published": "2026-12-18T19:48:52+00:00"
+    },
+    {
+      "title": "مطلوب خبير تسويق ونمو متاجر إلكترونية لإدارة التسويق بشكل متكامل",
+      "url": "https://mostaql.com/go/1299721",
+      "source": "Mostaql",
+      "published": "2026-12-18T18:42:17+00:00"
+    },
+    {
+      "title": "Tithely: Marketing Coordinator",
+      "url": "https://weworkremotely.com/remote-jobs/tithely-marketing-coordinator",
+      "source": "WWR Marketing",
+      "published": "2026-12-18T17:40:07+00:00"
+    },
+    {
+      "title": "5 إعلانات فيديو عمودية (30–45 ثانية): مونتاج وتعليق صوتي خليجي وترجمة عربية لخدمة مواقع",
+      "url": "https://mostaql.com/go/1299692",
+      "source": "Mostaql",
+      "published": "2026-12-18T16:49:35+00:00"
+    },
+    {
+      "title": "تصميم نموذج ذكاء صناعي",
+      "url": "https://mostaql.com/go/1299695",
+      "source": "Mostaql",
+      "published": "2026-12-18T16:36:59+00:00"
+    },
+    {
+      "title": "أخصائي تسويق إلكتروني - عمل مستمر",
+      "url": "https://mostaql.com/go/1299688",
+      "source": "Mostaql",
+      "published": "2026-12-18T16:13:11+00:00"
+    },
+    {
+      "title": "تصميم درايف ثرو",
+      "url": "https://mostaql.com/go/1299682",
+      "source": "Mostaql",
+      "published": "2026-12-18T15:34:42+00:00"
+    },
+    {
+      "title": "مطلوب مصمم داخلي لتصميم شقة سكنية 3D",
+      "url": "https://mostaql.com/go/1299681",
+      "source": "Mostaql",
+      "published": "2026-12-18T15:32:16+00:00"
+    },
+    {
+      "title": "مطلوبة موظفة بدوام جزئي – أعمال مكتبية وتسويق ميداني في جدة",
+      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/23377375/",
+      "source": "Mourjan Jeddah",
+      "published": "2026-12-18T15:25:20+00:00"
+    },
     {
       "title": "Business Development Executive, Military Recruitment & Marketing Solutions",
       "url": "https://himalayas.app/companies/eab-education-advisory-board/jobs/business-development-executive-military-recruitment-marketing-solutions",
@@ -900,12 +954,6 @@
       "url": "https://baaeed.com/remote-jobs/hikmetli-%D8%B5%D8%A7%D9%86%D8%B9-%D9%85%D8%AD%D8%AA%D9%88%D9%89-%D9%88-%D9%85%D8%AF%D9%8A%D8%B1-%D9%85%D9%88%D9%82%D8%B9",
       "source": "Baaeed",
       "published": "2026-12-05T07:27:37+00:00"
-    },
-    {
-      "title": "Descript: Senior Campaign Marketing Manager",
-      "url": "https://weworkremotely.com/remote-jobs/descript-senior-campaign-marketing-manager",
-      "source": "WWR Marketing",
-      "published": "2026-12-04T18:32:18+00:00"
     }
   ]
 }
