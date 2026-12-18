@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T23:10:10+00:00",
+  "generatedAt": "2026-12-18T02:29:38+00:00",
   "sources": {
     "Baaeed": {
       "ok": false,
-      "checkedAt": "2026-12-17T23:10:10+00:00",
+      "checkedAt": "2026-12-18T02:29:38+00:00",
       "lastSuccess": "2026-12-17T19:50:08+00:00"
     },
     "Mostaql": {
       "ok": false,
-      "checkedAt": "2026-12-17T23:10:10+00:00",
+      "checkedAt": "2026-12-18T02:29:38+00:00",
       "lastSuccess": "2026-12-17T19:50:08+00:00"
     },
     "WWR Marketing": {
       "ok": true,
-      "checkedAt": "2026-12-17T23:10:10+00:00",
-      "lastSuccess": "2026-12-17T23:10:10+00:00"
+      "checkedAt": "2026-12-18T02:29:38+00:00",
+      "lastSuccess": "2026-12-18T02:29:38+00:00"
     },
     "WWR Design": {
       "ok": true,
-      "checkedAt": "2026-12-17T23:10:10+00:00",
-      "lastSuccess": "2026-12-17T23:10:10+00:00"
+      "checkedAt": "2026-12-18T02:29:38+00:00",
+      "lastSuccess": "2026-12-18T02:29:38+00:00"
     },
     "Himalayas": {
       "ok": true,
@@ -34,21 +34,27 @@
     },
     "Scale Army": {
       "ok": true,
-      "checkedAt": "2026-12-17T23:10:10+00:00",
-      "lastSuccess": "2026-12-17T23:10:10+00:00"
+      "checkedAt": "2026-12-18T02:29:38+00:00",
+      "lastSuccess": "2026-12-18T02:29:38+00:00"
     },
     "Mourjan Jeddah": {
       "ok": true,
-      "checkedAt": "2026-12-17T23:10:10+00:00",
-      "lastSuccess": "2026-12-17T23:10:10+00:00"
+      "checkedAt": "2026-12-18T02:29:38+00:00",
+      "lastSuccess": "2026-12-18T02:29:38+00:00"
     },
     "Forasna": {
       "ok": false,
-      "checkedAt": "2026-12-17T23:10:10+00:00",
+      "checkedAt": "2026-12-18T02:29:38+00:00",
       "lastSuccess": null
     }
   },
   "jobs": [
+    {
+      "title": "The Core Collab: Digital Marketing Officer",
+      "url": "https://weworkremotely.com/remote-jobs/the-core-collab-digital-marketing-officer",
+      "source": "WWR Marketing",
+      "published": "2026-12-18T02:01:42+00:00"
+    },
     {
       "title": "Senior Growth Marketing Strategist",
       "url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/b2cb75a0-cb49-454e-b4d5-3a0b4a1de80e",
