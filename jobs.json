@@ -1,54 +1,108 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T08:42:37+00:00",
+  "generatedAt": "2026-12-18T15:25:04+00:00",
   "sources": {
     "Baaeed": {
       "ok": false,
-      "checkedAt": "2026-12-18T08:42:37+00:00",
+      "checkedAt": "2026-12-18T15:25:04+00:00",
       "lastSuccess": "2026-12-17T19:50:08+00:00"
     },
     "Mostaql": {
       "ok": false,
-      "checkedAt": "2026-12-18T08:42:37+00:00",
+      "checkedAt": "2026-12-18T15:25:04+00:00",
       "lastSuccess": "2026-12-17T19:50:08+00:00"
     },
     "WWR Marketing": {
       "ok": true,
-      "checkedAt": "2026-12-18T08:42:37+00:00",
-      "lastSuccess": "2026-12-18T08:42:37+00:00"
+      "checkedAt": "2026-12-18T15:25:04+00:00",
+      "lastSuccess": "2026-12-18T15:25:04+00:00"
     },
     "WWR Design": {
       "ok": true,
-      "checkedAt": "2026-12-18T08:42:37+00:00",
-      "lastSuccess": "2026-12-18T08:42:37+00:00"
+      "checkedAt": "2026-12-18T15:25:04+00:00",
+      "lastSuccess": "2026-12-18T15:25:04+00:00"
     },
     "Himalayas": {
       "ok": true,
-      "checkedAt": "2026-12-17T15:21:23+00:00",
-      "lastSuccess": "2026-12-17T15:21:23+00:00"
+      "checkedAt": "2026-12-18T15:25:04+00:00",
+      "lastSuccess": "2026-12-18T15:25:04+00:00"
     },
     "Remotive": {
       "ok": true,
-      "checkedAt": "2026-12-18T08:42:37+00:00",
-      "lastSuccess": "2026-12-18T08:42:37+00:00"
+      "checkedAt": "2026-12-18T15:25:04+00:00",
+      "lastSuccess": "2026-12-18T15:25:04+00:00"
     },
     "Scale Army": {
       "ok": true,
-      "checkedAt": "2026-12-18T08:42:37+00:00",
-      "lastSuccess": "2026-12-18T08:42:37+00:00"
+      "checkedAt": "2026-12-18T15:25:04+00:00",
+      "lastSuccess": "2026-12-18T15:25:04+00:00"
     },
     "Mourjan Jeddah": {
       "ok": true,
-      "checkedAt": "2026-12-18T08:42:37+00:00",
-      "lastSuccess": "2026-12-18T08:42:37+00:00"
+      "checkedAt": "2026-12-18T15:25:04+00:00",
+      "lastSuccess": "2026-12-18T15:25:04+00:00"
     },
     "Forasna": {
       "ok": false,
-      "checkedAt": "2026-12-18T08:42:37+00:00",
+      "checkedAt": "2026-12-18T15:25:04+00:00",
       "lastSuccess": null
     }
   },
   "jobs": [
+    {
+      "title": "Business Development Executive, Military Recruitment & Marketing Solutions",
+      "url": "https://himalayas.app/companies/eab-education-advisory-board/jobs/business-development-executive-military-recruitment-marketing-solutions",
+      "source": "Himalayas",
+      "published": "2026-12-18T15:06:24+00:00"
+    },
+    {
+      "title": "Marketing Strategist",
+      "url": "https://himalayas.app/companies/boost-media-group/jobs/marketing-strategist",
+      "source": "Himalayas",
+      "published": "2026-12-18T15:05:30+00:00"
+    },
+    {
+      "title": "Senior Integrated Marketing Manager",
+      "url": "https://himalayas.app/companies/gopuff/jobs/senior-integrated-marketing-manager",
+      "source": "Himalayas",
+      "published": "2026-12-18T15:04:13+00:00"
+    },
+    {
+      "title": "Product Marketing Lead",
+      "url": "https://himalayas.app/companies/wevote/jobs/product-marketing-lead",
+      "source": "Himalayas",
+      "published": "2026-12-18T14:56:47+00:00"
+    },
+    {
+      "title": "SEO Specialist – AI SEO, Link Building & Community Engagement",
+      "url": "https://himalayas.app/companies/learntastic/jobs/seo-specialist-ai-seo-link-building-community-engagement-8016031832",
+      "source": "Himalayas",
+      "published": "2026-12-18T14:56:02+00:00"
+    },
+    {
+      "title": "Marketing Event Manager",
+      "url": "https://himalayas.app/companies/irth/jobs/marketing-event-manager",
+      "source": "Himalayas",
+      "published": "2026-12-18T14:47:59+00:00"
+    },
+    {
+      "title": "Graphic Designer (m/w/d)",
+      "url": "https://himalayas.app/companies/rodday-unternehmensgruppe/jobs/graphic-designer-m-w-d",
+      "source": "Himalayas",
+      "published": "2026-12-18T14:30:18+00:00"
+    },
+    {
+      "title": "مناديب تسويق بالعمولة للمكاتب العقارية – بدون دوام",
+      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30846086/",
+      "source": "Mourjan Jeddah",
+      "published": "2026-12-18T11:48:31+00:00"
+    },
+    {
+      "title": "مندوبة مبيعات ميدانية للنساء في جدة – الرحاب، خبرة تسويق",
+      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/25286769/",
+      "source": "Mourjan Jeddah",
+      "published": "2026-12-18T10:20:09+00:00"
+    },
     {
       "title": "The Core Collab: Digital Marketing Officer",
       "url": "https://weworkremotely.com/remote-jobs/the-core-collab-digital-marketing-officer",
