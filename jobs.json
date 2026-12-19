@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T08:30:46+00:00",
+  "generatedAt": "2026-12-19T14:33:53+00:00",
   "sources": {
     "Baaeed": {
       "ok": false,
-      "checkedAt": "2026-12-19T08:30:46+00:00",
+      "checkedAt": "2026-12-19T14:33:53+00:00",
       "lastSuccess": "2026-12-18T23:34:16+00:00"
     },
     "Mostaql": {
       "ok": false,
-      "checkedAt": "2026-12-19T08:30:46+00:00",
+      "checkedAt": "2026-12-19T14:33:53+00:00",
       "lastSuccess": "2026-12-18T23:34:16+00:00"
     },
     "WWR Marketing": {
       "ok": true,
-      "checkedAt": "2026-12-19T08:30:46+00:00",
-      "lastSuccess": "2026-12-19T08:30:46+00:00"
+      "checkedAt": "2026-12-19T14:33:53+00:00",
+      "lastSuccess": "2026-12-19T14:33:53+00:00"
     },
     "WWR Design": {
       "ok": true,
-      "checkedAt": "2026-12-19T08:30:46+00:00",
-      "lastSuccess": "2026-12-19T08:30:46+00:00"
+      "checkedAt": "2026-12-19T14:33:53+00:00",
+      "lastSuccess": "2026-12-19T14:33:53+00:00"
     },
     "Himalayas": {
       "ok": true,
@@ -29,26 +29,74 @@
     },
     "Remotive": {
       "ok": true,
-      "checkedAt": "2026-12-19T08:30:46+00:00",
-      "lastSuccess": "2026-12-19T08:30:46+00:00"
+      "checkedAt": "2026-12-19T14:33:53+00:00",
+      "lastSuccess": "2026-12-19T14:33:53+00:00"
     },
     "Scale Army": {
       "ok": true,
-      "checkedAt": "2026-12-19T08:30:46+00:00",
-      "lastSuccess": "2026-12-19T08:30:46+00:00"
+      "checkedAt": "2026-12-19T14:33:53+00:00",
+      "lastSuccess": "2026-12-19T14:33:53+00:00"
     },
     "Mourjan Jeddah": {
       "ok": true,
-      "checkedAt": "2026-12-19T08:30:46+00:00",
-      "lastSuccess": "2026-12-19T08:30:46+00:00"
+      "checkedAt": "2026-12-19T14:33:53+00:00",
+      "lastSuccess": "2026-12-19T14:33:53+00:00"
     },
     "Forasna": {
       "ok": false,
-      "checkedAt": "2026-12-19T08:30:46+00:00",
+      "checkedAt": "2026-12-19T14:33:53+00:00",
       "lastSuccess": null
     }
   },
   "jobs": [
+    {
+      "title": "مندوب تسويق وتشغيل في جدة – راتب وعمولة وسيارة",
+      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30734194/",
+      "source": "Mourjan Jeddah",
+      "published": "2026-12-19T13:14:18+00:00"
+    },
+    {
+      "title": "مسوقون بالعمولة في الرياض – عمل عن بعد بدون دوام ثابت",
+      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30852269/",
+      "source": "Mourjan Jeddah",
+      "published": "2026-12-19T11:25:50+00:00"
+    },
+    {
+      "title": "تسويق منتجات العناية عن بعد للنساء في جدة – السليمانية",
+      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30429003/",
+      "source": "Mourjan Jeddah",
+      "published": "2026-12-19T11:12:12+00:00"
+    },
+    {
+      "title": "مسوق طبي ميداني في جدة – خبرة في التسويق الطبي",
+      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30852135/",
+      "source": "Mourjan Jeddah",
+      "published": "2026-12-19T11:06:25+00:00"
+    },
+    {
+      "title": "وظائف تسويق بجدة البوادي – مدير تسويق وصانع محتوى وكاتب إعلاني",
+      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30841332/",
+      "source": "Mourjan Jeddah",
+      "published": "2026-12-19T10:56:52+00:00"
+    },
+    {
+      "title": "ClickHouse: Senior Lifecycle Marketing Manager",
+      "url": "https://weworkremotely.com/remote-jobs/clickhouse-senior-lifecycle-marketing-manager",
+      "source": "WWR Marketing",
+      "published": "2026-12-19T10:00:07+00:00"
+    },
+    {
+      "title": "تسويق منتجات عن بعد للسيدات داخل السعودية والإمارات",
+      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/29973576/",
+      "source": "Mourjan Jeddah",
+      "published": "2026-12-19T09:30:10+00:00"
+    },
+    {
+      "title": "مسوقات ميدانيات للعمل بجدة التحلية – عمولة فورية",
+      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30773200/",
+      "source": "Mourjan Jeddah",
+      "published": "2026-12-19T09:04:45+00:00"
+    },
     {
       "title": "موظفات لموقع فساتين نسائية إلكتروني في جدة – تصوير وتسويق",
       "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/28767519/",
@@ -960,12 +1008,6 @@
       "url": "https://weworkremotely.com/remote-jobs/silverback-strategies-seo-team-lead",
       "source": "WWR Marketing",
       "published": "2026-12-05T14:40:05+00:00"
-    },
-    {
-      "title": "Usert cards : مدير تسويق لتطبيق إلكتروني",
-      "url": "https://baaeed.com/remote-jobs/user-cards-%D9%85%D8%AF%D9%8A%D8%B1-%D8%AA%D8%B3%D9%88%D9%8A%D9%82-%D9%84%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A",
-      "source": "Baaeed",
-      "published": "2026-12-05T12:02:37+00:00"
     }
   ]
 }
