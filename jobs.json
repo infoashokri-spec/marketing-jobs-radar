@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T23:34:16+00:00",
+  "generatedAt": "2026-12-19T02:35:43+00:00",
   "sources": {
     "Baaeed": {
-      "ok": true,
-      "checkedAt": "2026-12-18T23:34:16+00:00",
+      "ok": false,
+      "checkedAt": "2026-12-19T02:35:43+00:00",
       "lastSuccess": "2026-12-18T23:34:16+00:00"
     },
     "Mostaql": {
-      "ok": true,
-      "checkedAt": "2026-12-18T23:34:16+00:00",
+      "ok": false,
+      "checkedAt": "2026-12-19T02:35:43+00:00",
       "lastSuccess": "2026-12-18T23:34:16+00:00"
     },
     "WWR Marketing": {
       "ok": true,
-      "checkedAt": "2026-12-18T23:34:16+00:00",
-      "lastSuccess": "2026-12-18T23:34:16+00:00"
+      "checkedAt": "2026-12-19T02:35:43+00:00",
+      "lastSuccess": "2026-12-19T02:35:43+00:00"
     },
     "WWR Design": {
       "ok": true,
-      "checkedAt": "2026-12-18T23:34:16+00:00",
-      "lastSuccess": "2026-12-18T23:34:16+00:00"
+      "checkedAt": "2026-12-19T02:35:43+00:00",
+      "lastSuccess": "2026-12-19T02:35:43+00:00"
     },
     "Himalayas": {
       "ok": true,
@@ -34,21 +34,27 @@
     },
     "Scale Army": {
       "ok": true,
-      "checkedAt": "2026-12-18T23:34:16+00:00",
-      "lastSuccess": "2026-12-18T23:34:16+00:00"
+      "checkedAt": "2026-12-19T02:35:43+00:00",
+      "lastSuccess": "2026-12-19T02:35:43+00:00"
     },
     "Mourjan Jeddah": {
       "ok": true,
-      "checkedAt": "2026-12-18T23:34:16+00:00",
-      "lastSuccess": "2026-12-18T23:34:16+00:00"
+      "checkedAt": "2026-12-19T02:35:43+00:00",
+      "lastSuccess": "2026-12-19T02:35:43+00:00"
     },
     "Forasna": {
       "ok": false,
-      "checkedAt": "2026-12-18T23:34:16+00:00",
+      "checkedAt": "2026-12-19T02:35:43+00:00",
       "lastSuccess": null
     }
   },
   "jobs": [
+    {
+      "title": "Grouse Software Labs Inc: Part Time: Growth & Marketing Manager",
+      "url": "https://weworkremotely.com/remote-jobs/grouse-software-labs-inc-part-time-growth-marketing-manager-4",
+      "source": "WWR Marketing",
+      "published": "2026-12-19T01:17:40+00:00"
+    },
     {
       "title": "تطوير تطبيق موبايل متكامل (نظام نقاط ومهام، أدوات AI، سوق، وتعاون صناع المحتوى) + لوحة تحكم",
       "url": "https://mostaql.com/go/1299368",
