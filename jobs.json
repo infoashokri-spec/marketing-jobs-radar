@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T02:35:43+00:00",
+  "generatedAt": "2026-12-19T08:30:46+00:00",
   "sources": {
     "Baaeed": {
       "ok": false,
-      "checkedAt": "2026-12-19T02:35:43+00:00",
+      "checkedAt": "2026-12-19T08:30:46+00:00",
       "lastSuccess": "2026-12-18T23:34:16+00:00"
     },
     "Mostaql": {
       "ok": false,
-      "checkedAt": "2026-12-19T02:35:43+00:00",
+      "checkedAt": "2026-12-19T08:30:46+00:00",
       "lastSuccess": "2026-12-18T23:34:16+00:00"
     },
     "WWR Marketing": {
       "ok": true,
-      "checkedAt": "2026-12-19T02:35:43+00:00",
-      "lastSuccess": "2026-12-19T02:35:43+00:00"
+      "checkedAt": "2026-12-19T08:30:46+00:00",
+      "lastSuccess": "2026-12-19T08:30:46+00:00"
     },
     "WWR Design": {
       "ok": true,
-      "checkedAt": "2026-12-19T02:35:43+00:00",
-      "lastSuccess": "2026-12-19T02:35:43+00:00"
+      "checkedAt": "2026-12-19T08:30:46+00:00",
+      "lastSuccess": "2026-12-19T08:30:46+00:00"
     },
     "Himalayas": {
       "ok": true,
@@ -29,26 +29,38 @@
     },
     "Remotive": {
       "ok": true,
-      "checkedAt": "2026-12-18T23:34:16+00:00",
-      "lastSuccess": "2026-12-18T23:34:16+00:00"
+      "checkedAt": "2026-12-19T08:30:46+00:00",
+      "lastSuccess": "2026-12-19T08:30:46+00:00"
     },
     "Scale Army": {
       "ok": true,
-      "checkedAt": "2026-12-19T02:35:43+00:00",
-      "lastSuccess": "2026-12-19T02:35:43+00:00"
+      "checkedAt": "2026-12-19T08:30:46+00:00",
+      "lastSuccess": "2026-12-19T08:30:46+00:00"
     },
     "Mourjan Jeddah": {
       "ok": true,
-      "checkedAt": "2026-12-19T02:35:43+00:00",
-      "lastSuccess": "2026-12-19T02:35:43+00:00"
+      "checkedAt": "2026-12-19T08:30:46+00:00",
+      "lastSuccess": "2026-12-19T08:30:46+00:00"
     },
     "Forasna": {
       "ok": false,
-      "checkedAt": "2026-12-19T02:35:43+00:00",
+      "checkedAt": "2026-12-19T08:30:46+00:00",
       "lastSuccess": null
     }
   },
   "jobs": [
+    {
+      "title": "موظفات لموقع فساتين نسائية إلكتروني في جدة – تصوير وتسويق",
+      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/28767519/",
+      "source": "Mourjan Jeddah",
+      "published": "2026-12-19T05:20:42+00:00"
+    },
+    {
+      "title": "TCWGlobal: Product Marketing Manager - B2B SaaS (Enterprise) - Remote",
+      "url": "https://weworkremotely.com/remote-jobs/tcwglobal-product-marketing-manager-b2b-saas-enterprise-remote",
+      "source": "WWR Marketing",
+      "published": "2026-12-19T04:01:31+00:00"
+    },
     {
       "title": "Grouse Software Labs Inc: Part Time: Growth & Marketing Manager",
       "url": "https://weworkremotely.com/remote-jobs/grouse-software-labs-inc-part-time-growth-marketing-manager-4",
@@ -954,18 +966,6 @@
       "url": "https://baaeed.com/remote-jobs/user-cards-%D9%85%D8%AF%D9%8A%D8%B1-%D8%AA%D8%B3%D9%88%D9%8A%D9%82-%D9%84%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A",
       "source": "Baaeed",
       "published": "2026-12-05T12:02:37+00:00"
-    },
-    {
-      "title": "Deepwatch: Senior Product Marketing Consultant - MDR",
-      "url": "https://weworkremotely.com/remote-jobs/deepwatch-senior-product-marketing-consultant-mdr",
-      "source": "WWR Marketing",
-      "published": "2026-12-05T08:20:04+00:00"
-    },
-    {
-      "title": "موقع حكمة لي : صانع محتوى و مدير موقع",
-      "url": "https://baaeed.com/remote-jobs/hikmetli-%D8%B5%D8%A7%D9%86%D8%B9-%D9%85%D8%AD%D8%AA%D9%88%D9%89-%D9%88-%D9%85%D8%AF%D9%8A%D8%B1-%D9%85%D9%88%D9%82%D8%B9",
-      "source": "Baaeed",
-      "published": "2026-12-05T07:27:37+00:00"
     }
   ]
 }
