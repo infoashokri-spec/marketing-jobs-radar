@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T05:17:20+00:00",
+  "generatedAt": "2026-12-20T10:56:19+00:00",
   "sources": {
     "Baaeed": {
       "ok": false,
-      "checkedAt": "2026-12-20T05:17:20+00:00",
+      "checkedAt": "2026-12-20T10:56:19+00:00",
       "lastSuccess": "2026-12-18T23:34:16+00:00"
     },
     "Mostaql": {
       "ok": false,
-      "checkedAt": "2026-12-20T05:17:20+00:00",
+      "checkedAt": "2026-12-20T10:56:19+00:00",
       "lastSuccess": "2026-12-18T23:34:16+00:00"
     },
     "WWR Marketing": {
       "ok": true,
-      "checkedAt": "2026-12-20T05:17:20+00:00",
-      "lastSuccess": "2026-12-20T05:17:20+00:00"
+      "checkedAt": "2026-12-20T10:56:19+00:00",
+      "lastSuccess": "2026-12-20T10:56:19+00:00"
     },
     "WWR Design": {
       "ok": true,
-      "checkedAt": "2026-12-20T05:17:20+00:00",
-      "lastSuccess": "2026-12-20T05:17:20+00:00"
+      "checkedAt": "2026-12-20T10:56:19+00:00",
+      "lastSuccess": "2026-12-20T10:56:19+00:00"
     },
     "Himalayas": {
       "ok": true,
@@ -34,21 +34,27 @@
     },
     "Scale Army": {
       "ok": true,
-      "checkedAt": "2026-12-20T05:17:20+00:00",
-      "lastSuccess": "2026-12-20T05:17:20+00:00"
+      "checkedAt": "2026-12-20T10:56:19+00:00",
+      "lastSuccess": "2026-12-20T10:56:19+00:00"
     },
     "Mourjan Jeddah": {
       "ok": true,
-      "checkedAt": "2026-12-20T05:17:20+00:00",
-      "lastSuccess": "2026-12-20T05:17:20+00:00"
+      "checkedAt": "2026-12-20T10:56:19+00:00",
+      "lastSuccess": "2026-12-20T10:56:19+00:00"
     },
     "Forasna": {
       "ok": false,
-      "checkedAt": "2026-12-20T05:17:20+00:00",
+      "checkedAt": "2026-12-20T10:56:19+00:00",
       "lastSuccess": null
     }
   },
   "jobs": [
+    {
+      "title": "مجتمع تسويق وريادة أعمال في جدة – تبادل أفكار وخبرات",
+      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30751863/",
+      "source": "Mourjan Jeddah",
+      "published": "2026-12-20T09:26:36+00:00"
+    },
     {
       "title": "US Marketing Director, Oncology",
       "url": "https://himalayas.app/companies/amgen/jobs/us-marketing-director-oncology",
@@ -738,12 +744,6 @@
       "url": "https://mostaql.com/go/1299041",
       "source": "Mostaql",
       "published": "2026-12-14T17:20:45+00:00"
-    },
-    {
-      "title": "مجتمع تسويق وريادة أعمال في جدة – تبادل أفكار وخبرات",
-      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30751863/",
-      "source": "Mourjan Jeddah",
-      "published": "2026-12-14T16:27:04+00:00"
     },
     {
       "title": "تصميم داخل وخارجي",
