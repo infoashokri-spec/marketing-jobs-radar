@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T19:57:34+00:00",
+  "generatedAt": "2026-12-20T23:22:17+00:00",
   "sources": {
     "Baaeed": {
-      "ok": true,
-      "checkedAt": "2026-12-20T19:57:34+00:00",
+      "ok": false,
+      "checkedAt": "2026-12-20T23:22:17+00:00",
       "lastSuccess": "2026-12-20T19:57:34+00:00"
     },
     "Mostaql": {
-      "ok": true,
-      "checkedAt": "2026-12-20T19:57:34+00:00",
+      "ok": false,
+      "checkedAt": "2026-12-20T23:22:17+00:00",
       "lastSuccess": "2026-12-20T19:57:34+00:00"
     },
     "WWR Marketing": {
       "ok": true,
-      "checkedAt": "2026-12-20T19:57:34+00:00",
-      "lastSuccess": "2026-12-20T19:57:34+00:00"
+      "checkedAt": "2026-12-20T23:22:17+00:00",
+      "lastSuccess": "2026-12-20T23:22:17+00:00"
     },
     "WWR Design": {
       "ok": true,
-      "checkedAt": "2026-12-20T19:57:34+00:00",
-      "lastSuccess": "2026-12-20T19:57:34+00:00"
+      "checkedAt": "2026-12-20T23:22:17+00:00",
+      "lastSuccess": "2026-12-20T23:22:17+00:00"
     },
     "Himalayas": {
       "ok": true,
@@ -29,22 +29,22 @@
     },
     "Remotive": {
       "ok": true,
-      "checkedAt": "2026-12-20T16:03:29+00:00",
-      "lastSuccess": "2026-12-20T16:03:29+00:00"
+      "checkedAt": "2026-12-20T23:22:17+00:00",
+      "lastSuccess": "2026-12-20T23:22:17+00:00"
     },
     "Scale Army": {
       "ok": true,
-      "checkedAt": "2026-12-20T19:57:34+00:00",
-      "lastSuccess": "2026-12-20T19:57:34+00:00"
+      "checkedAt": "2026-12-20T23:22:17+00:00",
+      "lastSuccess": "2026-12-20T23:22:17+00:00"
     },
     "Mourjan Jeddah": {
       "ok": true,
-      "checkedAt": "2026-12-20T19:57:34+00:00",
-      "lastSuccess": "2026-12-20T19:57:34+00:00"
+      "checkedAt": "2026-12-20T23:22:17+00:00",
+      "lastSuccess": "2026-12-20T23:22:17+00:00"
     },
     "Forasna": {
       "ok": false,
-      "checkedAt": "2026-12-20T19:57:34+00:00",
+      "checkedAt": "2026-12-20T23:22:17+00:00",
       "lastSuccess": null
     }
   },
