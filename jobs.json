@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T10:56:19+00:00",
+  "generatedAt": "2026-12-20T16:03:29+00:00",
   "sources": {
     "Baaeed": {
       "ok": false,
-      "checkedAt": "2026-12-20T10:56:19+00:00",
+      "checkedAt": "2026-12-20T16:03:29+00:00",
       "lastSuccess": "2026-12-18T23:34:16+00:00"
     },
     "Mostaql": {
       "ok": false,
-      "checkedAt": "2026-12-20T10:56:19+00:00",
+      "checkedAt": "2026-12-20T16:03:29+00:00",
       "lastSuccess": "2026-12-18T23:34:16+00:00"
     },
     "WWR Marketing": {
       "ok": true,
-      "checkedAt": "2026-12-20T10:56:19+00:00",
-      "lastSuccess": "2026-12-20T10:56:19+00:00"
+      "checkedAt": "2026-12-20T16:03:29+00:00",
+      "lastSuccess": "2026-12-20T16:03:29+00:00"
     },
     "WWR Design": {
       "ok": true,
-      "checkedAt": "2026-12-20T10:56:19+00:00",
-      "lastSuccess": "2026-12-20T10:56:19+00:00"
+      "checkedAt": "2026-12-20T16:03:29+00:00",
+      "lastSuccess": "2026-12-20T16:03:29+00:00"
     },
     "Himalayas": {
       "ok": true,
@@ -29,26 +29,44 @@
     },
     "Remotive": {
       "ok": true,
-      "checkedAt": "2026-12-20T05:17:20+00:00",
-      "lastSuccess": "2026-12-20T05:17:20+00:00"
+      "checkedAt": "2026-12-20T16:03:29+00:00",
+      "lastSuccess": "2026-12-20T16:03:29+00:00"
     },
     "Scale Army": {
       "ok": true,
-      "checkedAt": "2026-12-20T10:56:19+00:00",
-      "lastSuccess": "2026-12-20T10:56:19+00:00"
+      "checkedAt": "2026-12-20T16:03:29+00:00",
+      "lastSuccess": "2026-12-20T16:03:29+00:00"
     },
     "Mourjan Jeddah": {
       "ok": true,
-      "checkedAt": "2026-12-20T10:56:19+00:00",
-      "lastSuccess": "2026-12-20T10:56:19+00:00"
+      "checkedAt": "2026-12-20T16:03:29+00:00",
+      "lastSuccess": "2026-12-20T16:03:29+00:00"
     },
     "Forasna": {
       "ok": false,
-      "checkedAt": "2026-12-20T10:56:19+00:00",
+      "checkedAt": "2026-12-20T16:03:29+00:00",
       "lastSuccess": null
     }
   },
   "jobs": [
+    {
+      "title": "مسوق إلكتروني وسوشيال ميديا في جدة حي الصفا – خبرة قوية",
+      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30778871/",
+      "source": "Mourjan Jeddah",
+      "published": "2026-12-20T15:02:21+00:00"
+    },
+    {
+      "title": "Rigdon Inc.: Sales & Marketing Specialist",
+      "url": "https://weworkremotely.com/remote-jobs/rigdon-inc-sales-marketing-specialist",
+      "source": "WWR Marketing",
+      "published": "2026-12-20T15:01:48+00:00"
+    },
+    {
+      "title": "أخصائية تسويق في جدة – راتب مجز حسب المؤهل والخبرة",
+      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30858471/",
+      "source": "Mourjan Jeddah",
+      "published": "2026-12-20T11:53:10+00:00"
+    },
     {
       "title": "مجتمع تسويق وريادة أعمال في جدة – تبادل أفكار وخبرات",
       "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30751863/",
@@ -594,12 +612,6 @@
       "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30828564/",
       "source": "Mourjan Jeddah",
       "published": "2026-12-15T11:28:59+00:00"
-    },
-    {
-      "title": "مسوق إلكتروني وسوشيال ميديا في جدة حي الصفا – خبرة قوية",
-      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30778871/",
-      "source": "Mourjan Jeddah",
-      "published": "2026-12-15T10:23:58+00:00"
     },
     {
       "title": "تصميم فيديو على أدوبي بريمير",
