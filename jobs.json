@@ -1,31 +1,31 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T16:03:29+00:00",
+  "generatedAt": "2026-12-20T19:57:34+00:00",
   "sources": {
     "Baaeed": {
-      "ok": false,
-      "checkedAt": "2026-12-20T16:03:29+00:00",
-      "lastSuccess": "2026-12-18T23:34:16+00:00"
+      "ok": true,
+      "checkedAt": "2026-12-20T19:57:34+00:00",
+      "lastSuccess": "2026-12-20T19:57:34+00:00"
     },
     "Mostaql": {
-      "ok": false,
-      "checkedAt": "2026-12-20T16:03:29+00:00",
-      "lastSuccess": "2026-12-18T23:34:16+00:00"
+      "ok": true,
+      "checkedAt": "2026-12-20T19:57:34+00:00",
+      "lastSuccess": "2026-12-20T19:57:34+00:00"
     },
     "WWR Marketing": {
       "ok": true,
-      "checkedAt": "2026-12-20T16:03:29+00:00",
-      "lastSuccess": "2026-12-20T16:03:29+00:00"
+      "checkedAt": "2026-12-20T19:57:34+00:00",
+      "lastSuccess": "2026-12-20T19:57:34+00:00"
     },
     "WWR Design": {
       "ok": true,
-      "checkedAt": "2026-12-20T16:03:29+00:00",
-      "lastSuccess": "2026-12-20T16:03:29+00:00"
+      "checkedAt": "2026-12-20T19:57:34+00:00",
+      "lastSuccess": "2026-12-20T19:57:34+00:00"
     },
     "Himalayas": {
       "ok": true,
-      "checkedAt": "2026-12-19T18:45:23+00:00",
-      "lastSuccess": "2026-12-19T18:45:23+00:00"
+      "checkedAt": "2026-12-20T19:57:34+00:00",
+      "lastSuccess": "2026-12-20T19:57:34+00:00"
     },
     "Remotive": {
       "ok": true,
@@ -34,21 +34,105 @@
     },
     "Scale Army": {
       "ok": true,
-      "checkedAt": "2026-12-20T16:03:29+00:00",
-      "lastSuccess": "2026-12-20T16:03:29+00:00"
+      "checkedAt": "2026-12-20T19:57:34+00:00",
+      "lastSuccess": "2026-12-20T19:57:34+00:00"
     },
     "Mourjan Jeddah": {
       "ok": true,
-      "checkedAt": "2026-12-20T16:03:29+00:00",
-      "lastSuccess": "2026-12-20T16:03:29+00:00"
+      "checkedAt": "2026-12-20T19:57:34+00:00",
+      "lastSuccess": "2026-12-20T19:57:34+00:00"
     },
     "Forasna": {
       "ok": false,
-      "checkedAt": "2026-12-20T16:03:29+00:00",
+      "checkedAt": "2026-12-20T19:57:34+00:00",
       "lastSuccess": null
     }
   },
   "jobs": [
+    {
+      "title": "مندوب تسويق عقاري بالعمولة – بدون دوام في حي الصفا",
+      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30846086/",
+      "source": "Mourjan Jeddah",
+      "published": "2026-12-20T19:46:33+00:00"
+    },
+    {
+      "title": "تصميم وتطوير خريطة باركور احترافية في Fortnite",
+      "url": "https://mostaql.com/go/1300047",
+      "source": "Mostaql",
+      "published": "2026-12-20T19:39:48+00:00"
+    },
+    {
+      "title": "[Remote] SEO/GEO Account Strategist (Legal Industry exp req)",
+      "url": "https://himalayas.app/companies/twiceasnice-recruiting/jobs/remote-seo-geo-account-strategist-legal-industry-exp-req",
+      "source": "Himalayas",
+      "published": "2026-12-20T19:37:41+00:00"
+    },
+    {
+      "title": "Director of Marketing",
+      "url": "https://himalayas.app/companies/fullthrottle-ai/jobs/director-of-marketing",
+      "source": "Himalayas",
+      "published": "2026-12-20T19:36:23+00:00"
+    },
+    {
+      "title": "Content strategist",
+      "url": "https://himalayas.app/companies/purple-rain/jobs/content-strategist",
+      "source": "Himalayas",
+      "published": "2026-12-20T19:30:46+00:00"
+    },
+    {
+      "title": "Video Editor",
+      "url": "https://himalayas.app/companies/planetscale/jobs/video-editor",
+      "source": "Himalayas",
+      "published": "2026-12-20T19:30:43+00:00"
+    },
+    {
+      "title": "Marketing Technology Program Manager",
+      "url": "https://himalayas.app/companies/stripe/jobs/marketing-technology-program-manager",
+      "source": "Himalayas",
+      "published": "2026-12-20T19:30:41+00:00"
+    },
+    {
+      "title": "Media Buyer محترف في التجارة الإلكترونية (E-commerce)",
+      "url": "https://mostaql.com/go/1300037",
+      "source": "Mostaql",
+      "published": "2026-12-20T18:25:59+00:00"
+    },
+    {
+      "title": "إعداد مخطط عام وتصميم تصوري وعرض استثماري لمشروع حديقة وبحيرة ومساحات تجارية تأجيرية",
+      "url": "https://mostaql.com/go/1300028",
+      "source": "Mostaql",
+      "published": "2026-12-20T18:04:42+00:00"
+    },
+    {
+      "title": "garden3d: Motion Designer",
+      "url": "https://weworkremotely.com/remote-jobs/garden3d-motion-designer",
+      "source": "WWR Design",
+      "published": "2026-12-20T16:23:58+00:00"
+    },
+    {
+      "title": "ميديا باير في الحمراء – خبرة في السوق السعودي وإدارة الحملات",
+      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30859850/",
+      "source": "Mourjan Jeddah",
+      "published": "2026-12-20T16:09:26+00:00"
+    },
+    {
+      "title": "تصميم وتوحيد تطبيقات الهوية البصرية الحالية Corporate Brand Applications Design & Standardization",
+      "url": "https://mostaql.com/go/1300010",
+      "source": "Mostaql",
+      "published": "2026-12-20T15:44:56+00:00"
+    },
+    {
+      "title": "مطلوب مدير/ة محتوى إبداعي لبرنامج حواري جديد",
+      "url": "https://mostaql.com/go/1300006",
+      "source": "Mostaql",
+      "published": "2026-12-20T15:42:32+00:00"
+    },
+    {
+      "title": "مطلوب مدير تسويق رقمي لمتجر شموع أردني (محتوى + إعلانات + رد على العملاء)",
+      "url": "https://mostaql.com/go/1300000",
+      "source": "Mostaql",
+      "published": "2026-12-20T15:03:57+00:00"
+    },
     {
       "title": "مسوق إلكتروني وسوشيال ميديا في جدة حي الصفا – خبرة قوية",
       "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30778871/",
@@ -60,6 +144,12 @@
       "url": "https://weworkremotely.com/remote-jobs/rigdon-inc-sales-marketing-specialist",
       "source": "WWR Marketing",
       "published": "2026-12-20T15:01:48+00:00"
+    },
+    {
+      "title": "تصميم تقرير سنوي لجمعية بر خيرية",
+      "url": "https://mostaql.com/go/1046822",
+      "source": "Mostaql",
+      "published": "2026-12-20T14:59:08+00:00"
     },
     {
       "title": "أخصائية تسويق في جدة – راتب مجز حسب المؤهل والخبرة",
@@ -96,6 +186,12 @@
       "url": "https://himalayas.app/companies/genesys/jobs/social-media-manager",
       "source": "Himalayas",
       "published": "2026-12-19T18:39:03+00:00"
+    },
+    {
+      "title": "رخاء المطابخ : Meta Media Buyer",
+      "url": "https://baaeed.com/remote-jobs/rakhaakitchens-meta-media-buyer",
+      "source": "Baaeed",
+      "published": "2026-12-19T14:25:43+00:00"
     },
     {
       "title": "مندوب تسويق وتشغيل في جدة – راتب وعمولة وسيارة",
@@ -264,12 +360,6 @@
       "url": "https://himalayas.app/companies/rodday-unternehmensgruppe/jobs/graphic-designer-m-w-d",
       "source": "Himalayas",
       "published": "2026-12-18T14:30:18+00:00"
-    },
-    {
-      "title": "مناديب تسويق بالعمولة للمكاتب العقارية – بدون دوام",
-      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30846086/",
-      "source": "Mourjan Jeddah",
-      "published": "2026-12-18T11:48:31+00:00"
     },
     {
       "title": "مندوبة مبيعات ميدانية للنساء في جدة – الرحاب، خبرة تسويق",
@@ -1026,12 +1116,6 @@
       "url": "https://weworkremotely.com/remote-jobs/coinbase-product-marketing-manager-emea",
       "source": "WWR Marketing",
       "published": "2026-12-07T06:01:44+00:00"
-    },
-    {
-      "title": "Stripe: Marketing Technology Program Manager",
-      "url": "https://weworkremotely.com/remote-jobs/stripe-marketing-technology-program-manager",
-      "source": "WWR Marketing",
-      "published": "2026-12-06T18:33:13+00:00"
     }
   ]
 }
