@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T23:22:17+00:00",
+  "generatedAt": "2026-12-21T02:34:47+00:00",
   "sources": {
     "Baaeed": {
-      "ok": false,
-      "checkedAt": "2026-12-20T23:22:17+00:00",
-      "lastSuccess": "2026-12-20T19:57:34+00:00"
+      "ok": true,
+      "checkedAt": "2026-12-21T02:34:47+00:00",
+      "lastSuccess": "2026-12-21T02:34:47+00:00"
     },
     "Mostaql": {
-      "ok": false,
-      "checkedAt": "2026-12-20T23:22:17+00:00",
-      "lastSuccess": "2026-12-20T19:57:34+00:00"
+      "ok": true,
+      "checkedAt": "2026-12-21T02:34:47+00:00",
+      "lastSuccess": "2026-12-21T02:34:47+00:00"
     },
     "WWR Marketing": {
       "ok": true,
-      "checkedAt": "2026-12-20T23:22:17+00:00",
-      "lastSuccess": "2026-12-20T23:22:17+00:00"
+      "checkedAt": "2026-12-21T02:34:47+00:00",
+      "lastSuccess": "2026-12-21T02:34:47+00:00"
     },
     "WWR Design": {
       "ok": true,
-      "checkedAt": "2026-12-20T23:22:17+00:00",
-      "lastSuccess": "2026-12-20T23:22:17+00:00"
+      "checkedAt": "2026-12-21T02:34:47+00:00",
+      "lastSuccess": "2026-12-21T02:34:47+00:00"
     },
     "Himalayas": {
       "ok": true,
@@ -34,21 +34,45 @@
     },
     "Scale Army": {
       "ok": true,
-      "checkedAt": "2026-12-20T23:22:17+00:00",
-      "lastSuccess": "2026-12-20T23:22:17+00:00"
+      "checkedAt": "2026-12-21T02:34:47+00:00",
+      "lastSuccess": "2026-12-21T02:34:47+00:00"
     },
     "Mourjan Jeddah": {
       "ok": true,
-      "checkedAt": "2026-12-20T23:22:17+00:00",
-      "lastSuccess": "2026-12-20T23:22:17+00:00"
+      "checkedAt": "2026-12-21T02:34:47+00:00",
+      "lastSuccess": "2026-12-21T02:34:47+00:00"
     },
     "Forasna": {
       "ok": false,
-      "checkedAt": "2026-12-20T23:22:17+00:00",
+      "checkedAt": "2026-12-21T02:34:47+00:00",
       "lastSuccess": null
     }
   },
   "jobs": [
+    {
+      "title": "مطلوب مسوق محترف لإدارة وتحسين الحملات الإعلانية",
+      "url": "https://mostaql.com/go/1299991",
+      "source": "Mostaql",
+      "published": "2026-12-20T21:11:06+00:00"
+    },
+    {
+      "title": "تصميم 2 لوحات اعلانية لواجهة سوبر ماركت",
+      "url": "https://mostaql.com/go/1300056",
+      "source": "Mostaql",
+      "published": "2026-12-20T21:06:58+00:00"
+    },
+    {
+      "title": "تصميم اتاتشمنت سني واختباره على نماذج STL بقياس القوى وإعداد تقرير هندسي (FEA)",
+      "url": "https://mostaql.com/go/1300055",
+      "source": "Mostaql",
+      "published": "2026-12-20T21:06:42+00:00"
+    },
+    {
+      "title": "تصميم هوية بصرية كاملة (A-Z) لمنصة SaaS نظام اداره عيادات وقطاع خدمات بالذكاء الاصطناعي",
+      "url": "https://mostaql.com/go/1299211",
+      "source": "Mostaql",
+      "published": "2026-12-20T20:48:31+00:00"
+    },
     {
       "title": "مندوب تسويق عقاري بالعمولة – بدون دوام في حي الصفا",
       "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30846086/",
