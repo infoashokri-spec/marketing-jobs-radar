@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T02:34:47+00:00",
+  "generatedAt": "2026-12-21T09:36:05+00:00",
   "sources": {
     "Baaeed": {
-      "ok": true,
-      "checkedAt": "2026-12-21T02:34:47+00:00",
+      "ok": false,
+      "checkedAt": "2026-12-21T09:36:05+00:00",
       "lastSuccess": "2026-12-21T02:34:47+00:00"
     },
     "Mostaql": {
-      "ok": true,
-      "checkedAt": "2026-12-21T02:34:47+00:00",
+      "ok": false,
+      "checkedAt": "2026-12-21T09:36:05+00:00",
       "lastSuccess": "2026-12-21T02:34:47+00:00"
     },
     "WWR Marketing": {
       "ok": true,
-      "checkedAt": "2026-12-21T02:34:47+00:00",
-      "lastSuccess": "2026-12-21T02:34:47+00:00"
+      "checkedAt": "2026-12-21T09:36:05+00:00",
+      "lastSuccess": "2026-12-21T09:36:05+00:00"
     },
     "WWR Design": {
       "ok": true,
-      "checkedAt": "2026-12-21T02:34:47+00:00",
-      "lastSuccess": "2026-12-21T02:34:47+00:00"
+      "checkedAt": "2026-12-21T09:36:05+00:00",
+      "lastSuccess": "2026-12-21T09:36:05+00:00"
     },
     "Himalayas": {
       "ok": true,
@@ -29,26 +29,44 @@
     },
     "Remotive": {
       "ok": true,
-      "checkedAt": "2026-12-20T23:22:17+00:00",
-      "lastSuccess": "2026-12-20T23:22:17+00:00"
+      "checkedAt": "2026-12-21T09:36:05+00:00",
+      "lastSuccess": "2026-12-21T09:36:05+00:00"
     },
     "Scale Army": {
       "ok": true,
-      "checkedAt": "2026-12-21T02:34:47+00:00",
-      "lastSuccess": "2026-12-21T02:34:47+00:00"
+      "checkedAt": "2026-12-21T09:36:05+00:00",
+      "lastSuccess": "2026-12-21T09:36:05+00:00"
     },
     "Mourjan Jeddah": {
       "ok": true,
-      "checkedAt": "2026-12-21T02:34:47+00:00",
-      "lastSuccess": "2026-12-21T02:34:47+00:00"
+      "checkedAt": "2026-12-21T09:36:05+00:00",
+      "lastSuccess": "2026-12-21T09:36:05+00:00"
     },
     "Forasna": {
       "ok": false,
-      "checkedAt": "2026-12-21T02:34:47+00:00",
+      "checkedAt": "2026-12-21T09:36:05+00:00",
       "lastSuccess": null
     }
   },
   "jobs": [
+    {
+      "title": "5 مسوقات للعمل من المنزل – تسويق منتجات طبيعية بالعمولة",
+      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30677301/",
+      "source": "Mourjan Jeddah",
+      "published": "2026-12-21T09:33:52+00:00"
+    },
+    {
+      "title": "مندوب مبيعات وتسويق للدجاج المبرد في جدة - راتب وعمولة وسكن",
+      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30862507/",
+      "source": "Mourjan Jeddah",
+      "published": "2026-12-21T07:07:11+00:00"
+    },
+    {
+      "title": "مسوق مبيعات B2B في جدة الحمدانية – راتب ثابت وعمولات مجزية",
+      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30861958/",
+      "source": "Mourjan Jeddah",
+      "published": "2026-12-21T05:20:18+00:00"
+    },
     {
       "title": "مطلوب مسوق محترف لإدارة وتحسين الحملات الإعلانية",
       "url": "https://mostaql.com/go/1299991",
@@ -1134,12 +1152,6 @@
       "url": "https://weworkremotely.com/remote-jobs/lunavia-ai-drama-video-editor-2-5k-3k-mo-base-of-ad-spend-uncapped",
       "source": "WWR Marketing",
       "published": "2026-12-07T14:11:25+00:00"
-    },
-    {
-      "title": "Coinbase: Product Marketing Manager - EMEA",
-      "url": "https://weworkremotely.com/remote-jobs/coinbase-product-marketing-manager-emea",
-      "source": "WWR Marketing",
-      "published": "2026-12-07T06:01:44+00:00"
     }
   ]
 }
