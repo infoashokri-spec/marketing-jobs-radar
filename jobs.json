@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T09:36:05+00:00",
+  "generatedAt": "2026-12-21T19:25:01+00:00",
   "sources": {
     "Baaeed": {
       "ok": false,
-      "checkedAt": "2026-12-21T09:36:05+00:00",
+      "checkedAt": "2026-12-21T19:25:01+00:00",
       "lastSuccess": "2026-12-21T02:34:47+00:00"
     },
     "Mostaql": {
       "ok": false,
-      "checkedAt": "2026-12-21T09:36:05+00:00",
+      "checkedAt": "2026-12-21T19:25:01+00:00",
       "lastSuccess": "2026-12-21T02:34:47+00:00"
     },
     "WWR Marketing": {
       "ok": true,
-      "checkedAt": "2026-12-21T09:36:05+00:00",
-      "lastSuccess": "2026-12-21T09:36:05+00:00"
+      "checkedAt": "2026-12-21T19:25:01+00:00",
+      "lastSuccess": "2026-12-21T19:25:01+00:00"
     },
     "WWR Design": {
       "ok": true,
-      "checkedAt": "2026-12-21T09:36:05+00:00",
-      "lastSuccess": "2026-12-21T09:36:05+00:00"
+      "checkedAt": "2026-12-21T19:25:01+00:00",
+      "lastSuccess": "2026-12-21T19:25:01+00:00"
     },
     "Himalayas": {
       "ok": true,
@@ -29,26 +29,56 @@
     },
     "Remotive": {
       "ok": true,
-      "checkedAt": "2026-12-21T09:36:05+00:00",
-      "lastSuccess": "2026-12-21T09:36:05+00:00"
+      "checkedAt": "2026-12-21T19:25:01+00:00",
+      "lastSuccess": "2026-12-21T19:25:01+00:00"
     },
     "Scale Army": {
       "ok": true,
-      "checkedAt": "2026-12-21T09:36:05+00:00",
-      "lastSuccess": "2026-12-21T09:36:05+00:00"
+      "checkedAt": "2026-12-21T19:25:01+00:00",
+      "lastSuccess": "2026-12-21T19:25:01+00:00"
     },
     "Mourjan Jeddah": {
       "ok": true,
-      "checkedAt": "2026-12-21T09:36:05+00:00",
-      "lastSuccess": "2026-12-21T09:36:05+00:00"
+      "checkedAt": "2026-12-21T19:25:01+00:00",
+      "lastSuccess": "2026-12-21T19:25:01+00:00"
     },
     "Forasna": {
       "ok": false,
-      "checkedAt": "2026-12-21T09:36:05+00:00",
+      "checkedAt": "2026-12-21T19:25:01+00:00",
       "lastSuccess": null
     }
   },
   "jobs": [
+    {
+      "title": "عمل من المنزل في تسويق المنتجات بجدة – الروابي بنظام عمولة",
+      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30866010/",
+      "source": "Mourjan Jeddah",
+      "published": "2026-12-21T17:00:35+00:00"
+    },
+    {
+      "title": "أخصائي تسويق سعودي في جدة حي الفيصلية – توزيع مواد غذائية",
+      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30865204/",
+      "source": "Mourjan Jeddah",
+      "published": "2026-12-21T14:25:02+00:00"
+    },
+    {
+      "title": "أخصائي مبيعات في أبحر الشمالية، شمال جدة – مهام بيعية وتسويقية",
+      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30864596/",
+      "source": "Mourjan Jeddah",
+      "published": "2026-12-21T12:42:19+00:00"
+    },
+    {
+      "title": "صانع محتوى ومقدم في العزيزية، جدة – ظهور أمام الكاميرا",
+      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30566162/",
+      "source": "Mourjan Jeddah",
+      "published": "2026-12-21T12:11:30+00:00"
+    },
+    {
+      "title": "Halo Collar: Copywriter",
+      "url": "https://weworkremotely.com/remote-jobs/halo-collar-copywriter",
+      "source": "WWR Marketing",
+      "published": "2026-12-21T11:51:24+00:00"
+    },
     {
       "title": "5 مسوقات للعمل من المنزل – تسويق منتجات طبيعية بالعمولة",
       "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30677301/",
@@ -794,7 +824,7 @@
       "published": "2026-12-15T02:02:41+00:00"
     },
     {
-      "title": "DTC Growth Marketing Specialist | Part-time",
+      "title": "DTC Growth Marketing Specialist | Part-time | Eng <> Spanish Bilingual",
       "url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/04b2eda3-2e8a-4652-ac88-480c47717122",
       "source": "Scale Army",
       "published": "2026-12-15T00:08:41.427000+00:00"
@@ -1134,24 +1164,6 @@
       "url": "https://weworkremotely.com/remote-jobs/pulse-id-apac-lead-generation-manager-e-commerce-digital-platforms",
       "source": "WWR Marketing",
       "published": "2026-12-07T20:20:08+00:00"
-    },
-    {
-      "title": "Grafana Labs: Regional Marketing Associate | East or Central US | Remote",
-      "url": "https://weworkremotely.com/remote-jobs/grafana-labs-regional-marketing-associate-east-or-central-us-remote",
-      "source": "WWR Marketing",
-      "published": "2026-12-07T18:32:49+00:00"
-    },
-    {
-      "title": "Marketing Operations & Automation Specialist",
-      "url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/c68d590f-4797-4a5f-8a54-4aa0eef76bcf",
-      "source": "Scale Army",
-      "published": "2026-12-07T17:27:23.413000+00:00"
-    },
-    {
-      "title": "Lunavia: AI Drama Video Editor - $2.5K–$3K/mo Base + % of Ad Spend + Uncapped Bonuses (Full-Time, Remote)",
-      "url": "https://weworkremotely.com/remote-jobs/lunavia-ai-drama-video-editor-2-5k-3k-mo-base-of-ad-spend-uncapped",
-      "source": "WWR Marketing",
-      "published": "2026-12-07T14:11:25+00:00"
     }
   ]
 }
