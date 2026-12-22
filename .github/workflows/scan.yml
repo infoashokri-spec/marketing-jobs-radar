@@ -19,20 +19,25 @@ jobs:
   public-pages:
     if: github.ref == 'refs/heads/main' && (github.event_name != 'schedule' || github.event.schedule == '7 * * * *')
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 9
     permissions:
       contents: read
     steps:
       - uses: actions/checkout@v6
         with:
           persist-credentials: false
-      - run: |
+      - name: Install the public board extractor
+        run: |
           python3 -m venv "$RUNNER_TEMP/jobenv"
           source "$RUNNER_TEMP/jobenv/bin/activate"
           pip install -q 'crawlee[parsel,playwright]==1.11.9' 'playwright==1.66.1'
-          python -m playwright install --with-deps firefox
           python -m unittest test_scan.BaytExtraction
-          python render_jobs.py
+      - name: Install Firefox
+        run: '"$RUNNER_TEMP/jobenv/bin/python" -m playwright install --with-deps firefox'
+      - name: Read job listings and public metadata
+        run: |
+          source "$RUNNER_TEMP/jobenv/bin/activate"
+          python -u render_jobs.py
       - uses: actions/upload-artifact@v4
         with:
           name: board-listings
