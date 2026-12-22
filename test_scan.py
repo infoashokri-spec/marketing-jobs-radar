@@ -8,6 +8,33 @@ from scan import SOURCES, UTC, read_rows, select
 
 
 class TestScan(unittest.TestCase):
+    def test_retry_and_recovery(self):
+        import snapshot
+        now = dt.datetime.now(UTC).replace(microsecond=0)
+        prev = dict(sources={"Himalayas":dict(ok=False,checkedAt=now.isoformat())})
+        calls = []
+        def fetcher(src):
+            calls.append(src[0])
+            return {}, '0 / 1'
+        snapshot.build(prev, now+dt.timedelta(minutes=14), fetcher)
+        self.assertNotIn("Himalayas", calls)
+        result = snapshot.build(prev, now+dt.timedelta(minutes=15), fetcher)
+        self.assertIn("Himalayas", calls)
+        self.assertEqual(result['sources']['Himalayas']['failures'],0)
+
+    def test_employer_home(self):
+        from render_jobs import employer_home, listings
+        org = dict(name="Example Group",sameAs=["https://www.linkedin.com/company/example","https://www.example.org/about?ref=private"])
+        self.assertEqual(employer_home(org),"https://example.org/")
+        for url in ["https://staff@example.org/", "https://localhost/", "https://10.0.0.1/", "https://example.org:42/","https://www.bayt.com/"]:
+            self.assertFalse(employer_home(dict(name=org["name"],url=url)))
+        now = dt.datetime.now(UTC)
+        card = dict(url="https://www.bayt.com/ar/egypt/jobs/marketing-123456/",title="SEO Manager",
+                    company=org["name"], published=now.isoformat(),publicEmployer=employer_home(org))
+        self.assertNotIn('publicEmployer',listings("Bayt",[card],now)[card['url']])
+        card['detailVerified']=True
+        self.assertEqual(listings("Bayt",[card],now)[card['url']]['publicEmployer'],"https://example.org/")
+
     @patch("scan.time.sleep")
     def test_empty_feed_is_retried_once(self, wait):
         xml = b"<rss><channel><item><title>SEO</title></item></channel></rss>"

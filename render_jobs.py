@@ -55,6 +55,29 @@ def when(card, now):
     return (now - dt.timedelta(minutes=size*min(10000,count))).isoformat(), True
 
 
+def employer_home(org):
+    """Only public company origins, without tracking parameters or user data."""
+    if not isinstance(org, dict) or not public_label(org.get('name')):
+        return ''
+    for group in (org.get('url'), org.get('sameAs')):
+        for value in group[:6] if isinstance(group, list) else [group]:
+            if not isinstance(value, str) or len(value) > 1000:
+                continue
+            try:
+                url = urlsplit(value)
+                host = (url.hostname or '').removeprefix('www.')
+                if url.scheme not in ('https', 'http') or url.username is not None or url.port is not None:
+                    continue
+            except ValueError:
+                continue
+            if len(host) > 240 or not re.fullmatch(r'(?:[a-z0-9][a-z0-9-]{0,62}\.)+[a-z]{2,24}',host):
+                continue
+            if re.search(r'\d{8}|(?:^|\.)(?:localhost|local|internal|example|invalid|test|facebook.com|linkedin.com|twitter.com|x.com|instagram.com|t.me|wa.me|youtu.be|youtube.com|bayt.com|forasna.com|jbscv.com|sabbar.com|google.com|goo.gl|bit.ly|whatsapp.com|tiktok.com|github.io|linktr.ee)$',host):
+                continue
+            return 'https://' + host + '/'
+    return ''
+
+
 def listings(name, cards, now):
     rows = {}
     for card in cards:
@@ -75,6 +98,10 @@ def listings(name, cards, now):
         valid = select((name,*BOARDS[name]),[(card.get('title'),url,stamp)],now)
         for link, item in valid.items():
             rows[link] = dict(item, company=public_label(card.get('company')), location=public_label(card.get('location')), approximate=approx, detailVerified=card.get('detailVerified') is True, closed=card.get('closed') is True)
+            if rows[link]['detailVerified']:
+                site = employer_home(dict(name=rows[link]['company'], url=card.get('publicEmployer')))
+                if site:
+                    rows[link]['publicEmployer'] = site
     return rows
 
 
@@ -82,7 +109,7 @@ async def collect(names):
     from crawlee.crawlers import PlaywrightCrawler
     from crawlee import ConcurrencySettings
     crawler = PlaywrightCrawler(browser_type="firefox",headless=True, fingerprint_generator=None, use_session_pool=False,
-        max_request_retries=0, retry_on_blocked=False, respect_robots_txt_file=True,
+        max_request_retries=1, retry_on_blocked=False, respect_robots_txt_file=True,
         concurrency_settings=ConcurrencySettings(max_concurrency=2),
         navigation_timeout=dt.timedelta(seconds=25), request_handler_timeout=dt.timedelta(seconds=15))
     targets = {BOARDS[n][0]: n for n in names}
@@ -113,6 +140,8 @@ async def collect(names):
                     if loc: original['location']=loc
                 if isinstance(org,dict) and public_label(org.get('name')):
                     original['company']=public_label(org['name'])
+                    if site := employer_home(org):
+                        original['publicEmployer']=site
                 until = date_of(job.get('validThrough'))
                 original['closed'] = bool(until and until<dt.datetime.now(UTC))
                 original['detailVerified'] = True
@@ -155,6 +184,7 @@ async def collect(names):
             place=j.get('applicantLocationRequirements') or j.get('applicantLocationRequirement')
             card=dict(title=j.get('title'),url=url,published=j['datePosted'],
                       company=org.get('name') if isinstance(org,dict) else '',
+                      publicEmployer=employer_home(org),detailVerified=True,
                       location=place.get('name') if isinstance(place,dict) else '')
             info['jobs'].extend(listings("Tars",[card],now).values())
             return
@@ -178,9 +208,13 @@ async def collect(names):
         valid = listings(name,cards,now)
         dated = sum(bool(when(card,now)[0]) for card in cards)
         result[name] = dict(ok=bool(dated), jobs=list(valid.values()), dated=dated)
-        if name.startswith("Bayt") or name=="Forasna":
+        if name.startswith("Bayt") or name in ("Forasna", "Sabbar"):
             # Small, public data sample only. No login or employer contact data.
-            picked = [u for u in valid if u not in details][:10]
+            pool = [u for u in valid if u not in details]
+            # Rotate the remaining pages, so a broken early result cannot starve later ones.
+            offset = (int(now.timestamp() // 3600) * 7) % max(1,len(pool)-3)
+            tail = pool[3:]
+            picked = pool[:3] + (tail[offset:] + tail[:offset])[:7]
             details.update({u:valid[u] for u in picked})
             if picked:
                 await crawler.add_requests(picked)

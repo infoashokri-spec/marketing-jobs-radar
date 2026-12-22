@@ -95,7 +95,12 @@ def build(previous, now, reader=scan):
     previous_sources = previous.get("sources", {})
     def due(source):
         last = date_of(previous_sources.get(source[0], {}).get("checkedAt", ""))
-        return not last or now >= last + dt.timedelta(minutes=MINUTES[source[0]])
+        state = previous_sources.get(source[0], {})
+        interval = MINUTES[source[0]]
+        if state.get("ok") is False:
+            failures = min(3, max(1, int(state.get("failures", 1))))
+            interval = min(interval, 15 * 2**(failures - 1))
+        return not last or now >= last + dt.timedelta(minutes=interval)
     pending = [s for s in SOURCES if due(s)]
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
         updates = dict(zip([s[0] for s in pending], pool.map(reader, pending)))
@@ -109,6 +114,7 @@ def build(previous, now, reader=scan):
             new, status = updates[name]
             ok = status[0].isdigit()
             states[name] = dict(ok=ok, checkedAt=now.isoformat(),
+                                failures=0 if ok else min(99, old.get("failures", 0)+1),
                                 lastSuccess=now.isoformat() if ok else old.get("lastSuccess"))
             if ok:
                 items.update(new)
