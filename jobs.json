@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T07:52:28+00:00",
+  "generatedAt": "2026-12-22T08:01:36+00:00",
   "sources": {
     "Baaeed": {
       "ok": false,
-      "checkedAt": "2026-12-22T07:45:56+00:00",
+      "checkedAt": "2026-12-22T08:01:36+00:00",
       "lastSuccess": "2026-12-21T02:34:47+00:00"
     },
     "Mostaql": {
       "ok": false,
-      "checkedAt": "2026-12-22T07:45:56+00:00",
+      "checkedAt": "2026-12-22T08:01:36+00:00",
       "lastSuccess": "2026-12-21T02:34:47+00:00"
     },
     "WWR Marketing": {
@@ -44,27 +44,32 @@
     },
     "Forasna": {
       "ok": true,
-      "checkedAt": "2026-12-22T07:52:28+00:00",
-      "lastSuccess": "2026-12-22T07:52:28+00:00"
+      "checkedAt": "2026-12-22T08:01:47+00:00",
+      "lastSuccess": "2026-12-22T08:01:47+00:00"
     },
     "Bayt": {
-      "ok": true,
-      "checkedAt": "2026-12-22T07:52:28+00:00",
+      "ok": false,
+      "checkedAt": "2026-12-22T08:01:47+00:00",
       "lastSuccess": "2026-12-22T07:52:28+00:00"
     },
+    "Bayt Managers": {
+      "ok": false,
+      "checkedAt": "2026-12-22T08:01:47+00:00",
+      "lastSuccess": null
+    },
     "Bayt Saudi": {
-      "ok": true,
-      "checkedAt": "2026-12-22T07:52:28+00:00",
+      "ok": false,
+      "checkedAt": "2026-12-22T08:01:47+00:00",
       "lastSuccess": "2026-12-22T07:52:28+00:00"
     },
     "Sabbar": {
       "ok": true,
-      "checkedAt": "2026-12-22T07:52:28+00:00",
-      "lastSuccess": "2026-12-22T07:52:28+00:00"
+      "checkedAt": "2026-12-22T08:01:47+00:00",
+      "lastSuccess": "2026-12-22T08:01:47+00:00"
     },
     "Tars": {
       "ok": false,
-      "checkedAt": "2026-12-22T07:52:28+00:00",
+      "checkedAt": "2026-12-22T08:01:47+00:00",
       "lastSuccess": null
     }
   },
