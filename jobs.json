@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T08:01:36+00:00",
+  "generatedAt": "2026-12-22T08:03:27+00:00",
   "sources": {
     "Baaeed": {
       "ok": false,
@@ -44,33 +44,33 @@
     },
     "Forasna": {
       "ok": true,
-      "checkedAt": "2026-12-22T08:01:47+00:00",
-      "lastSuccess": "2026-12-22T08:01:47+00:00"
+      "checkedAt": "2026-12-22T08:03:27+00:00",
+      "lastSuccess": "2026-12-22T08:03:27+00:00"
     },
     "Bayt": {
-      "ok": false,
-      "checkedAt": "2026-12-22T08:01:47+00:00",
-      "lastSuccess": "2026-12-22T07:52:28+00:00"
+      "ok": true,
+      "checkedAt": "2026-12-22T08:03:27+00:00",
+      "lastSuccess": "2026-12-22T08:03:27+00:00"
     },
     "Bayt Managers": {
-      "ok": false,
-      "checkedAt": "2026-12-22T08:01:47+00:00",
-      "lastSuccess": null
+      "ok": true,
+      "checkedAt": "2026-12-22T08:03:27+00:00",
+      "lastSuccess": "2026-12-22T08:03:27+00:00"
     },
     "Bayt Saudi": {
       "ok": false,
-      "checkedAt": "2026-12-22T08:01:47+00:00",
+      "checkedAt": "2026-12-22T08:03:27+00:00",
       "lastSuccess": "2026-12-22T07:52:28+00:00"
     },
     "Sabbar": {
       "ok": true,
-      "checkedAt": "2026-12-22T08:01:47+00:00",
-      "lastSuccess": "2026-12-22T08:01:47+00:00"
+      "checkedAt": "2026-12-22T08:03:27+00:00",
+      "lastSuccess": "2026-12-22T08:03:27+00:00"
     },
     "Tars": {
-      "ok": false,
-      "checkedAt": "2026-12-22T08:01:47+00:00",
-      "lastSuccess": null
+      "ok": true,
+      "checkedAt": "2026-12-22T08:03:27+00:00",
+      "lastSuccess": "2026-12-22T08:03:27+00:00"
     }
   },
   "jobs": [
@@ -99,7 +99,9 @@
       "published": "2026-12-22T01:52:05.327371+00:00",
       "company": "جاداني",
       "location": "",
-      "approximate": true
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "كاتبة محتوى إبداعي",
@@ -108,7 +110,9 @@
       "published": "2026-12-22T00:52:05.327371+00:00",
       "company": "العلامة الخضراء",
       "location": "",
-      "approximate": true
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "Field Marketing Manager, SLED",
@@ -191,11 +195,13 @@
     {
       "title": "مدير تسويق",
       "url": "https://www.bayt.com/ar/kuwait/jobs/marketing-manager-5520502/",
-      "source": "Bayt",
+      "source": "Bayt Managers",
       "published": "2026-12-21T08:52:03.091763+00:00",
       "company": "",
       "location": "",
-      "approximate": true
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "مندوب مبيعات وتسويق للدجاج المبرد في جدة - راتب وعمولة وسكن",
@@ -226,6 +232,17 @@
       "url": "https://mostaql.com/go/1300055",
       "source": "Mostaql",
       "published": "2026-12-20T21:06:42+00:00"
+    },
+    {
+      "title": "مدير تسويق",
+      "url": "https://jbscv.com/jobs/opportunity-6727befe821f092b26d9b1fb210d9a79",
+      "source": "Tars",
+      "published": "2026-12-20T21:03:57.175000+00:00",
+      "company": "confidential",
+      "location": "Saudi Arabia",
+      "approximate": false,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "تصميم هوية بصرية كاملة (A-Z) لمنصة SaaS نظام اداره عيادات وقطاع خدمات بالذكاء الاصطناعي",
@@ -354,16 +371,20 @@
       "published": "2026-12-20T07:52:05.327371+00:00",
       "company": "شركة سرعةالبشارة",
       "location": "",
-      "approximate": true
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "مدير تسويق",
       "url": "https://www.bayt.com/ar/qatar/jobs/marketing-manager-5520276/",
-      "source": "Bayt",
+      "source": "Bayt Managers",
       "published": "2026-12-20T07:52:03.091763+00:00",
       "company": "",
       "location": "",
-      "approximate": true
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "US Marketing Director, Oncology",
@@ -440,11 +461,13 @@
     {
       "title": "مدير تسويق",
       "url": "https://www.bayt.com/ar/uae/jobs/marketing-manager-no-visa-provided-5519065/",
-      "source": "Bayt",
+      "source": "Bayt Managers",
       "published": "2026-12-19T07:52:03.091763+00:00",
       "company": "",
       "location": "",
-      "approximate": true
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "موظفات لموقع فساتين نسائية إلكتروني في جدة – تصوير وتسويق",
@@ -579,16 +602,20 @@
       "published": "2026-12-18T07:52:06.320269+00:00",
       "company": "",
       "location": "",
-      "approximate": true
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "مستشار تسويق رقمي",
       "url": "https://www.bayt.com/ar/kuwait/jobs/digital-marketing-consultant-5519034/",
-      "source": "Bayt",
+      "source": "Bayt Managers",
       "published": "2026-12-18T07:52:03.091763+00:00",
       "company": "",
       "location": "",
-      "approximate": true
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "Marketing Agent - SAUDIS ONLY",
@@ -597,7 +624,9 @@
       "published": "2026-12-18T07:52:03.074565+00:00",
       "company": "",
       "location": "",
-      "approximate": true
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "The Core Collab: Digital Marketing Officer",
@@ -728,11 +757,13 @@
     {
       "title": "أخصائي تسويق رقمي ومطور وسائل التواصل الاجتماعي",
       "url": "https://www.bayt.com/ar/jordan/jobs/digital-marketing-specialist-social-media-developer-5519527/",
-      "source": "Bayt",
+      "source": "Bayt Managers",
       "published": "2026-12-17T07:52:03.091763+00:00",
       "company": "",
       "location": "",
-      "approximate": true
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "أخصائي تسويق وإدارة مناسبات",
@@ -741,7 +772,9 @@
       "published": "2026-12-17T07:52:03.074565+00:00",
       "company": "",
       "location": "",
-      "approximate": true
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "أخصائي تسويق رقمي (Klaviyo + واتساب + SEO محلي)",
@@ -900,6 +933,17 @@
       "published": "2026-12-16T14:51:28+00:00"
     },
     {
+      "title": "مدير المبيعات والتسويق الرقمي",
+      "url": "https://forasna.com/job/p/%D9%85%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%AA%D8%B3%D9%88%D9%8A%D9%82-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-451121",
+      "source": "Forasna",
+      "published": "2026-12-16T14:20:56+00:00",
+      "company": "شركة غير معلنة",
+      "location": "الزيتون, EG",
+      "approximate": false,
+      "detailVerified": true,
+      "closed": false
+    },
+    {
       "title": "مسوقة لمعرض مستلزمات النوم في جدة سوبر دوم لمدة 3 أيام",
       "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30835367/",
       "source": "Mourjan Jeddah",
@@ -924,16 +968,9 @@
       "published": "2026-12-16T07:52:06.320269+00:00",
       "company": "",
       "location": "",
-      "approximate": true
-    },
-    {
-      "title": "مدير المبيعات والتسويق الرقمي",
-      "url": "https://forasna.com/job/p/%D9%85%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%AA%D8%B3%D9%88%D9%8A%D9%82-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-451121",
-      "source": "Forasna",
-      "published": "2026-12-16T07:52:06.320269+00:00",
-      "company": "",
-      "location": "",
-      "approximate": true
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "Content Writer",
@@ -942,7 +979,9 @@
       "published": "2026-12-16T07:52:06.320269+00:00",
       "company": "",
       "location": "",
-      "approximate": true
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "Influencers Marketing Specialist– F&B | Saudi Arabia",
@@ -951,7 +990,9 @@
       "published": "2026-12-16T07:52:03.074565+00:00",
       "company": "",
       "location": "",
-      "approximate": true
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "Creator Marketing Internship",
@@ -960,7 +1001,9 @@
       "published": "2026-12-16T07:52:03.074565+00:00",
       "company": "",
       "location": "",
-      "approximate": true
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "مسوقين ووسطاء عقاريين بالرياض – عمل بنظام العمولة",
@@ -1005,16 +1048,20 @@
       "published": "2026-12-15T07:52:06.320269+00:00",
       "company": "",
       "location": "",
-      "approximate": true
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "مدير المبيعات والتسويق",
       "url": "https://www.bayt.com/ar/zambia/jobs/sales-marketing-manager-zambia-africa-5518952/",
-      "source": "Bayt",
+      "source": "Bayt Managers",
       "published": "2026-12-15T07:52:03.091763+00:00",
       "company": "",
       "location": "",
-      "approximate": true
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "Sales & Marketing Executive - Fairmont The Red Sea (Saudi National)",
@@ -1023,7 +1070,9 @@
       "published": "2026-12-15T07:52:03.074565+00:00",
       "company": "",
       "location": "",
-      "approximate": true
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "تصميم فيديو على أدوبي بريمير",
@@ -1218,7 +1267,9 @@
       "published": "2026-12-14T07:52:06.320269+00:00",
       "company": "",
       "location": "",
-      "approximate": true
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "مسئول تسويق ومبيعات الكترونية - Online Sales Executive",
@@ -1227,7 +1278,9 @@
       "published": "2026-12-14T07:52:06.320269+00:00",
       "company": "",
       "location": "",
-      "approximate": true
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "media buyer - ميديا باير",
@@ -1236,7 +1289,9 @@
       "published": "2026-12-14T07:52:06.320269+00:00",
       "company": "",
       "location": "",
-      "approximate": true
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "خبير أدوات جوجل للأعمال وتحسين محركات البحث SEO-Expert & Google Business Tools",
@@ -1245,16 +1300,20 @@
       "published": "2026-12-14T07:52:06.320269+00:00",
       "company": "",
       "location": "",
-      "approximate": true
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "مدير التسويق الإقليمي",
       "url": "https://www.bayt.com/ar/saudi-arabia/jobs/regional-marketing-director-5518509/",
-      "source": "Bayt",
+      "source": "Bayt Managers",
       "published": "2026-12-14T07:52:03.091763+00:00",
       "company": "",
       "location": "",
-      "approximate": true
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "Head of Marketing - Ultra-Luxury Resort | Saudi Arabia",
@@ -1263,7 +1322,9 @@
       "published": "2026-12-14T07:52:03.074565+00:00",
       "company": "",
       "location": "",
-      "approximate": true
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "HEAD OF MARKETING | LUXURY WELLNESS",
@@ -1272,7 +1333,9 @@
       "published": "2026-12-14T07:52:03.074565+00:00",
       "company": "",
       "location": "",
-      "approximate": true
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "Komonoya Store : صانع محتوى",
@@ -1287,7 +1350,9 @@
       "published": "2026-12-13T07:52:03.074565+00:00",
       "company": "",
       "location": "",
-      "approximate": true
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "Marketing Specialist",
@@ -1296,7 +1361,9 @@
       "published": "2026-12-13T07:52:03.074565+00:00",
       "company": "",
       "location": "",
-      "approximate": true
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "Elavate: Social Media Manager (Europe)",
@@ -1323,7 +1390,9 @@
       "published": "2026-12-12T07:52:03.074565+00:00",
       "company": "",
       "location": "",
-      "approximate": true
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "AI Content Creator & Production Specialist",
@@ -1398,7 +1467,9 @@
       "published": "2026-12-10T07:52:06.320269+00:00",
       "company": "",
       "location": "",
-      "approximate": true
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "Workfuel: Digital Marketing Client Account Manager (Remote)",
@@ -1457,20 +1528,24 @@
     {
       "title": "مدير تسويق",
       "url": "https://www.bayt.com/ar/uae/jobs/marketing-manager-5516470/",
-      "source": "Bayt",
+      "source": "Bayt Managers",
       "published": "2026-12-09T07:52:03.091763+00:00",
       "company": "",
       "location": "",
-      "approximate": true
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "مدير تسويق المنتجات (الشرق الأوسط وشمال أفريقيا)",
       "url": "https://www.bayt.com/ar/saudi-arabia/jobs/product-marketing-manager-mena-5517009/",
-      "source": "Bayt",
+      "source": "Bayt Managers",
       "published": "2026-12-09T07:52:03.091763+00:00",
       "company": "",
       "location": "",
-      "approximate": true
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "أخصائي مبيعات وتسويق (تمهير)",
@@ -1479,7 +1554,9 @@
       "published": "2026-12-09T07:52:03.074565+00:00",
       "company": "",
       "location": "",
-      "approximate": true
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "Marketing Specialist (Jeddah)",
@@ -1488,7 +1565,9 @@
       "published": "2026-12-09T07:52:03.074565+00:00",
       "company": "",
       "location": "",
-      "approximate": true
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "Marketing Specialist",
@@ -1497,7 +1576,9 @@
       "published": "2026-12-09T07:52:03.074565+00:00",
       "company": "",
       "location": "",
-      "approximate": true
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "Dropbox: Senior Field Event Marketing Manager",
