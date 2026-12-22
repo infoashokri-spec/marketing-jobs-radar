@@ -3,9 +3,10 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['scan.py', 'test_scan.py', 'snapshot.py', '.github/workflows/scan.yml']
+    paths: ['render_jobs.py', 'scan.py', 'test_scan.py', 'snapshot.py', '.github/workflows/scan.yml']
   schedule:
-    - cron: '7,22,37,52 * * * *'
+    - cron: '7 * * * *'
+    - cron: '22,37,52 * * * *'
 
 permissions:
   contents: write
@@ -15,8 +16,30 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  public-pages:
+    if: github.ref == 'refs/heads/main' && (github.event_name != 'schedule' || github.event.schedule == '7 * * * *')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - run: |
+          python3 -m venv "$RUNNER_TEMP/jobenv"
+          source "$RUNNER_TEMP/jobenv/bin/activate"
+          pip install -q 'crawlee[playwright]==1.11.9' 'playwright==1.66.1'
+          python -m playwright install chromium --only-shell
+          python render_jobs.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: board-listings
+          path: rendered.json
+          retention-days: 1
   scan:
-    if: github.ref == 'refs/heads/main'
+    needs: public-pages
+    if: always() && !cancelled() && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -30,6 +53,11 @@ jobs:
           else
             test "$?" = 2
           fi
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          pattern: board-listings
+          merge-multiple: true
       - run: python3 snapshot.py
       - name: Publish only the public job feed
         run: |
