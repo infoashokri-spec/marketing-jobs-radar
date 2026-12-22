@@ -1,0 +1,112 @@
+"""Public, unauthenticated job boards only. Never sign in or solve challenges."""
+import asyncio
+import datetime as dt
+import json
+import re
+from pathlib import Path
+from urllib.parse import quote, urlsplit, unquote
+from scan import select, UTC, CONTACT, date_of
+
+BOARDS = {
+    "Bayt": ("https://www.bayt.com/ar/international/jobs/digital-marketing-jobs/", "www.bayt.com", ("/ar/", "/en/")),
+    "Bayt Saudi": ("https://www.bayt.com/ar/saudi-arabia/jobs/marketing-jobs/", "www.bayt.com", ("/ar/saudi-arabia/", "/en/saudi-arabia/")),
+    "Sabbar": ("https://sabbar.com/ar/jobs/k-" + quote("عن-بعد"), "sabbar.com", "/ar/jobs/"),
+    "Forasna": ("https://forasna.com/a/" + quote("وظائف-تسويق-الكتروني-في-مصر"), "forasna.com", "/job/"),
+    "Tars": ("https://jbscv.com/jobs/?search_job_type=remote", "jbscv.com", "/jobs/"),
+}
+SELECTORS = {
+    "Bayt": 'a[href*="/jobs/"]',
+    "Sabbar": 'a[href*="/id-"][title]',
+    "Forasna": 'h2.job-title a[href]',
+    "Tars": 'a[href*="/jobs/"]',
+}
+CARDS = """anchors => anchors.slice(0,120).map(a=>{
+ const box=a.querySelector('h2')?a:a.closest('article,li,[data-job-id],.job-card,.job,div[class*="job-container"]')||a.parentElement.parentElement;
+ const text=(q)=>box.querySelector(q)?.textContent?.trim()||'';
+ return {title:a.querySelector('h2')?.textContent||a.title||a.innerText,url:a.href,
+ published:box.querySelector('time[datetime]')?.dateTime||box.querySelector('[itemprop="datePosted"]')?.content||'',
+ age:(box.innerText||'').slice(0,750),company:text('[itemprop="hiringOrganization"],.job-company,.company-name')||(a.querySelector('h2')?text('p'):''),
+ location:text('[itemprop="addressLocality"],.job-location,.location')};
+})"""
+
+
+def public_label(raw):
+    if not isinstance(raw, str):
+        return ""
+    clean = " ".join(raw.split())
+    return clean if len(clean) <= 95 and not CONTACT.search(clean) and not re.search(r'[<>\\]', clean) else ""
+
+
+def when(card, now):
+    stamp = date_of(card.get('published', ''))
+    if stamp:
+        return stamp.isoformat(), bool(card.get("approximate"))
+    age = card.get('age', '')
+    match = re.search(r'(?:قبل|منذ)\s*(\d+)?\s*(دقيقتين|دقائق|دقيقة|ساعتين|ساعات|ساعة|يومين|يومان|أيام|يوم|أسبوعين|أسبوع)', age)
+    if not match:
+        match = re.search(r'(\d+)\s*(minutes?|hours?|days?|weeks?) ago', age, re.I)
+    if not match:
+        return "", False
+    unit = match[2].lower()
+    count = int(match[1] or (2 if unit.endswith(('ين', 'ان')) else 1))
+    minutes = {'د':1, 'm':1, 'س':60, 'h':60, 'ي':1440, 'أ':10080, 'w':10080, 'd':1440}
+    size = 1440 if unit == 'أيام' else minutes[unit[0]]
+    return (now - dt.timedelta(minutes=size*min(10000,count))).isoformat(), True
+
+
+def listings(name, cards, now):
+    rows = {}
+    for card in cards:
+        url = card.get('url', '')
+        if not isinstance(url, str) or len(url)>1800 or '@' in unquote(url) or re.search(r'(?<!\d)\d{10,}(?!\d)',unquote(url).split('?')[0]):
+            continue
+        try:
+            path = urlsplit(url).path
+        except ValueError:
+            continue
+        if name.startswith('Bayt') and not re.fullmatch(r'/(?:ar|en)/[a-z-]+/jobs/[^/]+-\d{6,}/?', path):
+            continue
+        if name == 'Sabbar' and '/id-' not in path:
+            continue
+        if name == 'Tars' and not re.fullmatch(r'/jobs/(?:opportunity-[a-z0-9-]+|\d+)/?',path):
+            continue
+        stamp, approx = when(card, now)
+        valid = select((name,*BOARDS[name]),[(card.get('title'),url,stamp)],now)
+        for link, item in valid.items():
+            rows[link] = dict(item, company=public_label(card.get('company')), location=public_label(card.get('location')), approximate=approx)
+    return rows
+
+
+async def collect(names):
+    from crawlee.crawlers import PlaywrightCrawler
+    from crawlee import ConcurrencySettings
+    crawler = PlaywrightCrawler(headless=True, fingerprint_generator=None, use_session_pool=False,
+        max_request_retries=0, retry_on_blocked=False, respect_robots_txt_file=True,
+        concurrency_settings=ConcurrencySettings(max_concurrency=2),
+        navigation_timeout=dt.timedelta(seconds=25), request_handler_timeout=dt.timedelta(seconds=15))
+    targets = {BOARDS[n][0]: n for n in names}
+    result = {n: dict(ok=False, jobs=[]) for n in names}
+
+    @crawler.router.default_handler
+    async def page_handler(ctx):
+        name = next(n for u,n in targets.items() if unquote(u)==unquote(ctx.request.url))
+        if urlsplit(ctx.page.url).hostname != BOARDS[name][1] or ctx.response.status >= 400:
+            return
+        loc = ctx.page.locator(SELECTORS.get(name, SELECTORS['Bayt']))
+        await loc.first.wait_for(state='attached',timeout=7000)
+        cards = await loc.evaluate_all(CARDS)
+        now = dt.datetime.now(UTC)
+        valid = listings(name,cards,now)
+        dated = sum(bool(when(card,now)[0]) for card in cards)
+        result[name] = dict(ok=bool(dated), jobs=list(valid.values()), dated=dated)
+
+    await crawler.run(list(targets))
+    return result
+
+
+if __name__ == '__main__':
+    result = asyncio.run(collect(BOARDS))
+    for name, data in result.items():
+        print(name, 'dated cards:', data.get('dated',0), 'matches:', len(data['jobs']))
+    Path('rendered.json').write_text(json.dumps(result,ensure_ascii=False),encoding='utf8')
+

@@ -14,6 +14,36 @@ SOURCES = [*BASE, ("Forasna", "https://forasna.com/a/" + quote("وظائف-تس�
                   "forasna.com", "/job/")]
 
 
+from render_jobs import BOARDS, listings
+
+
+def merge_rendered(feed, previous, rendered, now):
+    # A failed renderer never discards a successful feed, or refreshes an old posting.
+    jobs = {j["url"]: j for j in feed["jobs"]}
+    for name in BOARDS:
+        part = rendered.get(name, {})
+        old = previous.get("sources", {}).get(name, {})
+        state = feed["sources"].get(name)
+        retained = [j for j in previous.get("jobs", []) if j.get("source")==name]
+        for url, row in listings(name,retained,now).items():
+            jobs.setdefault(url,row)
+        if not part and not state and old:
+            feed["sources"][name] = old
+        if not part:
+            continue
+        if part.get("ok") or not state or not state.get("ok"):
+            feed["sources"][name] = dict(ok=bool(part.get("ok")),checkedAt=now.isoformat(),
+                lastSuccess=now.isoformat() if part.get("ok") else old.get("lastSuccess"))
+        if part.get("ok"):
+            for url,row in listings(name,part.get("jobs",[]),now).items():
+                prev = jobs.get(url,{})
+                if prev.get("published") and row["published"]>prev["published"]:
+                    row["published"]=prev["published"]
+                jobs[url] = row
+    feed["jobs"]=sorted(jobs.values(),key=lambda j:j["published"],reverse=True)[:1500]
+    return feed
+
+
 class EgyptJobs(HTMLParser):
     def __init__(self):
         super().__init__()
@@ -92,6 +122,9 @@ if __name__ == "__main__":
     path = Path("previous.json")
     prior = json.loads(path.read_text(encoding="utf-8")) if path.is_file() else {}
     feed = build(prior, dt.datetime.now(UTC).replace(microsecond=0))
+    browser = Path("rendered.json")
+    rendered = json.loads(browser.read_text(encoding='utf-8')) if browser.exists() else {}
+    feed = merge_rendered(feed,prior,rendered,dt.datetime.now(UTC).replace(microsecond=0))
     Path("jobs.json").write_text(json.dumps(feed, ensure_ascii=False, indent=2), encoding="utf-8")
     lines = ["# فرص التسويق والتصميم", "", "| المصدر | آخر محاولة | الحالة |", "|---|---|---|"]
     for name, state in feed["sources"].items():
