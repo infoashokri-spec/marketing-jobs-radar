@@ -83,8 +83,8 @@ class BaytExtraction(unittest.TestCase):
             self.skipTest("browser extra")
         from render_jobs import bayt_cards, SA_DIGITAL, listings
         page = """<ul><li><div><h2><a href="/ar/saudi-arabia/jobs/seo-1234567/?ref=x">SEO Manager</a></h2>
-        <a href="/ar/company/acme-1/">Company One</a></div>
-        <div class="jb-label-location"><a>الرياض</a>، السعودية</div><span class="t-mute">في الامس</span></li>
+        <div class="job-company-location-wrapper"><a href="/ar/company/acme-1/">Company One</a></div></div>
+        <div class="jb-label-location job-company-location-wrapper"><a>الرياض</a>، السعودية</div><span class="t-mute">في الامس</span></li>
         <li><h2><a href="/ar/saudi-arabia/jobs/test-1234568/">Marketing</a></h2>
         <span class="t-mute">قبل ٣ أيام</span></li>
         <li><h2><a href="/ar/saudi-arabia/jobs/marketing-jobs/">Marketing Jobs</a></h2></li></ul>"""
@@ -115,3 +115,11 @@ class BaytExtraction(unittest.TestCase):
         self.assertEqual(when(dict(age="قبل يومين"),now)[0],(now-dt.timedelta(days=2)).isoformat())
         self.assertFalse(when(dict(age="قبل 30+ يومًا"),now)[0])
         self.assertEqual(len(list(job_schemas({'@graph':[{'mainEntity':{'@type':['JobPosting']}}]}))),1)
+
+    def test_suppress_placeholder(self):
+        from render_jobs import listings
+        now=dt.datetime.now(UTC)
+        label="اسم الشركة محجوب من قبل صاحب العمل"
+        card=dict(url='https://www.bayt.com/ar/saudi-arabia/jobs/marketing-1234567/',title='Marketing',published=now.isoformat(),company=label,location=label)
+        row=next(iter(listings('Bayt Saudi',[card],now).values()))
+        self.assertEqual((row['location'],row['company']),('',''))

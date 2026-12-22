@@ -16,6 +16,10 @@ BOARDS = {
     "Tars": ("https://jbscv.com/sitemap.xml", "jbscv.com", "/jobs/"),
 }
 SA_DIGITAL = "https://www.bayt.com/ar/saudi-arabia/jobs/digital-marketing-jobs/"
+SA_CITIES = (
+    "https://www.bayt.com/ar/saudi-arabia/jobs/marketing-jobs-in-riyadh/",
+    "https://www.bayt.com/ar/saudi-arabia/jobs/marketing-jobs-in-jeddah/",
+)
 BAYT_PATH = re.compile(r"^/(?:ar|en)/([a-z-]+)/jobs/[^/?#]+-([0-9]{6,10})/?$")
 
 
@@ -48,9 +52,9 @@ def bayt_cards(html, base):
         name = txt(box.css('a[href*="/company/"], [itemprop="hiringOrganization"], .jb-company, .company-name'))
         if not name:
             name = re.sub(r'\s+logo$', '', box.css('img[alt$=" logo"]::attr(alt)').get(default=''),flags=re.I)
-        if re.search('confidential|غير معلن|سري[ةه]|^logo$',name,re.I):
+        if re.search('confidential|غير معلن|محجوب|سري[ةه]|^logo$',name,re.I):
             name = ''
-        city = txt(box.css('.jb-label-location,.job-company-location-wrapper,[itemprop="addressLocality"],.job-location'))
+        city = txt(box.css('.jb-label-location,[itemprop="addressLocality"],.job-location'))
         age = ' '.join(t.strip() for t in box.css('.t-mute::text, time::text').getall() if t.strip())
         if not age:
             age = ' '.join(box.xpath('.//text()[not(ancestor::script or ancestor::style)]').getall())[-350:]
@@ -162,6 +166,14 @@ def listings(name, cards, now):
         valid = select((name,*BOARDS[name]),[(card.get('title'),url,stamp)],now)
         for link, item in valid.items():
             rows[link] = dict(item, company=public_label(card.get('company')), location=public_label(card.get('location')), approximate=approx, detailVerified=card.get('detailVerified') is True, closed=card.get('closed') is True)
+            if name.startswith('Bayt'):
+                if re.search(r'confidential|محجوب|غير معلن|اسم الشركة مخفي',rows[link]['company'],re.I):
+                    rows[link]['company']=''
+                if rows[link]['location']==public_label(card.get('company')):
+                    rows[link]['location']=''
+                checked=date_of(card.get('listedAt',''))
+                if checked and checked<=now:
+                    rows[link]['listedAt']=checked.isoformat()
             if rows[link]['detailVerified']:
                 site = employer_home(dict(name=rows[link]['company'], url=card.get('publicEmployer')))
                 if site:
@@ -179,6 +191,7 @@ async def collect(names):
     targets = {BOARDS[n][0]: n for n in names}
     if "Bayt Saudi" in names:
         targets[SA_DIGITAL]="Bayt Saudi"
+        targets.update({url:"Bayt Saudi" for url in SA_CITIES})
     bayt_runs={}
     for url,name in targets.items():
         if name.startswith("Bayt"):
@@ -187,7 +200,7 @@ async def collect(names):
 
     details = {}
     async def posting(ctx, original):
-        if ctx.response.status != 200 or urlsplit(ctx.page.url).hostname != urlsplit(original['url']).hostname:
+        if not ctx.response or ctx.response.status != 200 or urlsplit(ctx.page.url).hostname != urlsplit(original['url']).hostname:
             return
         for raw in await ctx.page.locator('script[type="application/ld+json"]').all_text_contents():
             try:
@@ -292,6 +305,8 @@ async def collect(names):
             now=dt.datetime.now(UTC)
             valid=listings(name,cards,now)
             dated=sum(bool(when(card,now)[0]) for card in cards)
+            for row in valid.values():
+                row['listedAt']=now.isoformat()
             log.update(reason='ok' if dated else 'missing_dates', dated=dated, matched=len(valid))
             part=result[name]
             part['dated']=part.get('dated',0)+dated
@@ -315,6 +330,8 @@ async def collect(names):
             offset = (int(now.timestamp() // 3600) * 7) % max(1,len(pool)-3)
             tail = pool[3:]
             picked = pool[:3] + (tail[offset:] + tail[:offset])[:7]
+            if name=='Bayt Saudi':
+                picked=picked[:5]
             details.update({u:valid[u] for u in picked})
             if picked:
                 await crawler.add_requests(picked)
@@ -326,7 +343,8 @@ async def collect(names):
     await crawler.run(ordered)
     for url,run in bayt_runs.items():
         print('Bayt listing',url,run['reason'],run['dated'],run['matched'])
-        result[run['source']].setdefault('checks',[]).append({k:v for k,v in run.items() if k!='source'})
+        path_key={SA_DIGITAL:'digital',SA_CITIES[0]:'riyadh',SA_CITIES[1]:'jeddah'}.get(url,'main')
+        result[run['source']].setdefault('checks',[]).append(dict(path=path_key,**{k:v for k,v in run.items() if k!='source'}))
     for part in result.values():
         for row in part['jobs']:
             if row['url'] in details:

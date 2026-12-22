@@ -36,7 +36,7 @@ def merge_rendered(feed, previous, rendered, now):
             feed["sources"][name] = dict(ok=bool(part.get("ok")),checkedAt=now.isoformat(),
                 lastSuccess=now.isoformat() if part.get("ok") else old.get("lastSuccess"))
         if name.startswith('Bayt'):
-            feed["sources"][name]['checks']=part.get('checks',[])[:2]
+            feed["sources"][name]['checks']=part.get('checks',[])[:4]
         if part.get("ok"):
             for url,row in listings(name,part.get("jobs",[]),now).items():
                 prev = jobs.get(url,{})
@@ -45,6 +45,10 @@ def merge_rendered(feed, previous, rendered, now):
                         if not row.get(field) and prev.get(field):
                             row[field]=prev[field]
                 if prev.get("detailVerified") and not row.get("detailVerified"):
+                    if name.startswith('Bayt'):
+                        for field in ('company','location','listedAt'):
+                            if row.get(field) and (field=='listedAt' or not prev.get(field)):
+                                prev[field]=row[field]
                     continue
                 if not row.get("detailVerified") and prev.get("published") and row["published"]>prev["published"]:
                     row["published"]=prev["published"]
@@ -57,6 +61,8 @@ def merge_rendered(feed, previous, rendered, now):
         if prior:
             if prior['source']=='Bayt Saudi' or (row['source']!='Bayt Saudi' and prior.get('detailVerified')):
                 row,prior=prior,row
+            if prior.get('listedAt') and prior['listedAt']>row.get('listedAt',''):
+                row['listedAt']=prior['listedAt']
             if prior.get('detailVerified') and not row.get('detailVerified'):
                 for f in ('published','closed','detailVerified','approximate','company','location','publicEmployer'):
                     if prior.get(f) is not None:
