@@ -37,6 +37,8 @@ def merge_rendered(feed, previous, rendered, now):
                 lastSuccess=now.isoformat() if part.get("ok") else old.get("lastSuccess"))
         if name.startswith('Bayt'):
             feed["sources"][name]['checks']=part.get('checks',[])[:4]
+        if name=='Bayt Saudi':
+            feed["sources"][name]['supplement']=part.get('supplement',0)
         if part.get("ok"):
             for url,row in listings(name,part.get("jobs",[]),now).items():
                 prev = jobs.get(url,{})
@@ -168,7 +170,7 @@ if __name__ == "__main__":
     lines = ["# فرص التسويق والتصميم", "", "| المصدر | آخر محاولة | الحالة |", "|---|---|---|"]
     for name, state in feed["sources"].items():
         label = "متاح" if state["ok"] else "تعذّر التحديث"
-        lines.append(f'| {name} | {state["checkedAt"][:16]} UTC | {label} |')
+        lines.append(f'| {name} | {state["checkedAt"][:16]} {date_of(state["checkedAt"]).strftime("%z")} | {label} |')
     lines.append(f'\nإجمالي الروابط الفريدة خلال آخر 14 يومًا · {len(feed["jobs"])}')
     for name, part in rendered.items():
         if part.get('checks'):

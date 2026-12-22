@@ -109,6 +109,18 @@ class BaytExtraction(unittest.TestCase):
         self.assertEqual(data['jobs'][0]['source'],'Bayt Saudi')
         self.assertTrue(data['jobs'][0]['detailVerified'])
 
+    def test_secondary_saudi(self):
+        from render_jobs import supplement_saudi
+        url='https://www.bayt.com/en/saudi-arabia/jobs/marketing-1234567/'
+        row=dict(url=url,title='Marketing')
+        sa=dict(ok=False,jobs=[])
+        data={'Bayt Saudi':sa,'Bayt':dict(jobs=[row,dict(url=url.replace('saudi-arabia','egypt'))]),
+              'Bayt Managers':dict(jobs=[dict(url=url.replace('/en/','/ar/'))])}
+        supplement_saudi(data)
+        self.assertEqual(sa['supplement'],1)
+        self.assertTrue(sa['ok'])
+        self.assertEqual(sa['jobs'],[dict(row,source='Bayt Saudi')])
+
     def test_time_and_metadata(self):
         from render_jobs import when,job_schemas
         now=dt.datetime.now(UTC)

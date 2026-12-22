@@ -55,7 +55,7 @@ def bayt_cards(html, base):
         if re.search('confidential|غير معلن|محجوب|سري[ةه]|^logo$',name,re.I):
             name = ''
         city = txt(box.css('.jb-label-location,[itemprop="addressLocality"],.job-location'))
-        age = ' '.join(t.strip() for t in box.css('.t-mute::text, time::text').getall() if t.strip())
+        age = ' '.join(txt(node) for node in box.css('.t-mute, time') if txt(node))
         if not age:
             age = ' '.join(box.xpath('.//text()[not(ancestor::script or ancestor::style)]').getall())[-350:]
         cards[ident] = dict(title=title,url=link,company=name,location=city,
@@ -181,10 +181,31 @@ def listings(name, cards, now):
     return rows
 
 
+def supplement_saudi(result):
+    """Use actual Saudi postings on the two global boards, never infer a country from a title."""
+    sa = result['Bayt Saudi']
+    seen = {bayt_id(r['url']) for r in sa['jobs']}
+    extra = []
+    for name in ('Bayt','Bayt Managers'):
+        for row in result.get(name,{}).get('jobs',[]):
+            ident = bayt_id(row['url'])
+            if ident and ident not in seen and '/saudi-arabia/jobs/' in urlsplit(row['url']).path:
+                extra.append(dict(row,source='Bayt Saudi'))
+                seen.add(ident)
+    if extra:
+        sa['jobs'].extend(extra)
+        sa['supplement'] = len(extra)
+        sa['ok'] = True
+
+
 async def collect(names):
     from crawlee.crawlers import PlaywrightCrawler
     from crawlee import ConcurrencySettings
-    crawler = PlaywrightCrawler(browser_type="firefox",headless=True, fingerprint_generator=None, use_session_pool=False,
+    from crawlee.request_loaders import ThrottlingRequestManager
+    from crawlee.storages import RequestQueue
+    limiter = ThrottlingRequestManager(inner=await RequestQueue.open(),
+        domains=sorted({BOARDS[n][1] for n in names}), request_manager_opener=RequestQueue.open)
+    crawler = PlaywrightCrawler(request_manager=limiter,browser_type="firefox",headless=True, fingerprint_generator=None, use_session_pool=False,
         max_request_retries=1, retry_on_blocked=False, respect_robots_txt_file=True,
         concurrency_settings=ConcurrencySettings(max_concurrency=2),
         navigation_timeout=dt.timedelta(seconds=25), request_handler_timeout=dt.timedelta(seconds=15))
@@ -198,6 +219,14 @@ async def collect(names):
             bayt_runs[url]=dict(source=name, reason='unavailable', dated=0, matched=0)
     result = {n: dict(ok=False, jobs=[]) for n in names}
 
+    @crawler.failed_request_handler
+    async def failed(ctx, error):
+        url = ctx.request.url
+        if url not in bayt_runs:
+            return
+        code = re.search(r'(?<!\d)(403|404|429|5\d\d)(?!\d)', str(error))
+        bayt_runs[url]['reason'] = 'http_'+code[1] if code else (
+            'timeout' if 'timeout' in str(error).lower() else 'read_error')
     details = {}
     async def posting(ctx, original):
         if not ctx.response or ctx.response.status != 200 or urlsplit(ctx.page.url).hostname != urlsplit(original['url']).hostname:
@@ -341,6 +370,8 @@ async def collect(names):
         ordered.remove(SA_DIGITAL)
         ordered.insert(0,SA_DIGITAL)
     await crawler.run(ordered)
+    if "Bayt Saudi" in result:
+        supplement_saudi(result)
     for url,run in bayt_runs.items():
         print('Bayt listing',url,run['reason'],run['dated'],run['matched'])
         path_key={SA_DIGITAL:'digital',SA_CITIES[0]:'riyadh',SA_CITIES[1]:'jeddah'}.get(url,'main')
