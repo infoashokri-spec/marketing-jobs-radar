@@ -30,7 +30,7 @@ jobs:
           python3 -m venv "$RUNNER_TEMP/jobenv"
           source "$RUNNER_TEMP/jobenv/bin/activate"
           pip install -q 'crawlee[playwright]==1.11.9' 'playwright==1.66.1'
-          python -m playwright install chromium --only-shell
+          python -m playwright install --with-deps firefox
           python render_jobs.py
       - uses: actions/upload-artifact@v4
         with:
