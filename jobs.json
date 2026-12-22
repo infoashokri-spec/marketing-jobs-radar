@@ -1,54 +1,96 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T19:25:01+00:00",
+  "generatedAt": "2026-12-22T01:48:24+00:00",
   "sources": {
     "Baaeed": {
       "ok": false,
-      "checkedAt": "2026-12-21T19:25:01+00:00",
+      "checkedAt": "2026-12-22T01:48:24+00:00",
       "lastSuccess": "2026-12-21T02:34:47+00:00"
     },
     "Mostaql": {
       "ok": false,
-      "checkedAt": "2026-12-21T19:25:01+00:00",
+      "checkedAt": "2026-12-22T01:48:24+00:00",
       "lastSuccess": "2026-12-21T02:34:47+00:00"
     },
     "WWR Marketing": {
       "ok": true,
-      "checkedAt": "2026-12-21T19:25:01+00:00",
-      "lastSuccess": "2026-12-21T19:25:01+00:00"
+      "checkedAt": "2026-12-22T01:48:24+00:00",
+      "lastSuccess": "2026-12-22T01:48:24+00:00"
     },
     "WWR Design": {
       "ok": true,
-      "checkedAt": "2026-12-21T19:25:01+00:00",
-      "lastSuccess": "2026-12-21T19:25:01+00:00"
+      "checkedAt": "2026-12-22T01:48:24+00:00",
+      "lastSuccess": "2026-12-22T01:48:24+00:00"
     },
     "Himalayas": {
       "ok": true,
-      "checkedAt": "2026-12-20T19:57:34+00:00",
-      "lastSuccess": "2026-12-20T19:57:34+00:00"
+      "checkedAt": "2026-12-22T01:48:24+00:00",
+      "lastSuccess": "2026-12-22T01:48:24+00:00"
     },
     "Remotive": {
       "ok": true,
-      "checkedAt": "2026-12-21T19:25:01+00:00",
-      "lastSuccess": "2026-12-21T19:25:01+00:00"
+      "checkedAt": "2026-12-22T01:48:24+00:00",
+      "lastSuccess": "2026-12-22T01:48:24+00:00"
     },
     "Scale Army": {
       "ok": true,
-      "checkedAt": "2026-12-21T19:25:01+00:00",
-      "lastSuccess": "2026-12-21T19:25:01+00:00"
+      "checkedAt": "2026-12-22T01:48:24+00:00",
+      "lastSuccess": "2026-12-22T01:48:24+00:00"
     },
     "Mourjan Jeddah": {
       "ok": true,
-      "checkedAt": "2026-12-21T19:25:01+00:00",
-      "lastSuccess": "2026-12-21T19:25:01+00:00"
+      "checkedAt": "2026-12-22T01:48:24+00:00",
+      "lastSuccess": "2026-12-22T01:48:24+00:00"
     },
     "Forasna": {
       "ok": false,
-      "checkedAt": "2026-12-21T19:25:01+00:00",
+      "checkedAt": "2026-12-22T01:48:24+00:00",
       "lastSuccess": null
     }
   },
   "jobs": [
+    {
+      "title": "Field Marketing Manager, SLED",
+      "url": "https://himalayas.app/companies/tanium/jobs/field-marketing-manager-sled",
+      "source": "Himalayas",
+      "published": "2026-12-22T00:40:55+00:00"
+    },
+    {
+      "title": "Marketing Communications Associate (Contract)",
+      "url": "https://himalayas.app/companies/sight-sciences/jobs/marketing-communications-associate-contract",
+      "source": "Himalayas",
+      "published": "2026-12-21T23:38:39+00:00"
+    },
+    {
+      "title": "Senior IT Project Manager - Commercial Transformation & eCommerce (ERP Order-to-",
+      "url": "https://himalayas.app/companies/fusion-consulting/jobs/senior-it-project-manager-commercial-transformation-ecommerce-erp-order-to-8709398808",
+      "source": "Himalayas",
+      "published": "2026-12-21T23:29:36+00:00"
+    },
+    {
+      "title": "COLE401: Social Media Coordinator/Moderator",
+      "url": "https://himalayas.app/companies/jerseystem/jobs/cole401-social-media-coordinator-moderator",
+      "source": "Himalayas",
+      "published": "2026-12-21T22:57:30+00:00"
+    },
+    {
+      "title": "MKTG890: Social Media Set Up",
+      "url": "https://himalayas.app/companies/jerseystem/jobs/mktg890-social-media-set-up",
+      "source": "Himalayas",
+      "published": "2026-12-21T22:57:28+00:00"
+    },
+    {
+      "title": "Algolia: Director, Content Marketing",
+      "url": "https://weworkremotely.com/remote-jobs/algolia-director-content-marketing",
+      "source": "WWR Marketing",
+      "published": "2026-12-21T21:40:07+00:00"
+    },
+    {
+      "title": "التسويق الإلكتروني عن بعد للسيدات في السعودية بدون خبرة",
+      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/29086161/",
+      "source": "Mourjan Jeddah",
+      "published": "2026-12-21T20:39:20+00:00"
+    },
     {
       "title": "عمل من المنزل في تسويق المنتجات بجدة – الروابي بنظام عمولة",
       "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30866010/",
@@ -1140,30 +1182,6 @@
       "url": "https://weworkremotely.com/remote-jobs/okx-sr-product-marketing-manager-latam",
       "source": "WWR Marketing",
       "published": "2026-12-08T06:02:57+00:00"
-    },
-    {
-      "title": "Juniper Square: Senior Product Marketing Manager, Real Assets",
-      "url": "https://weworkremotely.com/remote-jobs/juniper-square-senior-product-marketing-manager-real-assets",
-      "source": "WWR Marketing",
-      "published": "2026-12-07T23:20:08+00:00"
-    },
-    {
-      "title": "Pulse iD: Regional Marketing Communications Manager - APAC",
-      "url": "https://weworkremotely.com/remote-jobs/pulse-id-regional-marketing-communications-manager-apac",
-      "source": "WWR Marketing",
-      "published": "2026-12-07T20:40:08+00:00"
-    },
-    {
-      "title": "Shopify Merchandising Specialist (E-Commerce)",
-      "url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/f43c4711-e7ec-4fd4-8416-8cc298748259",
-      "source": "Scale Army",
-      "published": "2026-12-07T20:27:14.279000+00:00"
-    },
-    {
-      "title": "Pulse iD: APAC Lead Generation Manager – E-commerce & Digital Platforms",
-      "url": "https://weworkremotely.com/remote-jobs/pulse-id-apac-lead-generation-manager-e-commerce-digital-platforms",
-      "source": "WWR Marketing",
-      "published": "2026-12-07T20:20:08+00:00"
     }
   ]
 }
