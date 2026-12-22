@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T10:20:06+00:00",
+  "generatedAt": "2026-12-22T10:21:51+00:00",
   "sources": {
     "Baaeed": {
       "ok": false,
@@ -50,13 +50,13 @@
     },
     "Forasna": {
       "ok": true,
-      "checkedAt": "2026-12-22T10:20:17+00:00",
-      "lastSuccess": "2026-12-22T10:20:17+00:00"
+      "checkedAt": "2026-12-22T10:21:51+00:00",
+      "lastSuccess": "2026-12-22T10:21:51+00:00"
     },
     "Bayt": {
       "ok": true,
-      "checkedAt": "2026-12-22T10:20:17+00:00",
-      "lastSuccess": "2026-12-22T10:20:17+00:00",
+      "checkedAt": "2026-12-22T10:21:51+00:00",
+      "lastSuccess": "2026-12-22T10:21:51+00:00",
       "checks": [
         {
           "reason": "ok",
@@ -67,7 +67,7 @@
     },
     "Bayt Managers": {
       "ok": false,
-      "checkedAt": "2026-12-22T10:20:17+00:00",
+      "checkedAt": "2026-12-22T10:21:51+00:00",
       "lastSuccess": "2026-12-22T09:45:08+00:00",
       "checks": [
         {
@@ -79,8 +79,8 @@
     },
     "Bayt Saudi": {
       "ok": true,
-      "checkedAt": "2026-12-22T10:20:17+00:00",
-      "lastSuccess": "2026-12-22T10:20:17+00:00",
+      "checkedAt": "2026-12-22T10:21:51+00:00",
+      "lastSuccess": "2026-12-22T10:21:51+00:00",
       "checks": [
         {
           "reason": "unavailable",
@@ -96,13 +96,13 @@
     },
     "Sabbar": {
       "ok": true,
-      "checkedAt": "2026-12-22T10:20:17+00:00",
-      "lastSuccess": "2026-12-22T10:20:17+00:00"
+      "checkedAt": "2026-12-22T10:21:51+00:00",
+      "lastSuccess": "2026-12-22T10:21:51+00:00"
     },
     "Tars": {
       "ok": true,
-      "checkedAt": "2026-12-22T10:20:17+00:00",
-      "lastSuccess": "2026-12-22T10:20:17+00:00"
+      "checkedAt": "2026-12-22T10:21:51+00:00",
+      "lastSuccess": "2026-12-22T10:21:51+00:00"
     }
   },
   "jobs": [
@@ -118,7 +118,7 @@
       "source": "Bayt",
       "published": "2026-12-22T08:19:20.881414+00:00",
       "company": "SOS HR Solutions",
-      "location": "الكويت، الكويت",
+      "location": "SOS HR Solutions",
       "approximate": true,
       "detailVerified": false,
       "closed": false
@@ -231,7 +231,7 @@
       "source": "Bayt",
       "published": "2026-12-21T10:19:20.881414+00:00",
       "company": "Goblend",
-      "location": "الكويت",
+      "location": "Goblend",
       "approximate": true,
       "detailVerified": false,
       "closed": false
@@ -242,7 +242,7 @@
       "source": "Bayt",
       "published": "2026-12-21T10:19:20.881414+00:00",
       "company": "Assets Group",
-      "location": "قطر",
+      "location": "Assets Group",
       "approximate": true,
       "detailVerified": false,
       "closed": false
@@ -432,22 +432,22 @@
     },
     {
       "title": "مدير تسويق",
-      "url": "https://www.bayt.com/ar/qatar/jobs/marketing-manager-5520276/",
-      "source": "Bayt",
-      "published": "2026-12-20T10:19:20.881414+00:00",
-      "company": "",
-      "location": "الدوحة، قطر",
+      "url": "https://www.bayt.com/ar/saudi-arabia/jobs/%D9%85%D8%AF%D9%8A%D8%B1-%D8%AA%D8%B3%D9%88%D9%8A%D9%82-5520287/",
+      "source": "Bayt Saudi",
+      "published": "2026-12-20T10:21:03.446853+00:00",
+      "company": "Twj Co",
+      "location": "Twj Co",
       "approximate": true,
       "detailVerified": false,
       "closed": false
     },
     {
       "title": "مدير تسويق",
-      "url": "https://www.bayt.com/ar/saudi-arabia/jobs/%D9%85%D8%AF%D9%8A%D8%B1-%D8%AA%D8%B3%D9%88%D9%8A%D9%82-5520287/",
-      "source": "Bayt Saudi",
-      "published": "2026-12-20T10:19:20.504628+00:00",
-      "company": "Twj Co",
-      "location": "بريدة، السعودية",
+      "url": "https://www.bayt.com/ar/qatar/jobs/marketing-manager-5520276/",
+      "source": "Bayt",
+      "published": "2026-12-20T10:19:20.881414+00:00",
+      "company": "اسم الشركة محجوب من قبل صاحب العمل",
+      "location": "اسم الشركة محجوب من قبل صاحب العمل",
       "approximate": true,
       "detailVerified": false,
       "closed": false
@@ -529,7 +529,7 @@
       "source": "Bayt",
       "published": "2026-12-19T10:19:20.881414+00:00",
       "company": "Easy Solutions L.L.C-FZ",
-      "location": "دبي، الإمارات",
+      "location": "Easy Solutions L.L.C-FZ",
       "approximate": true,
       "detailVerified": false,
       "closed": false
@@ -684,7 +684,7 @@
       "source": "Bayt",
       "published": "2026-12-18T10:19:20.881414+00:00",
       "company": "McDonalds",
-      "location": "الكويت",
+      "location": "McDonalds",
       "approximate": true,
       "detailVerified": false,
       "closed": false
@@ -843,7 +843,7 @@
       "source": "Bayt",
       "published": "2026-12-17T10:19:20.881414+00:00",
       "company": "airportfront",
-      "location": "عمان، الأردن",
+      "location": "airportfront",
       "approximate": true,
       "detailVerified": false,
       "closed": false
@@ -1130,7 +1130,7 @@
       "source": "Bayt",
       "published": "2026-12-15T10:19:20.881414+00:00",
       "company": "PrimeTalent",
-      "location": "زامبيا",
+      "location": "PrimeTalent",
       "approximate": true,
       "detailVerified": false,
       "closed": false
@@ -1387,7 +1387,7 @@
       "source": "Bayt Saudi",
       "published": "2026-12-14T07:52:03.091763+00:00",
       "company": "Alert International",
-      "location": "الرياض، السعودية",
+      "location": "Alert International",
       "approximate": true,
       "detailVerified": false,
       "closed": false
@@ -1506,8 +1506,8 @@
       "url": "https://www.bayt.com/ar/saudi-arabia/jobs/digital-marketing-executive-75644817/",
       "source": "Bayt Saudi",
       "published": "2026-12-11T10:19:20.504628+00:00",
-      "company": "",
-      "location": "جدة، السعودية",
+      "company": "sohoby",
+      "location": "sohoby",
       "approximate": true,
       "detailVerified": false,
       "closed": false
@@ -1608,23 +1608,23 @@
       "published": "2026-12-09T18:30:54+00:00"
     },
     {
-      "title": "مدير تسويق",
-      "url": "https://www.bayt.com/ar/uae/jobs/marketing-manager-5516470/",
-      "source": "Bayt",
-      "published": "2026-12-09T10:19:20.881414+00:00",
-      "company": "Shazz Motors Trading LLC",
-      "location": "دبي، الإمارات",
+      "title": "مدير تسويق المنتجات (الشرق الأوسط وشمال أفريقيا)",
+      "url": "https://www.bayt.com/ar/saudi-arabia/jobs/product-marketing-manager-mena-5517009/",
+      "source": "Bayt Saudi",
+      "published": "2026-12-09T10:21:03.446853+00:00",
+      "company": "Michael Page",
+      "location": "Michael Page",
       "approximate": true,
       "detailVerified": false,
       "closed": false
     },
     {
-      "title": "مدير تسويق المنتجات (الشرق الأوسط وشمال أفريقيا)",
-      "url": "https://www.bayt.com/ar/saudi-arabia/jobs/product-marketing-manager-mena-5517009/",
-      "source": "Bayt Saudi",
-      "published": "2026-12-09T10:19:20.504628+00:00",
-      "company": "Michael Page",
-      "location": "الرياض، السعودية",
+      "title": "مدير تسويق",
+      "url": "https://www.bayt.com/ar/uae/jobs/marketing-manager-5516470/",
+      "source": "Bayt",
+      "published": "2026-12-09T10:19:20.881414+00:00",
+      "company": "Shazz Motors Trading LLC",
+      "location": "Shazz Motors Trading LLC",
       "approximate": true,
       "detailVerified": false,
       "closed": false
