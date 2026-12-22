@@ -4,7 +4,7 @@ import datetime as dt
 import json
 import re
 from pathlib import Path
-from urllib.parse import quote, urlsplit, unquote
+from urllib.parse import quote, urlsplit, unquote, urljoin
 from scan import select, UTC, CONTACT, date_of
 
 BOARDS = {
@@ -15,6 +15,66 @@ BOARDS = {
     "Forasna": ("https://forasna.com/a/" + quote("وظائف-تسويق-الكتروني-في-مصر"), "forasna.com", "/job/"),
     "Tars": ("https://jbscv.com/sitemap.xml", "jbscv.com", "/jobs/"),
 }
+SA_DIGITAL = "https://www.bayt.com/ar/saudi-arabia/jobs/digital-marketing-jobs/"
+BAYT_PATH = re.compile(r"^/(?:ar|en)/([a-z-]+)/jobs/[^/?#]+-([0-9]{6,10})/?$")
+
+
+def bayt_id(url):
+    try:
+        link = urlsplit(url)
+        match = BAYT_PATH.fullmatch(link.path)
+        if link.scheme == 'https' and link.netloc == 'www.bayt.com' and match:
+            return match.group(2)
+    except ValueError:
+        pass
+    return ''
+
+
+def bayt_cards(html, base):
+    from parsel import Selector
+    root = Selector(text=html, type='html')
+    cards = {}
+    for a in root.css('h2 a[href*="/jobs/"],a[href*="/jobs/"]:has(h2),[data-job-id] h3 a[href]'):
+        link = urljoin(base, a.attrib['href']).split('?')[0].split('#')[0]
+        ident = bayt_id(link)
+        if not ident or ident in cards:
+            continue
+        box = a.xpath('ancestor::*[self::li or self::article or @data-job-id][1]')
+        if not box:
+            continue
+        def txt(node):
+            return ' '.join(node.xpath('string(.)').get(default='').split())
+        title = txt(a.css('h2')) or txt(a)
+        name = txt(box.css('a[href*="/company/"], [itemprop="hiringOrganization"], .jb-company, .company-name'))
+        if not name:
+            name = re.sub(r'\s+logo$', '', box.css('img[alt$=" logo"]::attr(alt)').get(default=''),flags=re.I)
+        if re.search('confidential|غير معلن|سري[ةه]|^logo$',name,re.I):
+            name = ''
+        city = txt(box.css('.jb-label-location,.job-company-location-wrapper,[itemprop="addressLocality"],.job-location'))
+        age = ' '.join(t.strip() for t in box.css('.t-mute::text, time::text').getall() if t.strip())
+        if not age:
+            age = ' '.join(box.xpath('.//text()[not(ancestor::script or ancestor::style)]').getall())[-350:]
+        cards[ident] = dict(title=title,url=link,company=name,location=city,
+                            published=box.css('time[datetime]::attr(datetime),[itemprop="datePosted"]::attr(content)').get(default=''),
+                            age=age)
+    return list(cards.values())
+
+
+def job_schemas(node, depth=0):
+    if depth>7:
+        return
+    if isinstance(node,list):
+        for item in node[:100]:
+            yield from job_schemas(item,depth+1)
+    elif isinstance(node,dict):
+        types=node.get('@type',[])
+        if types=='JobPosting' or isinstance(types,list) and 'JobPosting' in types:
+            yield node
+        for field in ('@graph','mainEntity','itemListElement','item'):
+            if field in node:
+                yield from job_schemas(node[field],depth+1)
+
+
 SELECTORS = {
     "Bayt": 'a[href*="/jobs/"]',
     "Sabbar": 'a[href*="/id-"][title]',
@@ -42,17 +102,21 @@ def when(card, now):
     stamp = date_of(card.get('published', ''))
     if stamp:
         return stamp.isoformat(), bool(card.get("approximate"))
-    age = card.get('age', '')
-    match = re.search(r'(?:قبل|منذ)\s*(\d+)?\s*(دقيقتين|دقائق|دقيقة|ساعتين|ساعات|ساعة|يومين|يومان|أيام|يوم|أسبوعين|أسبوع)', age)
+    age = re.sub(r'[\u064b-\u065f\u200e\u200f\u200b\u0640]', '',str(card.get('age') or '')).strip().lower()
+    age = age.translate(str.maketrans('٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹','01234567890123456789'))
+    if re.search(r'(?<!\w)(?:في\s+)?(?:[اأ]مس|ال[أا]مس|yesterday)(?!\w)',age):
+        return (now-dt.timedelta(days=1)).isoformat(),True
+    if re.search(r'(?<!\w)(?:اليوم|الآن|today|just now)(?!\w)',age):
+        return now.isoformat(),True
+    match = re.search(r'(?:قبل|منذ)\s*(\d+)?\s*(دقيقتين|دقيقتان|دقائق|دقيقة|ساعتين|ساعتان|ساعات|ساعة|يومين|يومان|[أا]يام|يوما?|[أا]سبوعين|[أا]سبوع)',age)
     if not match:
-        match = re.search(r'(\d+)\s*(minutes?|hours?|days?|weeks?) ago', age, re.I)
+        match = re.search(r'(\d+|an?)\s*(minutes?|hours?|days?|weeks?) ago', age)
     if not match:
-        return "", False
-    unit = match[2].lower()
-    count = int(match[1] or (2 if unit.endswith(('ين', 'ان')) else 1))
-    minutes = {'د':1, 'm':1, 'س':60, 'h':60, 'ي':1440, 'أ':10080, 'w':10080, 'd':1440}
-    size = 1440 if unit == 'أيام' else minutes[unit[0]]
-    return (now - dt.timedelta(minutes=size*min(10000,count))).isoformat(), True
+        return "",False
+    unit=match[2]
+    count=int(match[1]) if match[1] and match[1].isdigit() else (2 if unit.endswith(('ين','ان')) else 1)
+    size=1440 if unit in ('ايام','أيام') else {'د':1,'m':1,'س':60,'h':60,'ي':1440,'أ':10080,'ا':10080,'w':10080,'d':1440}[unit[0]]
+    return (now-dt.timedelta(minutes=size*min(10000,count))).isoformat(), True
 
 
 def employer_home(org):
@@ -113,6 +177,12 @@ async def collect(names):
         concurrency_settings=ConcurrencySettings(max_concurrency=2),
         navigation_timeout=dt.timedelta(seconds=25), request_handler_timeout=dt.timedelta(seconds=15))
     targets = {BOARDS[n][0]: n for n in names}
+    if "Bayt Saudi" in names:
+        targets[SA_DIGITAL]="Bayt Saudi"
+    bayt_runs={}
+    for url,name in targets.items():
+        if name.startswith("Bayt"):
+            bayt_runs[url]=dict(source=name, reason='unavailable', dated=0, matched=0)
     result = {n: dict(ok=False, jobs=[]) for n in names}
 
     details = {}
@@ -124,13 +194,14 @@ async def collect(names):
                 data = json.loads(raw)
             except ValueError:
                 continue
-            items = data if isinstance(data,list) else data.get('@graph',[data]) if isinstance(data,dict) else []
-            for job in items:
-                if not isinstance(job,dict) or job.get('@type')!='JobPosting' or not date_of(job.get('datePosted')):
+            for job in job_schemas(data):
+                if not date_of(job.get('datePosted')):
                     continue
-                if urlsplit(ctx.page.url).path.rstrip('/')!=urlsplit(original['url']).path.rstrip('/'):
+                if unquote(urlsplit(ctx.page.url).path.rstrip('/'))!=unquote(urlsplit(original['url']).path.rstrip('/')):
                     continue
                 org = job.get('hiringOrganization')
+                if isinstance(org,list) and len(org)==1:
+                    org=org[0]
                 where = job.get('jobLocation')
                 if isinstance(where,list) and where:
                     where=where[0]
@@ -199,15 +270,44 @@ async def collect(names):
                 await tars(ctx)
             return
         name = next(n for u,n in targets.items() if unquote(u)==unquote(ctx.request.url))
-        if urlsplit(ctx.page.url).hostname != BOARDS[name][1] or ctx.response.status >= 400:
+        if name.startswith("Bayt"):
+            log=bayt_runs[ctx.request.url]
+            if ctx.response.status!=200 or urlsplit(ctx.page.url).hostname!='www.bayt.com':
+                log['reason']='http_'+str(ctx.response.status)
+                return
+            log['reason']='no_cards'
+            if await ctx.page.locator('h2 a[href*="/jobs/"],a[href*="/jobs/"] h2').count()==0:
+                return
+            try:
+                cards=bayt_cards(await ctx.page.content(),ctx.page.url)
+            except ImportError:
+                # Lightweight deployments may only have the browser extra installed.
+                cards=await ctx.page.locator('li h2 a[href*="/jobs/"]').evaluate_all("""nodes=>nodes.map(a=>{
+                  const box=a.closest("li"), text=q=>box.querySelector(q)?.textContent?.trim()||"";
+                  return {title:a.innerText, url:a.href,company:text('a[href*="/company/"]'),location:text('.jb-label-location'),
+                          age:box.innerText.slice(-300),published:box.querySelector('time[datetime]')?.dateTime||''};
+                })""")
+            if name=='Bayt Saudi':
+                cards=[c for c in cards if '/saudi-arabia/jobs/' in c['url']]
+            now=dt.datetime.now(UTC)
+            valid=listings(name,cards,now)
+            dated=sum(bool(when(card,now)[0]) for card in cards)
+            log.update(reason='ok' if dated else 'missing_dates', dated=dated, matched=len(valid))
+            part=result[name]
+            part['dated']=part.get('dated',0)+dated
+            part['ok']=bool(part['dated'])
+            existing={bayt_id(j['url']) for j in part['jobs']}
+            part['jobs'].extend(j for j in valid.values() if bayt_id(j['url']) not in existing)
+        elif urlsplit(ctx.page.url).hostname != BOARDS[name][1] or ctx.response.status >= 400:
             return
-        loc = ctx.page.locator(SELECTORS.get(name, SELECTORS['Bayt']))
-        await loc.first.wait_for(state='attached',timeout=7000)
-        cards = await loc.evaluate_all(CARDS)
-        now = dt.datetime.now(UTC)
-        valid = listings(name,cards,now)
-        dated = sum(bool(when(card,now)[0]) for card in cards)
-        result[name] = dict(ok=bool(dated), jobs=list(valid.values()), dated=dated)
+        else:
+            loc = ctx.page.locator(SELECTORS.get(name, SELECTORS['Bayt']))
+            await loc.first.wait_for(state='attached',timeout=7000)
+            cards = await loc.evaluate_all(CARDS)
+            now = dt.datetime.now(UTC)
+            valid = listings(name,cards,now)
+            dated = sum(bool(when(card,now)[0]) for card in cards)
+            result[name] = dict(ok=bool(dated), jobs=list(valid.values()), dated=dated)
         if name.startswith("Bayt") or name in ("Forasna", "Sabbar"):
             # Small, public data sample only. No login or employer contact data.
             pool = [u for u in valid if u not in details]
@@ -219,7 +319,18 @@ async def collect(names):
             if picked:
                 await crawler.add_requests(picked)
 
-    stats = await crawler.run(list(targets))
+    ordered=list(targets)
+    if SA_DIGITAL in targets:
+        ordered.remove(SA_DIGITAL)
+        ordered.insert(0,SA_DIGITAL)
+    await crawler.run(ordered)
+    for url,run in bayt_runs.items():
+        print('Bayt listing',url,run['reason'],run['dated'],run['matched'])
+        result[run['source']].setdefault('checks',[]).append({k:v for k,v in run.items() if k!='source'})
+    for part in result.values():
+        for row in part['jobs']:
+            if row['url'] in details:
+                row.update({k:v for k,v in details[row['url']].items() if k!='source' and v!=''})
     if not any(v.get('ok') for v in result.values()):
         print("::warning::All browser requests failed. Retaining existing jobs.")
     return result

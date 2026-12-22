@@ -74,3 +74,44 @@ class TestScan(unittest.TestCase):
 
     def test_hidden_listings(self):
         self.assertEqual(read_rows("Scale Army", b'{"jobs":[{"isListed":false}]}'), [])
+
+
+class BaytExtraction(unittest.TestCase):
+    def test_saudi_cards(self):
+        import importlib.util
+        if not importlib.util.find_spec("parsel"):
+            self.skipTest("browser extra")
+        from render_jobs import bayt_cards, SA_DIGITAL, listings
+        page = """<ul><li><div><h2><a href="/ar/saudi-arabia/jobs/seo-1234567/?ref=x">SEO Manager</a></h2>
+        <a href="/ar/company/acme-1/">Company One</a></div>
+        <div class="jb-label-location"><a>الرياض</a>، السعودية</div><span class="t-mute">في الامس</span></li>
+        <li><h2><a href="/ar/saudi-arabia/jobs/test-1234568/">Marketing</a></h2>
+        <span class="t-mute">قبل ٣ أيام</span></li>
+        <li><h2><a href="/ar/saudi-arabia/jobs/marketing-jobs/">Marketing Jobs</a></h2></li></ul>"""
+        now=dt.datetime.now(UTC)
+        cards=bayt_cards(page,SA_DIGITAL)
+        self.assertEqual(len(cards),2)
+        one,two=listings('Bayt Saudi',cards,now).values()
+        self.assertEqual(one['company'],'Company One')
+        self.assertIn('الرياض',one['location'])
+        self.assertEqual(two['company'],'')
+        self.assertEqual(two['published'],(now-dt.timedelta(days=3)).isoformat())
+        self.assertEqual(one['published'],(now-dt.timedelta(days=1)).isoformat())
+
+    def test_saudi_dedupe(self):
+        from snapshot import merge_rendered
+        now=dt.datetime.now(UTC)
+        job=dict(url='https://www.bayt.com/ar/saudi-arabia/jobs/marketing-1234567/',title='Marketing',published=now.isoformat(),company='Example')
+        other=dict(job, url=job['url'].replace('/ar/','/en/'),detailVerified=True)
+        parts={'Bayt':dict(ok=True,jobs=[other]),'Bayt Saudi':dict(ok=True,jobs=[job])}
+        data=merge_rendered(dict(sources={},jobs=[]),{},parts,now)
+        self.assertEqual(len(data['jobs']),1)
+        self.assertEqual(data['jobs'][0]['source'],'Bayt Saudi')
+        self.assertTrue(data['jobs'][0]['detailVerified'])
+
+    def test_time_and_metadata(self):
+        from render_jobs import when,job_schemas
+        now=dt.datetime.now(UTC)
+        self.assertEqual(when(dict(age="قبل يومين"),now)[0],(now-dt.timedelta(days=2)).isoformat())
+        self.assertFalse(when(dict(age="قبل 30+ يومًا"),now)[0])
+        self.assertEqual(len(list(job_schemas({'@graph':[{'mainEntity':{'@type':['JobPosting']}}]}))),1)

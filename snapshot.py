@@ -14,7 +14,7 @@ SOURCES = [*BASE, ("Forasna", "https://forasna.com/a/" + quote("وظائف-تس�
                   "forasna.com", "/job/")]
 
 
-from render_jobs import BOARDS, listings
+from render_jobs import BOARDS, listings, bayt_id
 
 
 def merge_rendered(feed, previous, rendered, now):
@@ -35,15 +35,39 @@ def merge_rendered(feed, previous, rendered, now):
         if part.get("ok") or not state or not state.get("ok"):
             feed["sources"][name] = dict(ok=bool(part.get("ok")),checkedAt=now.isoformat(),
                 lastSuccess=now.isoformat() if part.get("ok") else old.get("lastSuccess"))
+        if name.startswith('Bayt'):
+            feed["sources"][name]['checks']=part.get('checks',[])[:2]
         if part.get("ok"):
             for url,row in listings(name,part.get("jobs",[]),now).items():
                 prev = jobs.get(url,{})
+                if name.startswith('Bayt'):
+                    for field in ('company','location'):
+                        if not row.get(field) and prev.get(field):
+                            row[field]=prev[field]
                 if prev.get("detailVerified") and not row.get("detailVerified"):
                     continue
                 if not row.get("detailVerified") and prev.get("published") and row["published"]>prev["published"]:
                     row["published"]=prev["published"]
                 jobs[url] = row
-    feed["jobs"]=sorted(jobs.values(),key=lambda j:j["published"],reverse=True)[:1500]
+    # Prefer country-specific provenance for the same ID. Keep one canonical link.
+    unique={}
+    for row in jobs.values():
+        key=bayt_id(row['url']) or row['url']
+        prior=unique.get(key)
+        if prior:
+            if prior['source']=='Bayt Saudi' or (row['source']!='Bayt Saudi' and prior.get('detailVerified')):
+                row,prior=prior,row
+            if prior.get('detailVerified') and not row.get('detailVerified'):
+                for f in ('published','closed','detailVerified','approximate','company','location','publicEmployer'):
+                    if prior.get(f) is not None:
+                        row[f]=prior[f]
+            elif not row.get('detailVerified') and row['published']>prior['published']:
+                row['published']=prior['published']
+            for field in ('company','location'):
+                if not row.get(field) and prior.get(field):
+                    row[field]=prior[field]
+        unique[key]=row
+    feed["jobs"]=sorted(unique.values(),key=lambda j:j["published"],reverse=True)[:1500]
     return feed
 
 
@@ -140,4 +164,7 @@ if __name__ == "__main__":
         label = "متاح" if state["ok"] else "تعذّر التحديث"
         lines.append(f'| {name} | {state["checkedAt"][:16]} UTC | {label} |')
     lines.append(f'\nإجمالي الروابط الفريدة خلال آخر 14 يومًا · {len(feed["jobs"])}')
+    for name, part in rendered.items():
+        if part.get('checks'):
+            lines.append(f"\n{name} | " + " · ".join(f"{c['reason']} ({c['matched']}/{c['dated']})" for c in part['checks']))
     Path(os.environ.get("GITHUB_STEP_SUMMARY", "report.md")).write_text("\n".join(lines)+"\n", encoding="utf-8")
