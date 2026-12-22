@@ -9,10 +9,11 @@ from scan import select, UTC, CONTACT, date_of
 
 BOARDS = {
     "Bayt": ("https://www.bayt.com/ar/international/jobs/digital-marketing-jobs/", "www.bayt.com", ("/ar/", "/en/")),
+    "Bayt Managers": ("https://www.bayt.com/ar/international/jobs/marketing-manager-jobs/", "www.bayt.com", ("/ar/", "/en/")),
     "Bayt Saudi": ("https://www.bayt.com/ar/saudi-arabia/jobs/marketing-jobs/", "www.bayt.com", ("/ar/saudi-arabia/", "/en/saudi-arabia/")),
     "Sabbar": ("https://sabbar.com/ar/jobs/k-" + quote("عن-بعد"), "sabbar.com", "/ar/jobs/"),
     "Forasna": ("https://forasna.com/a/" + quote("وظائف-تسويق-الكتروني-في-مصر"), "forasna.com", "/job/"),
-    "Tars": ("https://jbscv.com/jobs/?search_job_type=remote", "jbscv.com", "/jobs/"),
+    "Tars": ("https://jbscv.com/sitemap.xml", "jbscv.com", "/jobs/"),
 }
 SELECTORS = {
     "Bayt": 'a[href*="/jobs/"]',
@@ -58,7 +59,7 @@ def listings(name, cards, now):
     rows = {}
     for card in cards:
         url = card.get('url', '')
-        if not isinstance(url, str) or len(url)>1800 or '@' in unquote(url) or re.search(r'(?<!\d)\d{10,}(?!\d)',unquote(url).split('?')[0]):
+        if not isinstance(card.get('title'),str) or not isinstance(url, str) or len(url)>1800 or '@' in unquote(url) or re.search(r'(?<!\d)\d{10,}(?!\d)',unquote(url).split('?')[0]):
             continue
         try:
             path = urlsplit(url).path
@@ -87,8 +88,51 @@ async def collect(names):
     targets = {BOARDS[n][0]: n for n in names}
     result = {n: dict(ok=False, jobs=[]) for n in names}
 
+    async def tars(ctx):
+        url = ctx.request.url
+        if url == BOARDS["Tars"][0]:
+            from xml.etree import ElementTree
+            data = await ctx.response.body()
+            if len(data)>4_000_000 or b'<!DOCTYPE' in data.upper():
+                return
+            candidates = []
+            for item in ElementTree.fromstring(data).findall('{*}url'):
+                link = item.findtext('{*}loc') or ''
+                date = item.findtext('{*}lastmod') or ''
+                if re.fullmatch(r'https://jbscv[.]com/jobs/(?:opportunity-[a-z0-9-]+|[0-9]+)/?',link):
+                    candidates.append((date,link))
+            await crawler.add_requests([link for date,link in sorted(candidates, reverse=True)[:8]])
+            return
+        if ctx.page.url.rstrip('/') != url.rstrip('/'):
+            return
+        for raw in await ctx.page.locator('script[type="application/ld+json"]').all_text_contents():
+            try:
+                j = json.loads(raw)
+            except ValueError:
+                continue
+            if not isinstance(j,dict) or j.get('@type')!='JobPosting' or not date_of(j.get('datePosted')):
+                continue
+            info = result["Tars"]
+            info['ok']=True
+            info['dated']=info.get('dated',0)+1
+            until = date_of(j.get('validThrough'))
+            now = dt.datetime.now(UTC)
+            if j.get('jobLocationType')!='TELECOMMUTE' or (until and until < now):
+                return
+            org=j.get('hiringOrganization')
+            place=j.get('applicantLocationRequirements') or j.get('applicantLocationRequirement')
+            card=dict(title=j.get('title'),url=url,published=j['datePosted'],
+                      company=org.get('name') if isinstance(org,dict) else '',
+                      location=place.get('name') if isinstance(place,dict) else '')
+            info['jobs'].extend(listings("Tars",[card],now).values())
+            return
+
     @crawler.router.default_handler
     async def page_handler(ctx):
+        if urlsplit(ctx.request.url).hostname == "jbscv.com":
+            if urlsplit(ctx.page.url).hostname == "jbscv.com" and ctx.response.status == 200:
+                await tars(ctx)
+            return
         name = next(n for u,n in targets.items() if unquote(u)==unquote(ctx.request.url))
         if urlsplit(ctx.page.url).hostname != BOARDS[name][1] or ctx.response.status >= 400:
             return
@@ -101,7 +145,7 @@ async def collect(names):
         result[name] = dict(ok=bool(dated), jobs=list(valid.values()), dated=dated)
 
     stats = await crawler.run(list(targets))
-    if stats.requests_failed == len(targets):
+    if not any(v.get('ok') for v in result.values()):
         print("::warning::All browser requests failed. Retaining existing jobs.")
     return result
 
