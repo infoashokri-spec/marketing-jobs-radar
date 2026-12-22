@@ -80,7 +80,7 @@ def listings(name, cards, now):
 async def collect(names):
     from crawlee.crawlers import PlaywrightCrawler
     from crawlee import ConcurrencySettings
-    crawler = PlaywrightCrawler(headless=True, fingerprint_generator=None, use_session_pool=False,
+    crawler = PlaywrightCrawler(browser_type="firefox",headless=True, fingerprint_generator=None, use_session_pool=False,
         max_request_retries=0, retry_on_blocked=False, respect_robots_txt_file=True,
         concurrency_settings=ConcurrencySettings(max_concurrency=2),
         navigation_timeout=dt.timedelta(seconds=25), request_handler_timeout=dt.timedelta(seconds=15))
@@ -100,7 +100,9 @@ async def collect(names):
         dated = sum(bool(when(card,now)[0]) for card in cards)
         result[name] = dict(ok=bool(dated), jobs=list(valid.values()), dated=dated)
 
-    await crawler.run(list(targets))
+    stats = await crawler.run(list(targets))
+    if stats.requests_failed == len(targets):
+        print("::warning::All browser requests failed. Retaining existing jobs.")
     return result
 
 
