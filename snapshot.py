@@ -26,7 +26,8 @@ def merge_rendered(feed, previous, rendered, now):
         state = feed["sources"].get(name)
         retained = [j for j in previous.get("jobs", []) if j.get("source")==name]
         for url, row in listings(name,retained,now).items():
-            jobs.setdefault(url,row)
+            if row.get("detailVerified") or url not in jobs:
+                jobs[url] = row
         if not part and not state and old:
             feed["sources"][name] = old
         if not part:
@@ -37,7 +38,9 @@ def merge_rendered(feed, previous, rendered, now):
         if part.get("ok"):
             for url,row in listings(name,part.get("jobs",[]),now).items():
                 prev = jobs.get(url,{})
-                if prev.get("published") and row["published"]>prev["published"]:
+                if prev.get("detailVerified") and not row.get("detailVerified"):
+                    continue
+                if not row.get("detailVerified") and prev.get("published") and row["published"]>prev["published"]:
                     row["published"]=prev["published"]
                 jobs[url] = row
     feed["jobs"]=sorted(jobs.values(),key=lambda j:j["published"],reverse=True)[:1500]

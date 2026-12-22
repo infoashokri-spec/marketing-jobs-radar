@@ -74,7 +74,7 @@ def listings(name, cards, now):
         stamp, approx = when(card, now)
         valid = select((name,*BOARDS[name]),[(card.get('title'),url,stamp)],now)
         for link, item in valid.items():
-            rows[link] = dict(item, company=public_label(card.get('company')), location=public_label(card.get('location')), approximate=approx)
+            rows[link] = dict(item, company=public_label(card.get('company')), location=public_label(card.get('location')), approximate=approx, detailVerified=card.get('detailVerified') is True, closed=card.get('closed') is True)
     return rows
 
 
@@ -87,6 +87,38 @@ async def collect(names):
         navigation_timeout=dt.timedelta(seconds=25), request_handler_timeout=dt.timedelta(seconds=15))
     targets = {BOARDS[n][0]: n for n in names}
     result = {n: dict(ok=False, jobs=[]) for n in names}
+
+    details = {}
+    async def posting(ctx, original):
+        if ctx.response.status != 200 or urlsplit(ctx.page.url).hostname != urlsplit(original['url']).hostname:
+            return
+        for raw in await ctx.page.locator('script[type="application/ld+json"]').all_text_contents():
+            try:
+                data = json.loads(raw)
+            except ValueError:
+                continue
+            items = data if isinstance(data,list) else data.get('@graph',[data]) if isinstance(data,dict) else []
+            for job in items:
+                if not isinstance(job,dict) or job.get('@type')!='JobPosting' or not date_of(job.get('datePosted')):
+                    continue
+                if urlsplit(ctx.page.url).path.rstrip('/')!=urlsplit(original['url']).path.rstrip('/'):
+                    continue
+                org = job.get('hiringOrganization')
+                where = job.get('jobLocation')
+                if isinstance(where,list) and where:
+                    where=where[0]
+                address = where.get('address') if isinstance(where,dict) else {}
+                if isinstance(address,dict):
+                    loc = ', '.join(filter(None,[public_label(address.get(k)) for k in ('addressLocality','addressCountry')]))
+                    if loc: original['location']=loc
+                if isinstance(org,dict) and public_label(org.get('name')):
+                    original['company']=public_label(org['name'])
+                until = date_of(job.get('validThrough'))
+                original['closed'] = bool(until and until<dt.datetime.now(UTC))
+                original['detailVerified'] = True
+                original['published'] = date_of(job['datePosted']).isoformat()
+                original['approximate'] = False
+                return
 
     async def tars(ctx):
         url = ctx.request.url
@@ -129,6 +161,9 @@ async def collect(names):
 
     @crawler.router.default_handler
     async def page_handler(ctx):
+        if ctx.request.url in details:
+            await posting(ctx,details[ctx.request.url])
+            return
         if urlsplit(ctx.request.url).hostname == "jbscv.com":
             if urlsplit(ctx.page.url).hostname == "jbscv.com" and ctx.response.status == 200:
                 await tars(ctx)
@@ -143,6 +178,12 @@ async def collect(names):
         valid = listings(name,cards,now)
         dated = sum(bool(when(card,now)[0]) for card in cards)
         result[name] = dict(ok=bool(dated), jobs=list(valid.values()), dated=dated)
+        if name.startswith("Bayt") or name=="Forasna":
+            # Small, public data sample only. No login or employer contact data.
+            picked = [u for u in valid if u not in details][:10]
+            details.update({u:valid[u] for u in picked})
+            if picked:
+                await crawler.add_requests(picked)
 
     stats = await crawler.run(list(targets))
     if not any(v.get('ok') for v in result.values()):
@@ -153,6 +194,7 @@ async def collect(names):
 if __name__ == '__main__':
     result = asyncio.run(collect(BOARDS))
     for name, data in result.items():
+        print(name, 'verified job pages:', sum(1 for j in data['jobs'] if j.get('detailVerified')))
         print(name, 'dated cards:', data.get('dated',0), 'matches:', len(data['jobs']))
     Path('rendered.json').write_text(json.dumps(result,ensure_ascii=False),encoding='utf8')
 
