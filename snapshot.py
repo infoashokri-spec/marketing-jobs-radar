@@ -159,6 +159,89 @@ def build(previous, now, reader=scan):
                 jobs=sorted(jobs.values(), key=lambda j: j["published"], reverse=True)[:1500])
 
 
+# WUZZUF publishes country-specific job maps. lastmod describes the whole
+# map, NOT the posting date. Keep the first observation of each stable ID.
+import re
+from xml.etree import ElementTree as ET
+from scan import MATCH, CONTACT
+
+WU_MAPS = {
+    "WUZZUF Saudi": ("sitemap-saudi-job-1.xml", "Saudi Arabia"),
+    "WUZZUF Egypt": ("sitemap-job-1.xml", "Egypt"),
+}
+
+def wu_map_bytes(filename):
+    req = Request("https://wuzzuf.net/" + filename, headers={"User-Agent":"PublicMarketingJobsRadar/1.0"})
+    with urlopen(req, timeout=16) as res:
+        if res.geturl() != req.full_url:
+            raise ValueError("unexpected redirect")
+        return res.read(6000001)
+
+def wu_map_rows(name, data):
+    if len(data)>6000000 or b"<!DOCTYPE" in data.upper() or b"\x00" in data:
+        raise ValueError("invalid map")
+    root=ET.fromstring(data)
+    if root.tag.split("}")[-1]!="urlset":
+        raise ValueError("not a job sitemap")
+    base="https://wuzzuf.net"+BOARDS[name][2]
+    rows={}
+    count=0
+    for elt in root.findall("{*}url"):
+        url=(elt.findtext("{*}loc") or "").strip()
+        if not url.startswith(base):
+            continue
+        hit=re.fullmatch(r"([a-z0-9]{8,24})-([a-z0-9_-]{3,205})/?",url[len(base):],re.I)
+        if not hit:
+            continue
+        count+=1
+        key,slug=hit.groups()
+        text=" ".join(slug.replace("-"," ").replace("_"," ").split())
+        match=MATCH.search(text)
+        if not match or match.start()>42 or CONTACT.search(text):
+            continue
+        if re.search(r"\b(accountant|cashier|receptionist|driver|financial controller|civil engineer|secretary|warehouse|php developer|call center|purchasing|office boy|hr specialist)\b",text[:match.start()],re.I):
+            continue
+        text=re.sub(r" (alryad almmlk alaarby alsaaody|mk almkrm almmlk alaarby alsaaody|saudi arabia|egypt)$","",text)
+        title=" ".join(w.upper() if w in ("seo","ads","ppc","b2b","b2c","crm","sem","ugc","ai","ui","ux") else w.capitalize() for w in text.split())
+        rows[key.lower()]=(url.rstrip('/'),title)
+    if not count:
+        raise ValueError("no valid job URLs")
+    return rows
+
+def supplement_wuzzuf(feed, prior, rendered, now, read=wu_map_bytes):
+    stamp=now.replace(microsecond=0).isoformat()
+    for name,(filename,location) in WU_MAPS.items():
+        last=prior.get("sources",{}).get(name,{})
+        prev=last.get("observed",{})
+        state=feed["sources"].setdefault(name,{})
+        state['observed']=prev
+        try:
+            rows=wu_map_rows(name,read(filename))
+        except Exception as exc:
+            print(name,"sitemap unavailable",type(exc).__name__)
+            if not rendered.get(name,{}).get('ok'):
+                state.update(ok=False,checkedAt=stamp)
+            continue
+        seen={key:prev.get(key,stamp) for key in rows}
+        confirmed={a['url'].split('/')[-1].split('-')[0]:a for a in rendered.get(name,{}).get('jobs',[])}
+        old={a['url'].split('/')[-1].split('-')[0]:a for a in prior.get("jobs",[]) if a["source"]==name and not a.get('observedOnly')}
+        jobs={a["url"]:a for a in feed["jobs"] if a["source"]!=name}
+        for key,(url,title) in rows.items():
+            verified=confirmed.get(key,old.get(key))
+            if verified and verified.get("url")==url:
+                continue
+            fresh=select((name,*BOARDS[name]),[(title,url,seen[key])],now)
+            for link,row in fresh.items():
+                row.update(location=location+" · تاريخ الرصد من خريطة الوظائف",observedOnly=True)
+                jobs[link]=row
+        for key,row in {**old,**confirmed}.items():
+            if key in confirmed or (key in rows and rows[key][0]==row['url']):
+                jobs.update(listings(name,[row],now))
+        state.update(ok=True,checkedAt=stamp,lastSuccess=stamp,observed=seen,method="sitemap")
+        feed["jobs"]=list(jobs.values())
+        print(name,"matched active map links",len(rows))
+    feed["jobs"]=sorted(feed["jobs"],key=lambda j:j["published"],reverse=True)[:1500]
+
 if __name__ == "__main__":
     path = Path("previous.json")
     prior = json.loads(path.read_text(encoding="utf-8")) if path.is_file() else {}
@@ -166,6 +249,7 @@ if __name__ == "__main__":
     browser = Path("rendered.json")
     rendered = json.loads(browser.read_text(encoding='utf-8')) if browser.exists() else {}
     feed = merge_rendered(feed,prior,rendered,dt.datetime.now(UTC).replace(microsecond=0))
+    supplement_wuzzuf(feed,prior,rendered,dt.datetime.now(UTC))
     Path("jobs.json").write_text(json.dumps(feed, ensure_ascii=False, indent=2), encoding="utf-8")
     lines = ["# فرص التسويق والتصميم", "", "| المصدر | آخر محاولة | الحالة |", "|---|---|---|"]
     for name, state in feed["sources"].items():

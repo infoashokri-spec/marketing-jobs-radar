@@ -232,8 +232,6 @@ async def collect(names):
     if "Bayt Saudi" in names:
         targets[SA_DIGITAL]="Bayt Saudi"
         targets.update({url:"Bayt Saudi" for url in SA_CITIES})
-    if "WUZZUF Saudi" in names:
-        targets[BOARDS["WUZZUF Saudi"][0]+"?filters%5Bworkplace_arrangement%5D%5B0%5D=remote"]="WUZZUF Saudi"
     bayt_runs={}
     for url,name in targets.items():
         if name.startswith("Bayt"):
