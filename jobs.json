@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-27T20:29:17+00:00",
+  "generatedAt": "2026-12-27T20:34:55+00:00",
   "sources": {
     "Baaeed": {
       "ok": true,
@@ -52,22 +52,341 @@
     },
     "Forasna": {
       "ok": true,
-      "checkedAt": "2026-12-27T20:29:18+00:00",
-      "lastSuccess": "2026-12-27T20:29:18+00:00"
+      "checkedAt": "2026-12-27T20:34:55+00:00",
+      "lastSuccess": "2026-12-27T20:34:55+00:00"
     },
     "WUZZUF Egypt": {
-      "ok": false,
-      "checkedAt": "2026-12-27T20:29:18+00:00",
-      "lastSuccess": null
+      "ok": true,
+      "checkedAt": "2026-12-27T20:34:55+00:00",
+      "lastSuccess": "2026-12-27T20:34:55+00:00",
+      "observed": {
+        "lktwjyumjwbs": "2026-12-27T20:34:55+00:00",
+        "nbtxnnaelk2k": "2026-12-27T20:34:55+00:00",
+        "u2s6ukjwltzk": "2026-12-27T20:34:55+00:00",
+        "thffxan1l8km": "2026-12-27T20:34:55+00:00",
+        "qns6yjjvp2z6": "2026-12-27T20:34:55+00:00",
+        "59jsdkrpgbye": "2026-12-27T20:34:55+00:00",
+        "wp5rwvhrxuwc": "2026-12-27T20:34:55+00:00",
+        "t3eqo4kk392v": "2026-12-27T20:34:55+00:00",
+        "euqeehbi9abc": "2026-12-27T20:34:55+00:00",
+        "ljapspfhkonp": "2026-12-27T20:34:55+00:00",
+        "rkdyna4hxrtk": "2026-12-27T20:34:55+00:00",
+        "ph34vl9z9aci": "2026-12-27T20:34:55+00:00",
+        "wuibwc7fbuui": "2026-12-27T20:34:55+00:00",
+        "xm4cmvx4izji": "2026-12-27T20:34:55+00:00",
+        "hxqqyblys8qf": "2026-12-27T20:34:55+00:00",
+        "it0du3qwwgqv": "2026-12-27T20:34:55+00:00",
+        "mfqf6ypndfrf": "2026-12-27T20:34:55+00:00",
+        "wpr7js7k8j9z": "2026-12-27T20:34:55+00:00",
+        "zsjsq8v5ybjr": "2026-12-27T20:34:55+00:00",
+        "ul2e15n7je2p": "2026-12-27T20:34:55+00:00",
+        "pelmgrus7hx4": "2026-12-27T20:34:55+00:00",
+        "yc2vi570qhup": "2026-12-27T20:34:55+00:00",
+        "vyltariiolj7": "2026-12-27T20:34:55+00:00",
+        "ugeu3coab2ba": "2026-12-27T20:34:55+00:00",
+        "zt3wgs9kqc2e": "2026-12-27T20:34:55+00:00",
+        "ruuabtyo1bsa": "2026-12-27T20:34:55+00:00",
+        "sfjjkglpxlbo": "2026-12-27T20:34:55+00:00",
+        "t3prehbyx1ca": "2026-12-27T20:34:55+00:00",
+        "wntvgsbn7fmw": "2026-12-27T20:34:55+00:00",
+        "hnj9rwjbgf4f": "2026-12-27T20:34:55+00:00",
+        "errkfshvgrhl": "2026-12-27T20:34:55+00:00",
+        "upuv0s4f41ml": "2026-12-27T20:34:55+00:00",
+        "cldsnou3bfgf": "2026-12-27T20:34:55+00:00",
+        "krhyxmkcuzd4": "2026-12-27T20:34:55+00:00",
+        "ak4ddlbi9r5a": "2026-12-27T20:34:55+00:00",
+        "atu6zwy8jecx": "2026-12-27T20:34:55+00:00",
+        "emy6aawenbv9": "2026-12-27T20:34:55+00:00",
+        "nq8ngc9xl8z1": "2026-12-27T20:34:55+00:00",
+        "zwc3zjvjw1nx": "2026-12-27T20:34:55+00:00",
+        "kma9nrkw4cke": "2026-12-27T20:34:55+00:00",
+        "fjisq4zqxjvb": "2026-12-27T20:34:55+00:00",
+        "gd2x9wxvo9aj": "2026-12-27T20:34:55+00:00",
+        "wqikxrho4itg": "2026-12-27T20:34:55+00:00",
+        "twy5fx3ng4la": "2026-12-27T20:34:55+00:00",
+        "1ktnzcicumdx": "2026-12-27T20:34:55+00:00",
+        "eyfuhvafyfbn": "2026-12-27T20:34:55+00:00",
+        "cqtzu2ekhjcs": "2026-12-27T20:34:55+00:00",
+        "r2lgdqdoqzii": "2026-12-27T20:34:55+00:00",
+        "dykvcmm3lvbn": "2026-12-27T20:34:55+00:00",
+        "h0b3qwlfetd7": "2026-12-27T20:34:55+00:00",
+        "byogpi44g9f9": "2026-12-27T20:34:55+00:00",
+        "nplhvbhy4hby": "2026-12-27T20:34:55+00:00",
+        "li3pm0duna2s": "2026-12-27T20:34:55+00:00",
+        "n7ag8ddhzbie": "2026-12-27T20:34:55+00:00",
+        "v8yjufshcwsz": "2026-12-27T20:34:55+00:00",
+        "ftyhqbravbjn": "2026-12-27T20:34:55+00:00",
+        "rvl6kgccluuq": "2026-12-27T20:34:55+00:00",
+        "0ojn1s2tb70m": "2026-12-27T20:34:55+00:00",
+        "mjfjfa2tua02": "2026-12-27T20:34:55+00:00",
+        "oytqzurk6hth": "2026-12-27T20:34:55+00:00",
+        "lshem29dycuy": "2026-12-27T20:34:55+00:00",
+        "i3np3cdm8ct4": "2026-12-27T20:34:55+00:00",
+        "brsektrclafg": "2026-12-27T20:34:55+00:00",
+        "chqei8qlettq": "2026-12-27T20:34:55+00:00",
+        "yjcljb8xiqsh": "2026-12-27T20:34:55+00:00",
+        "lkdcl47p8shr": "2026-12-27T20:34:55+00:00",
+        "rltl4fwppmzj": "2026-12-27T20:34:55+00:00",
+        "oplyklmyiwbs": "2026-12-27T20:34:55+00:00",
+        "migsop68iq53": "2026-12-27T20:34:55+00:00",
+        "uszc6vetogix": "2026-12-27T20:34:55+00:00",
+        "lnflerhwxzxd": "2026-12-27T20:34:55+00:00",
+        "6p8yvkm7afil": "2026-12-27T20:34:55+00:00",
+        "3clqml3qruve": "2026-12-27T20:34:55+00:00",
+        "ycgv42c2uqxd": "2026-12-27T20:34:55+00:00",
+        "6gfslkdtqcwp": "2026-12-27T20:34:55+00:00",
+        "jvf7loyipz4s": "2026-12-27T20:34:55+00:00",
+        "mxpfgwocpgyv": "2026-12-27T20:34:55+00:00",
+        "4wdri9o22ivo": "2026-12-27T20:34:55+00:00",
+        "iuso70sz6po8": "2026-12-27T20:34:55+00:00",
+        "snqsabtsxtrx": "2026-12-27T20:34:55+00:00",
+        "q55hrcyy8nrp": "2026-12-27T20:34:55+00:00",
+        "onnzunvcpwu3": "2026-12-27T20:34:55+00:00",
+        "sjxapnplx2sx": "2026-12-27T20:34:55+00:00",
+        "axvtfkqq96s7": "2026-12-27T20:34:55+00:00",
+        "esnsnifrbn3k": "2026-12-27T20:34:55+00:00",
+        "63addcgdtfvx": "2026-12-27T20:34:55+00:00",
+        "xv5zgbdnjfln": "2026-12-27T20:34:55+00:00",
+        "qbzqn6vzp57b": "2026-12-27T20:34:55+00:00",
+        "fcpnx6vcyn7v": "2026-12-27T20:34:55+00:00",
+        "k011ycpcggow": "2026-12-27T20:34:55+00:00",
+        "zjef6aevncev": "2026-12-27T20:34:55+00:00",
+        "wiznvx6hozwi": "2026-12-27T20:34:55+00:00",
+        "odpghiwtdsie": "2026-12-27T20:34:55+00:00",
+        "zmnugukjblsp": "2026-12-27T20:34:55+00:00",
+        "9sdwkgvttmkh": "2026-12-27T20:34:55+00:00",
+        "eksjhr4uxlly": "2026-12-27T20:34:55+00:00",
+        "p14txpez75h8": "2026-12-27T20:34:55+00:00",
+        "ujr5zotkff3n": "2026-12-27T20:34:55+00:00",
+        "x5sa41paiusb": "2026-12-27T20:34:55+00:00",
+        "zeo6wcutadvo": "2026-12-27T20:34:55+00:00",
+        "z6hxvfawwl0l": "2026-12-27T20:34:55+00:00",
+        "tt1qp7j953iz": "2026-12-27T20:34:55+00:00",
+        "lsqpsqzuonzi": "2026-12-27T20:34:55+00:00",
+        "ugimvlh46ges": "2026-12-27T20:34:55+00:00",
+        "f86yrerb7b6m": "2026-12-27T20:34:55+00:00",
+        "l1kxnksnobyg": "2026-12-27T20:34:55+00:00",
+        "hzlxwdy0vqk0": "2026-12-27T20:34:55+00:00",
+        "cfldz0fss5l4": "2026-12-27T20:34:55+00:00",
+        "bxz6fhvulzul": "2026-12-27T20:34:55+00:00",
+        "rgrepcoefu2h": "2026-12-27T20:34:55+00:00",
+        "pb9ymfbwps41": "2026-12-27T20:34:55+00:00",
+        "hrpal98q2keg": "2026-12-27T20:34:55+00:00",
+        "sgcdsiws6n62": "2026-12-27T20:34:55+00:00",
+        "yawtgz7tse65": "2026-12-27T20:34:55+00:00",
+        "8l4uwvu3hu2z": "2026-12-27T20:34:55+00:00",
+        "yi3wxhewfogm": "2026-12-27T20:34:55+00:00",
+        "dqjuojciyf0f": "2026-12-27T20:34:55+00:00",
+        "korpsqsokifw": "2026-12-27T20:34:55+00:00",
+        "6zt7t2emqw7t": "2026-12-27T20:34:55+00:00",
+        "crmgh4e5oapq": "2026-12-27T20:34:55+00:00",
+        "8rqxosyliagc": "2026-12-27T20:34:55+00:00",
+        "ydh416nbfxlz": "2026-12-27T20:34:55+00:00",
+        "vwqgbaxukf0m": "2026-12-27T20:34:55+00:00",
+        "9yjlobu5c8en": "2026-12-27T20:34:55+00:00",
+        "9whkrbbzre6v": "2026-12-27T20:34:55+00:00",
+        "gn1kipiyf76t": "2026-12-27T20:34:55+00:00",
+        "xlzfc4fx4uyw": "2026-12-27T20:34:55+00:00",
+        "lbldlj2hqpgj": "2026-12-27T20:34:55+00:00",
+        "zcf04plvrn0h": "2026-12-27T20:34:55+00:00",
+        "xmjafjssqcdv": "2026-12-27T20:34:55+00:00",
+        "6ct0uetyt1s7": "2026-12-27T20:34:55+00:00",
+        "sz83anzwkpsh": "2026-12-27T20:34:55+00:00",
+        "cip5ijrjt3qa": "2026-12-27T20:34:55+00:00",
+        "fbhfjarbqmqv": "2026-12-27T20:34:55+00:00",
+        "wdpeesrfqqak": "2026-12-27T20:34:55+00:00",
+        "zcmg9jhzoyre": "2026-12-27T20:34:55+00:00",
+        "qltgd7ahadn4": "2026-12-27T20:34:55+00:00",
+        "xgkzpp7pbvcf": "2026-12-27T20:34:55+00:00",
+        "gjmi0sxucrxv": "2026-12-27T20:34:55+00:00",
+        "oy830tzbvzjf": "2026-12-27T20:34:55+00:00",
+        "cchpshx71eyy": "2026-12-27T20:34:55+00:00",
+        "npbknnxcuheu": "2026-12-27T20:34:55+00:00",
+        "1jdxiqniprmf": "2026-12-27T20:34:55+00:00",
+        "jtep6zf8eqb1": "2026-12-27T20:34:55+00:00",
+        "17py0hpvfpe5": "2026-12-27T20:34:55+00:00",
+        "lj6h6tyi0sg8": "2026-12-27T20:34:55+00:00",
+        "8k95gfdpq6da": "2026-12-27T20:34:55+00:00",
+        "52pfjrm5fsv8": "2026-12-27T20:34:55+00:00",
+        "xot6aijfw4dh": "2026-12-27T20:34:55+00:00",
+        "yoms3ovoycym": "2026-12-27T20:34:55+00:00",
+        "oqrzexsmsn8h": "2026-12-27T20:34:55+00:00",
+        "3oswpddeh2sm": "2026-12-27T20:34:55+00:00",
+        "oyp7xetok6wx": "2026-12-27T20:34:55+00:00",
+        "enzu4bxrvlam": "2026-12-27T20:34:55+00:00",
+        "ymsefnklhjlc": "2026-12-27T20:34:55+00:00",
+        "7suumnkf8ls6": "2026-12-27T20:34:55+00:00",
+        "wahvaateygkh": "2026-12-27T20:34:55+00:00",
+        "0r2gkpvrffyi": "2026-12-27T20:34:55+00:00",
+        "bbgr7qpkdxjf": "2026-12-27T20:34:55+00:00",
+        "t9cltiddl9yy": "2026-12-27T20:34:55+00:00",
+        "9whuuqc4rfe2": "2026-12-27T20:34:55+00:00",
+        "magvveviipgx": "2026-12-27T20:34:55+00:00",
+        "i8sgpowhyeqd": "2026-12-27T20:34:55+00:00",
+        "eo63xwxp7mfb": "2026-12-27T20:34:55+00:00",
+        "5xtqkzfrmggh": "2026-12-27T20:34:55+00:00",
+        "4nqljqvnsjq2": "2026-12-27T20:34:55+00:00",
+        "omqyvuaesofd": "2026-12-27T20:34:55+00:00",
+        "1cpbz2bsicy2": "2026-12-27T20:34:55+00:00",
+        "zrbuu3ftevga": "2026-12-27T20:34:55+00:00",
+        "6ygddkzbaxha": "2026-12-27T20:34:55+00:00",
+        "0isdg0i3epgx": "2026-12-27T20:34:55+00:00",
+        "ub7fhwiaqqmp": "2026-12-27T20:34:55+00:00",
+        "dsdamiixrfym": "2026-12-27T20:34:55+00:00",
+        "cw81nwcggrud": "2026-12-27T20:34:55+00:00",
+        "n8utmagxjsk4": "2026-12-27T20:34:55+00:00",
+        "ubvciodv0wfc": "2026-12-27T20:34:55+00:00",
+        "h4ejyo5zpfed": "2026-12-27T20:34:55+00:00",
+        "m3abvd2muqvk": "2026-12-27T20:34:55+00:00",
+        "ruciqieknh5e": "2026-12-27T20:34:55+00:00",
+        "gkiuyvgx9rzl": "2026-12-27T20:34:55+00:00",
+        "ig3c4x22n53f": "2026-12-27T20:34:55+00:00",
+        "26lkyv01dhzj": "2026-12-27T20:34:55+00:00",
+        "jaovmhrpzm0n": "2026-12-27T20:34:55+00:00",
+        "9ldxu8wxvbfu": "2026-12-27T20:34:55+00:00",
+        "kmgatzozzyme": "2026-12-27T20:34:55+00:00",
+        "ym1u6foncfgf": "2026-12-27T20:34:55+00:00",
+        "bif8ra8fhy9j": "2026-12-27T20:34:55+00:00",
+        "yyr88wganrs0": "2026-12-27T20:34:55+00:00",
+        "3shjmhisdcvz": "2026-12-27T20:34:55+00:00",
+        "fqb4yafcq4tf": "2026-12-27T20:34:55+00:00",
+        "oyodkuica2xa": "2026-12-27T20:34:55+00:00",
+        "dzay1cw88ftm": "2026-12-27T20:34:55+00:00",
+        "fcmj6kdktiai": "2026-12-27T20:34:55+00:00",
+        "igioyofqqem2": "2026-12-27T20:34:55+00:00",
+        "nsnbslm9hwv0": "2026-12-27T20:34:55+00:00",
+        "n64moampoyki": "2026-12-27T20:34:55+00:00",
+        "kcjtrcfduh0g": "2026-12-27T20:34:55+00:00",
+        "zf1ts3m0bsdi": "2026-12-27T20:34:55+00:00",
+        "jydrrynx5xcl": "2026-12-27T20:34:55+00:00",
+        "1zgekwyeopgq": "2026-12-27T20:34:55+00:00",
+        "cuwxzvoek4jw": "2026-12-27T20:34:55+00:00",
+        "hphz0doldak9": "2026-12-27T20:34:55+00:00",
+        "7bslpdbgjngq": "2026-12-27T20:34:55+00:00",
+        "dxjpqvb5dxjq": "2026-12-27T20:34:55+00:00",
+        "xqdn5bowxiis": "2026-12-27T20:34:55+00:00",
+        "efovim5tsqud": "2026-12-27T20:34:55+00:00",
+        "6zbelrve2xwr": "2026-12-27T20:34:55+00:00",
+        "vuniwjbjfipi": "2026-12-27T20:34:55+00:00",
+        "wcscqut6h0fa": "2026-12-27T20:34:55+00:00",
+        "z9kdzc4xzmfc": "2026-12-27T20:34:55+00:00",
+        "jnusyxtuidfl": "2026-12-27T20:34:55+00:00",
+        "xc88av0y5tig": "2026-12-27T20:34:55+00:00",
+        "xqjunvn5vgqj": "2026-12-27T20:34:55+00:00",
+        "do9weojlxlgo": "2026-12-27T20:34:55+00:00",
+        "b28rb14t4clt": "2026-12-27T20:34:55+00:00",
+        "7v0bemjdudtl": "2026-12-27T20:34:55+00:00",
+        "473eahqay3p8": "2026-12-27T20:34:55+00:00",
+        "bxn2nlikatgh": "2026-12-27T20:34:55+00:00",
+        "h4tgqfnew0ih": "2026-12-27T20:34:55+00:00",
+        "g9rulsvibykz": "2026-12-27T20:34:55+00:00",
+        "jfzkvzy8xvdx": "2026-12-27T20:34:55+00:00",
+        "2eqi6li2v8mh": "2026-12-27T20:34:55+00:00",
+        "mbmqx6ywfksk": "2026-12-27T20:34:55+00:00",
+        "j6igwl5o52dv": "2026-12-27T20:34:55+00:00",
+        "wiewszkgldb0": "2026-12-27T20:34:55+00:00",
+        "8yffb2wwslmu": "2026-12-27T20:34:55+00:00",
+        "cv6jy8hudytg": "2026-12-27T20:34:55+00:00",
+        "fr3xcauqfrom": "2026-12-27T20:34:55+00:00",
+        "6eaooflfk9uc": "2026-12-27T20:34:55+00:00",
+        "1ozkyc8esdyx": "2026-12-27T20:34:55+00:00",
+        "rzptk3ojnwvf": "2026-12-27T20:34:55+00:00",
+        "c6xz6rbijcyu": "2026-12-27T20:34:55+00:00",
+        "vh5auyllv4km": "2026-12-27T20:34:55+00:00",
+        "xt2namlqdkh4": "2026-12-27T20:34:55+00:00",
+        "me0dj0tju8nv": "2026-12-27T20:34:55+00:00",
+        "gxugnqu6gosm": "2026-12-27T20:34:55+00:00",
+        "i64wqelqtzui": "2026-12-27T20:34:55+00:00",
+        "crozgyqrikuu": "2026-12-27T20:34:55+00:00",
+        "u50g9pn7sxnr": "2026-12-27T20:34:55+00:00",
+        "g1oziudotpql": "2026-12-27T20:34:55+00:00",
+        "7avgja0gqi7z": "2026-12-27T20:34:55+00:00",
+        "ipyzvh2y6ut9": "2026-12-27T20:34:55+00:00",
+        "cni3zbtgtw8n": "2026-12-27T20:34:55+00:00",
+        "qsxh3vqwr1jn": "2026-12-27T20:34:55+00:00",
+        "mwrwospgnyiz": "2026-12-27T20:34:55+00:00",
+        "fa2wi8yl5aps": "2026-12-27T20:34:55+00:00",
+        "phrtfgupitru": "2026-12-27T20:34:55+00:00",
+        "rxdg74z2ypac": "2026-12-27T20:34:55+00:00",
+        "aj9b5tmavj5a": "2026-12-27T20:34:55+00:00",
+        "o82vwtwllbui": "2026-12-27T20:34:55+00:00",
+        "xi1h1o6jqfqh": "2026-12-27T20:34:55+00:00",
+        "aj069yzgxa4w": "2026-12-27T20:34:55+00:00",
+        "fj4za95piehn": "2026-12-27T20:34:55+00:00",
+        "td4qreywoppo": "2026-12-27T20:34:55+00:00",
+        "lpp3sulh6sx7": "2026-12-27T20:34:55+00:00",
+        "1sczvihv2yvt": "2026-12-27T20:34:55+00:00",
+        "tt2z8xdazhaa": "2026-12-27T20:34:55+00:00",
+        "rxh1ihuuvgnt": "2026-12-27T20:34:55+00:00",
+        "cna91qvuxnen": "2026-12-27T20:34:55+00:00",
+        "evy26we0recz": "2026-12-27T20:34:55+00:00",
+        "lpnzbyfqorea": "2026-12-27T20:34:55+00:00",
+        "garypi4sxigw": "2026-12-27T20:34:55+00:00",
+        "glvhek1s4kgn": "2026-12-27T20:34:55+00:00",
+        "k80ui1roxn2j": "2026-12-27T20:34:55+00:00",
+        "fubuabk6c8dc": "2026-12-27T20:34:55+00:00",
+        "oof0guw8dn4x": "2026-12-27T20:34:55+00:00",
+        "14swvblh8xv9": "2026-12-27T20:34:55+00:00",
+        "oj7og8teq2sy": "2026-12-27T20:34:55+00:00",
+        "dbzx3153dr4c": "2026-12-27T20:34:55+00:00",
+        "qwe1unxzucgi": "2026-12-27T20:34:55+00:00",
+        "fvq2kb4dahdb": "2026-12-27T20:34:55+00:00",
+        "c4s6cadokeut": "2026-12-27T20:34:55+00:00",
+        "sfygtbg59yj1": "2026-12-27T20:34:55+00:00",
+        "twga62nk6d9k": "2026-12-27T20:34:55+00:00",
+        "jt09ofy0jh6s": "2026-12-27T20:34:55+00:00",
+        "cbfic4bmmxd0": "2026-12-27T20:34:55+00:00",
+        "csianed0vztu": "2026-12-27T20:34:55+00:00",
+        "n9yhvmbbsjo0": "2026-12-27T20:34:55+00:00",
+        "qhvft4c1crtv": "2026-12-27T20:34:55+00:00",
+        "dj55zmbgm8eq": "2026-12-27T20:34:55+00:00",
+        "srba1zdrfqyk": "2026-12-27T20:34:55+00:00",
+        "1jz7pnkvhfdg": "2026-12-27T20:34:55+00:00",
+        "9f3ms6dba2nt": "2026-12-27T20:34:55+00:00",
+        "ks9z1o734bkj": "2026-12-27T20:34:55+00:00",
+        "mjbqscxmabrh": "2026-12-27T20:34:55+00:00",
+        "jz36gi65rtyd": "2026-12-27T20:34:55+00:00",
+        "6evhziy6susc": "2026-12-27T20:34:55+00:00",
+        "3bznjczjsnn2": "2026-12-27T20:34:55+00:00",
+        "bfclpn8al34h": "2026-12-27T20:34:55+00:00",
+        "x7vfjngewfjm": "2026-12-27T20:34:55+00:00",
+        "qwzayttbjjnm": "2026-12-27T20:34:55+00:00",
+        "iwrpyllrjhre": "2026-12-27T20:34:55+00:00",
+        "alqexzhwvice": "2026-12-27T20:34:55+00:00",
+        "xn9664km3qep": "2026-12-27T20:34:55+00:00",
+        "iakdjshpqti6": "2026-12-27T20:34:55+00:00",
+        "f5odxvhioblh": "2026-12-27T20:34:55+00:00",
+        "qqd1xvdfifww": "2026-12-27T20:34:55+00:00",
+        "tevv71bo3jzg": "2026-12-27T20:34:55+00:00",
+        "yxhxlkexpzdu": "2026-12-27T20:34:55+00:00",
+        "r68xirftz0m2": "2026-12-27T20:34:55+00:00",
+        "hlmzz1dni55q": "2026-12-27T20:34:55+00:00",
+        "u4vwmkueqejp": "2026-12-27T20:34:55+00:00",
+        "gprire8gqlgi": "2026-12-27T20:34:55+00:00",
+        "62u7jeacsgg7": "2026-12-27T20:34:55+00:00",
+        "qolf449n8bjl": "2026-12-27T20:34:55+00:00",
+        "kv68qy9fctf8": "2026-12-27T20:34:55+00:00"
+      },
+      "method": "sitemap"
     },
     "WUZZUF Saudi": {
-      "ok": false,
-      "checkedAt": "2026-12-27T20:29:18+00:00",
-      "lastSuccess": null
+      "ok": true,
+      "checkedAt": "2026-12-27T20:34:55+00:00",
+      "lastSuccess": "2026-12-27T20:34:55+00:00",
+      "observed": {
+        "sg28fu2zdybx": "2026-12-27T20:34:55+00:00",
+        "wddymau8ogmo": "2026-12-27T20:34:55+00:00",
+        "hqmjk9jijw72": "2026-12-27T20:34:55+00:00",
+        "ey7qkk16tz0i": "2026-12-27T20:34:55+00:00",
+        "innujlhjxc2r": "2026-12-27T20:34:55+00:00",
+        "umsi55u2oigu": "2026-12-27T20:34:55+00:00",
+        "a7d9krr8sucx": "2026-12-27T20:34:55+00:00"
+      },
+      "method": "sitemap"
     },
     "Bayt": {
       "ok": false,
-      "checkedAt": "2026-12-27T20:29:18+00:00",
+      "checkedAt": "2026-12-27T20:34:55+00:00",
       "lastSuccess": "2026-12-24T23:27:26+00:00",
       "checks": [
         {
@@ -79,22 +398,22 @@
       ]
     },
     "Bayt Managers": {
-      "ok": false,
-      "checkedAt": "2026-12-27T20:29:18+00:00",
-      "lastSuccess": "2026-12-23T22:52:12+00:00",
+      "ok": true,
+      "checkedAt": "2026-12-27T20:34:55+00:00",
+      "lastSuccess": "2026-12-27T20:34:55+00:00",
       "checks": [
         {
           "path": "main",
-          "reason": "http_403",
-          "dated": 0,
-          "matched": 0
+          "reason": "ok",
+          "dated": 19,
+          "matched": 10
         }
       ]
     },
     "Bayt Saudi": {
-      "ok": false,
-      "checkedAt": "2026-12-27T20:29:18+00:00",
-      "lastSuccess": "2026-12-27T08:44:19+00:00",
+      "ok": true,
+      "checkedAt": "2026-12-27T20:34:55+00:00",
+      "lastSuccess": "2026-12-27T20:34:55+00:00",
       "checks": [
         {
           "path": "main",
@@ -104,9 +423,9 @@
         },
         {
           "path": "digital",
-          "reason": "http_403",
-          "dated": 0,
-          "matched": 0
+          "reason": "ok",
+          "dated": 15,
+          "matched": 3
         },
         {
           "path": "riyadh",
@@ -125,16 +444,2520 @@
     },
     "Sabbar": {
       "ok": true,
-      "checkedAt": "2026-12-27T20:29:18+00:00",
-      "lastSuccess": "2026-12-27T20:29:18+00:00"
+      "checkedAt": "2026-12-27T20:34:55+00:00",
+      "lastSuccess": "2026-12-27T20:34:55+00:00"
     },
     "Tars": {
       "ok": false,
-      "checkedAt": "2026-12-27T20:29:18+00:00",
+      "checkedAt": "2026-12-27T20:34:55+00:00",
       "lastSuccess": "2026-12-27T08:44:19+00:00"
     }
   },
   "jobs": [
+    {
+      "title": "Digital Marketing Specialist Riyadh",
+      "url": "https://wuzzuf.net/saudi/jobs/p/sg28fu2zdybx-digital-marketing-specialist-riyadh-saudi-arabia",
+      "source": "WUZZUF Saudi",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Saudi Arabia · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Graphic Designer Video Creator Riyadh",
+      "url": "https://wuzzuf.net/saudi/jobs/p/wddymau8ogmo-graphic-designer-video-creator-riyadh-saudi-arabia",
+      "source": "WUZZUF Saudi",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Saudi Arabia · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Agent Goldenmena Riyadh",
+      "url": "https://wuzzuf.net/saudi/jobs/p/hqmjk9jijw72-marketing-agent-goldenmena-riyadh-saudi-arabia",
+      "source": "WUZZUF Saudi",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Saudi Arabia · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Manager Knowledgecity",
+      "url": "https://wuzzuf.net/saudi/jobs/p/ey7qkk16tz0i-marketing-manager-knowledgecity-alryad-almmlk-alaarby-alsaaody",
+      "source": "WUZZUF Saudi",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Saudi Arabia · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Senior Sales And Marketing Executive Casa Homes Riyadh",
+      "url": "https://wuzzuf.net/saudi/jobs/p/innujlhjxc2r-senior-sales-and-marketing-executive-casa-homes-riyadh-saudi-arabia",
+      "source": "WUZZUF Saudi",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Saudi Arabia · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Media Buyer Goldenmena",
+      "url": "https://wuzzuf.net/saudi/jobs/p/umsi55u2oigu-media-buyer-goldenmena-alryad-almmlk-alaarby-alsaaody",
+      "source": "WUZZUF Saudi",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Saudi Arabia · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Digital Marketing Manager Lumiere Group Llc Jeddah",
+      "url": "https://wuzzuf.net/saudi/jobs/p/a7d9krr8sucx-digital-marketing-manager-lumiere-group-llc-jeddah-saudi-arabia",
+      "source": "WUZZUF Saudi",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Saudi Arabia · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Product Marketing Specialist Al Amal Al Sharif For Plastic Cairo",
+      "url": "https://wuzzuf.net/jobs/p/lktwjyumjwbs-product-marketing-specialist-al-amal-al-sharif-for-plastic-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Motion Graphics Designer Ifm Marketing Cairo",
+      "url": "https://wuzzuf.net/jobs/p/nbtxnnaelk2k-motion-graphics-designer-ifm-marketing-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Performance Marketer Media Buyer Kasrkabaw Al Gibaly Group Cairo",
+      "url": "https://wuzzuf.net/jobs/p/u2s6ukjwltzk-performance-marketer-media-buyer-kasrkabaw-al-gibaly-group-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Performance Marketing Specialist Carina Wear Cairo",
+      "url": "https://wuzzuf.net/jobs/p/thffxan1l8km-performance-marketing-specialist-carina-wear-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing And Business Development Specialist Leap Development Hub Cairo",
+      "url": "https://wuzzuf.net/jobs/p/qns6yjjvp2z6-marketing-and-business-development-specialist-leap-development-hub-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Social Media Specialist Leap Development Hub Cairo",
+      "url": "https://wuzzuf.net/jobs/p/59jsdkrpgbye-social-media-specialist-leap-development-hub-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Director Khaled Khoshala For Industry And Trading Co Avanti Cairo",
+      "url": "https://wuzzuf.net/jobs/p/wp5rwvhrxuwc-marketing-director-khaled-khoshala-for-industry-and-trading-co-avanti-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Content Creator Neurix Cairo",
+      "url": "https://wuzzuf.net/jobs/p/t3eqo4kk392v-content-creator-neurix-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Senior Packaging Graphic Designer Prepress Al Watania Poultry Giza",
+      "url": "https://wuzzuf.net/jobs/p/euqeehbi9abc-senior-packaging-graphic-designer-prepress-al-watania-poultry-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "CRM Retention Marketing Lead Boutiqaat Cairo",
+      "url": "https://wuzzuf.net/jobs/p/ljapspfhkonp-crm-retention-marketing-lead-boutiqaat-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "SEO CRM It Specialist Keb International Group Cairo",
+      "url": "https://wuzzuf.net/jobs/p/rkdyna4hxrtk-seo-crm-it-specialist-keb-international-group-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Graphic Designer Cairo",
+      "url": "https://wuzzuf.net/jobs/p/ph34vl9z9aci-graphic-designer-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Social Media Manager Cairo",
+      "url": "https://wuzzuf.net/jobs/p/wuibwc7fbuui-social-media-manager-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Social Media Specialist Ak Design Concepts Cairo",
+      "url": "https://wuzzuf.net/jobs/p/xm4cmvx4izji-social-media-specialist-ak-design-concepts-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Graphic Designer Ak Design Concepts Cairo",
+      "url": "https://wuzzuf.net/jobs/p/hxqqyblys8qf-graphic-designer-ak-design-concepts-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Guest Relations Marketing Executive Cairo",
+      "url": "https://wuzzuf.net/jobs/p/it0du3qwwgqv-guest-relations-marketing-executive-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Graphic Designer Bps Badges Cairo",
+      "url": "https://wuzzuf.net/jobs/p/mfqf6ypndfrf-graphic-designer-bps-badges-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Manager Real Estate Maalem Group Cairo",
+      "url": "https://wuzzuf.net/jobs/p/wpr7js7k8j9z-marketing-manager-real-estate-maalem-group-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Digital Marketing Manager Real Estate Maalem Group Cairo",
+      "url": "https://wuzzuf.net/jobs/p/zsjsq8v5ybjr-digital-marketing-manager-real-estate-maalem-group-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Graphic Designer Marketing Executive Rockal Cairo",
+      "url": "https://wuzzuf.net/jobs/p/ul2e15n7je2p-graphic-designer-marketing-executive-rockal-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Manager Cairo",
+      "url": "https://wuzzuf.net/jobs/p/pelmgrus7hx4-marketing-manager-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Social Media Manager Natures Rule Egypt Llc Cairo",
+      "url": "https://wuzzuf.net/jobs/p/yc2vi570qhup-social-media-manager-natures-rule-egypt-llc-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Outdoor Medical Marketing Representative Sigma Scan Giza",
+      "url": "https://wuzzuf.net/jobs/p/vyltariiolj7-outdoor-medical-marketing-representative-sigma-scan-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Graphic Designer Natures Rule Egypt Llc Cairo",
+      "url": "https://wuzzuf.net/jobs/p/ugeu3coab2ba-graphic-designer-natures-rule-egypt-llc-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Business Development Marketing Coordinator Greenedge Consulting Giza",
+      "url": "https://wuzzuf.net/jobs/p/zt3wgs9kqc2e-business-development-marketing-coordinator-greenedge-consulting-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Junior Marketing And Sales Specialist Speed Advertising Agency Cairo",
+      "url": "https://wuzzuf.net/jobs/p/ruuabtyo1bsa-junior-marketing-and-sales-specialist-speed-advertising-agency-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Intelligence Specialist Amreyah Cement Cairo",
+      "url": "https://wuzzuf.net/jobs/p/sfjjkglpxlbo-marketing-intelligence-specialist-amreyah-cement-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Specialist Egyptianeuropean Giza",
+      "url": "https://wuzzuf.net/jobs/p/t3prehbyx1ca-marketing-specialist-egyptianeuropean-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Digital Marketing Manager Raya Distribution Cairo",
+      "url": "https://wuzzuf.net/jobs/p/wntvgsbn7fmw-digital-marketing-manager-raya-distribution-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Manager Elretag Cosmetic Sharqia",
+      "url": "https://wuzzuf.net/jobs/p/hnj9rwjbgf4f-marketing-manager-elretag-cosmetic-sharqia-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Specialist Icareer Basharsoft Cairo",
+      "url": "https://wuzzuf.net/jobs/p/errkfshvgrhl-marketing-specialist-icareer-basharsoft-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Digital Marketing Manager Sera Group Cairo",
+      "url": "https://wuzzuf.net/jobs/p/upuv0s4f41ml-digital-marketing-manager-sera-group-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Social Media Meta ADS Specialist Koppa Beauty Cairo",
+      "url": "https://wuzzuf.net/jobs/p/cldsnou3bfgf-social-media-meta-ads-specialist-koppa-beauty-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "AI Content Creator Video Social Media Advertising Koppa Beauty Cairo",
+      "url": "https://wuzzuf.net/jobs/p/krhyxmkcuzd4-ai-content-creator-video-social-media-advertising-koppa-beauty-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Content Creator Specialist Jimme Beauty Lounge Alexandria",
+      "url": "https://wuzzuf.net/jobs/p/ak4ddlbi9r5a-content-creator-specialist-jimme-beauty-lounge-alexandria-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Manager Everest Properties Cairo",
+      "url": "https://wuzzuf.net/jobs/p/atu6zwy8jecx-marketing-manager-everest-properties-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Digital Account Manager Ouj Marketing Cairo",
+      "url": "https://wuzzuf.net/jobs/p/emy6aawenbv9-digital-account-manager-ouj-marketing-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Video Editor Motion Graphics Designer Ouj Marketing Cairo",
+      "url": "https://wuzzuf.net/jobs/p/nq8ngc9xl8z1-video-editor-motion-graphics-designer-ouj-marketing-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Manager Lavita Developments Cairo",
+      "url": "https://wuzzuf.net/jobs/p/zwc3zjvjw1nx-marketing-manager-lavita-developments-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Cold Telemarketing Us Market Medexera Cairo",
+      "url": "https://wuzzuf.net/jobs/p/kma9nrkw4cke-cold-telemarketing-us-market-medexera-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Graphic Designer Wifi Totally Networking Cairo",
+      "url": "https://wuzzuf.net/jobs/p/fjisq4zqxjvb-graphic-designer-wifi-totally-networking-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Social Media Digital Marketing Specialist Tourism Remote Oldcity Amman Jordan",
+      "url": "https://wuzzuf.net/jobs/p/gd2x9wxvo9aj-social-media-digital-marketing-specialist-tourism-remote-oldcity-amman-jordan",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Video Editor Foto Tech Cairo",
+      "url": "https://wuzzuf.net/jobs/p/wqikxrho4itg-video-editor-foto-tech-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Content Creator Specialist Pnjegy Cairo",
+      "url": "https://wuzzuf.net/jobs/p/twy5fx3ng4la-content-creator-specialist-pnjegy-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Sales Marketing Executive China Carlink Cairo",
+      "url": "https://wuzzuf.net/jobs/p/1ktnzcicumdx-sales-marketing-executive-china-carlink-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Content Creator Foto Tech Cairo",
+      "url": "https://wuzzuf.net/jobs/p/eyfuhvafyfbn-content-creator-foto-tech-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Trade Marketing Display Specialist Zagazig Oppo Egypt Sharqia",
+      "url": "https://wuzzuf.net/jobs/p/cqtzu2ekhjcs-trade-marketing-display-specialist-zagazig-oppo-egypt-sharqia-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Sales Marketing Executive Shabbir Ahmed Ali Sons Co Giza",
+      "url": "https://wuzzuf.net/jobs/p/r2lgdqdoqzii-sales-marketing-executive-shabbir-ahmed-ali-sons-co-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Sales Marketing Manager Gahbiz Com Alexandria",
+      "url": "https://wuzzuf.net/jobs/p/dykvcmm3lvbn-sales-marketing-manager-gahbiz-com-alexandria-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Senior Social Media Marketing Specialist Aeng Alexandria",
+      "url": "https://wuzzuf.net/jobs/p/h0b3qwlfetd7-senior-social-media-marketing-specialist-aeng-alexandria-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Tele Marketing Agent Cold Calling Inforise Computer Cairo",
+      "url": "https://wuzzuf.net/jobs/p/byogpi44g9f9-tele-marketing-agent-cold-calling-inforise-computer-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Dental Content Creator Shiny White Dental Center Cairo",
+      "url": "https://wuzzuf.net/jobs/p/nplhvbhy4hby-dental-content-creator-shiny-white-dental-center-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Senior Graphic Designer Safa Soft Cairo",
+      "url": "https://wuzzuf.net/jobs/p/li3pm0duna2s-senior-graphic-designer-safa-soft-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Social Media Supervisor Cleopatra Hospitals Group Cairo",
+      "url": "https://wuzzuf.net/jobs/p/n7ag8ddhzbie-social-media-supervisor-cleopatra-hospitals-group-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Telesales Agent ADS Giza",
+      "url": "https://wuzzuf.net/jobs/p/v8yjufshcwsz-telesales-agent-ads-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Executive Jessour Misr Cairo",
+      "url": "https://wuzzuf.net/jobs/p/ftyhqbravbjn-marketing-executive-jessour-misr-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Graphic Design Specialist Shanawany Group Sharqia",
+      "url": "https://wuzzuf.net/jobs/p/rvl6kgccluuq-graphic-design-specialist-shanawany-group-sharqia-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Graphic Designer Vision Cosmetics Cairo",
+      "url": "https://wuzzuf.net/jobs/p/0ojn1s2tb70m-graphic-designer-vision-cosmetics-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Business Development Executive Part Time Uk Company Stm Consultancy Cairo",
+      "url": "https://wuzzuf.net/jobs/p/mjfjfa2tua02-marketing-business-development-executive-part-time-uk-company-stm-consultancy-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "E Commerce Media Buyer Specialist Bluestars Cairo",
+      "url": "https://wuzzuf.net/jobs/p/oytqzurk6hth-e-commerce-media-buyer-specialist-bluestars-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Real Estate Sales Agent Amlak Marketing Consultant Giza",
+      "url": "https://wuzzuf.net/jobs/p/lshem29dycuy-real-estate-sales-agent-amlak-marketing-consultant-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Manager Voom Prop Tech Cairo",
+      "url": "https://wuzzuf.net/jobs/p/i3np3cdm8ct4-marketing-manager-voom-prop-tech-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Specialist Software House Solution Cairo",
+      "url": "https://wuzzuf.net/jobs/p/brsektrclafg-marketing-specialist-software-house-solution-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Senior Digital Marketing Specialist Oya Giza",
+      "url": "https://wuzzuf.net/jobs/p/chqei8qlettq-senior-digital-marketing-specialist-oya-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Manager Kandil Steel Cairo",
+      "url": "https://wuzzuf.net/jobs/p/yjcljb8xiqsh-marketing-manager-kandil-steel-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Social Media Moderator Oya Giza",
+      "url": "https://wuzzuf.net/jobs/p/lkdcl47p8shr-social-media-moderator-oya-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Digital And Offline Marketing Specialist Zerocarbon Cairo",
+      "url": "https://wuzzuf.net/jobs/p/rltl4fwppmzj-digital-and-offline-marketing-specialist-zerocarbon-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Junior Social Media Specialist El Ahlyia Health Care For Medical Supplies Cairo",
+      "url": "https://wuzzuf.net/jobs/p/oplyklmyiwbs-junior-social-media-specialist-el-ahlyia-health-care-for-medical-supplies-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Business Development Representative Sentrick Anima Technology Llc Houston United States",
+      "url": "https://wuzzuf.net/jobs/p/migsop68iq53-marketing-business-development-representative-sentrick-anima-technology-llc-houston-united-states",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Social Media Specialist Medix Llc Alexandria",
+      "url": "https://wuzzuf.net/jobs/p/uszc6vetogix-social-media-specialist-medix-llc-alexandria-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "ADS Manager Uno Eg Cairo",
+      "url": "https://wuzzuf.net/jobs/p/lnflerhwxzxd-ads-manager-uno-eg-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Social Media Content Creator Darwish Co Cairo",
+      "url": "https://wuzzuf.net/jobs/p/6p8yvkm7afil-social-media-content-creator-darwish-co-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Social Media Specialist Cairo",
+      "url": "https://wuzzuf.net/jobs/p/3clqml3qruve-social-media-specialist-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Senior Graphic Designer Hassan Allam Sports Club Cairo",
+      "url": "https://wuzzuf.net/jobs/p/ycgv42c2uqxd-senior-graphic-designer-hassan-allam-sports-club-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Influencer Marketing Specialist Cairo",
+      "url": "https://wuzzuf.net/jobs/p/6gfslkdtqcwp-influencer-marketing-specialist-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Digital Marketing Manager Egyptian Company For Cosmetics Cairo",
+      "url": "https://wuzzuf.net/jobs/p/jvf7loyipz4s-digital-marketing-manager-egyptian-company-for-cosmetics-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Business Development Manager Marketing Btl Services Care Direct Cairo",
+      "url": "https://wuzzuf.net/jobs/p/mxpfgwocpgyv-business-development-manager-marketing-btl-services-care-direct-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Project Manager Btl Marketing Activations Care Direct Cairo",
+      "url": "https://wuzzuf.net/jobs/p/4wdri9o22ivo-project-manager-btl-marketing-activations-care-direct-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Sales And Marketing Manager Dental Healthcare Le Dentiste Britannique Cairo",
+      "url": "https://wuzzuf.net/jobs/p/iuso70sz6po8-sales-and-marketing-manager-dental-healthcare-le-dentiste-britannique-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Sales And Marketing Manager Wuzzuf Cairo",
+      "url": "https://wuzzuf.net/jobs/p/snqsabtsxtrx-sales-and-marketing-manager-wuzzuf-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Senior Real Estate Sales Agent Amlak Marketing Consultant Giza",
+      "url": "https://wuzzuf.net/jobs/p/q55hrcyy8nrp-senior-real-estate-sales-agent-amlak-marketing-consultant-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Google ADS Specialist Cairo",
+      "url": "https://wuzzuf.net/jobs/p/onnzunvcpwu3-google-ads-specialist-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Coordinator Egyptian Packaging And Plastic Systems Corp Cairo",
+      "url": "https://wuzzuf.net/jobs/p/sjxapnplx2sx-marketing-coordinator-egyptian-packaging-and-plastic-systems-corp-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "AI Creative Designer Video Editor Qeema Giza",
+      "url": "https://wuzzuf.net/jobs/p/axvtfkqq96s7-ai-creative-designer-video-editor-qeema-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Digital Marketing Manager Part Time Kna Giza",
+      "url": "https://wuzzuf.net/jobs/p/esnsnifrbn3k-digital-marketing-manager-part-time-kna-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Graphic Designer Fashion Brand AI Visuals Floyd Clothing Giza",
+      "url": "https://wuzzuf.net/jobs/p/63addcgdtfvx-graphic-designer-fashion-brand-ai-visuals-floyd-clothing-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Outdoor Marketing Specialist Ansary Laboratories Cairo",
+      "url": "https://wuzzuf.net/jobs/p/xv5zgbdnjfln-outdoor-marketing-specialist-ansary-laboratories-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Videographer Video Editor Ogm Cairo",
+      "url": "https://wuzzuf.net/jobs/p/qbzqn6vzp57b-videographer-video-editor-ogm-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Specialist Ogm Cairo",
+      "url": "https://wuzzuf.net/jobs/p/fcpnx6vcyn7v-marketing-specialist-ogm-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Digital Marketing And Growth Team Leader Gahez Digital Marketing Giza",
+      "url": "https://wuzzuf.net/jobs/p/k011ycpcggow-digital-marketing-and-growth-team-leader-gahez-digital-marketing-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Shopify Specialist E Sellers Alexandria",
+      "url": "https://wuzzuf.net/jobs/p/zjef6aevncev-shopify-specialist-e-sellers-alexandria-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Brand Designer Ak Design Concepts Cairo",
+      "url": "https://wuzzuf.net/jobs/p/wiznvx6hozwi-brand-designer-ak-design-concepts-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Graphic Designer United Arrow Alaskndry Msr",
+      "url": "https://wuzzuf.net/jobs/p/odpghiwtdsie-graphic-designer-united-arrow-alaskndry-msr",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing And Pr Supervisor Delta Egypt For Lighting Cairo",
+      "url": "https://wuzzuf.net/jobs/p/zmnugukjblsp-marketing-and-pr-supervisor-delta-egypt-for-lighting-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Digital Marketing Specialist Hivac Cairo",
+      "url": "https://wuzzuf.net/jobs/p/9sdwkgvttmkh-digital-marketing-specialist-hivac-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Senior Graphic Designer Afaaq Developments Cairo",
+      "url": "https://wuzzuf.net/jobs/p/eksjhr4uxlly-senior-graphic-designer-afaaq-developments-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Junior Marketing Coordinator Drivyn Egypt Cairo",
+      "url": "https://wuzzuf.net/jobs/p/p14txpez75h8-junior-marketing-coordinator-drivyn-egypt-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Digital Marketing Specialist Easykash Giza",
+      "url": "https://wuzzuf.net/jobs/p/ujr5zotkff3n-digital-marketing-specialist-easykash-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Manager Dphish Giza",
+      "url": "https://wuzzuf.net/jobs/p/x5sa41paiusb-marketing-manager-dphish-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Graphic Designer And Prepress Specialist Allux Printing Cairo",
+      "url": "https://wuzzuf.net/jobs/p/zeo6wcutadvo-graphic-designer-and-prepress-specialist-allux-printing-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Multimedia Designer Video Editing Motion Graphics AI Content Roaya Cairo",
+      "url": "https://wuzzuf.net/jobs/p/z6hxvfawwl0l-multimedia-designer-video-editing-motion-graphics-ai-content-roaya-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Senior Media Buyer Vision Cosmetics Cairo",
+      "url": "https://wuzzuf.net/jobs/p/tt1qp7j953iz-senior-media-buyer-vision-cosmetics-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Senior Marketing Executive Canadian International School Cairo",
+      "url": "https://wuzzuf.net/jobs/p/lsqpsqzuonzi-senior-marketing-executive-canadian-international-school-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Junior Marketing Executive Canadian International School Cairo",
+      "url": "https://wuzzuf.net/jobs/p/ugimvlh46ges-junior-marketing-executive-canadian-international-school-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Freelance Media Buyer Drivo Cairo",
+      "url": "https://wuzzuf.net/jobs/p/f86yrerb7b6m-freelance-media-buyer-drivo-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Specialist Fruitful Solutions Cairo",
+      "url": "https://wuzzuf.net/jobs/p/l1kxnksnobyg-marketing-specialist-fruitful-solutions-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Media Buyer Sye English Community Giza",
+      "url": "https://wuzzuf.net/jobs/p/hzlxwdy0vqk0-media-buyer-sye-english-community-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Intelligence Supervisor Heidelberg Materials Cairo",
+      "url": "https://wuzzuf.net/jobs/p/cfldz0fss5l4-marketing-intelligence-supervisor-heidelberg-materials-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "SEO Specialist Aloy Hybrid Battery Cairo",
+      "url": "https://wuzzuf.net/jobs/p/bxz6fhvulzul-seo-specialist-aloy-hybrid-battery-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Graphic Designer Typesetter Middle East For Publishing And Distribution Cairo",
+      "url": "https://wuzzuf.net/jobs/p/rgrepcoefu2h-graphic-designer-typesetter-middle-east-for-publishing-and-distribution-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Social Media Marketing Specialist Iaoai Cairo",
+      "url": "https://wuzzuf.net/jobs/p/pb9ymfbwps41-social-media-marketing-specialist-iaoai-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Sales Marketing Executive United Engineering Co Cairo",
+      "url": "https://wuzzuf.net/jobs/p/hrpal98q2keg-sales-marketing-executive-united-engineering-co-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Senior Graphic Designer Teaspoon San Jose United States",
+      "url": "https://wuzzuf.net/jobs/p/sgcdsiws6n62-senior-graphic-designer-teaspoon-san-jose-united-states",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Tele Marketing Agent Zeus Cairo",
+      "url": "https://wuzzuf.net/jobs/p/yawtgz7tse65-tele-marketing-agent-zeus-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Senior Graphic Designer Good Wood Giza",
+      "url": "https://wuzzuf.net/jobs/p/8l4uwvu3hu2z-senior-graphic-designer-good-wood-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Growth Manager Cairo",
+      "url": "https://wuzzuf.net/jobs/p/yi3wxhewfogm-marketing-growth-manager-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Performance Marketing Specialist Cairo",
+      "url": "https://wuzzuf.net/jobs/p/dqjuojciyf0f-performance-marketing-specialist-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Project Lead Cotecna Alexandria",
+      "url": "https://wuzzuf.net/jobs/p/korpsqsokifw-marketing-project-lead-cotecna-alexandria-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Manager Comex Engineering Company Giza",
+      "url": "https://wuzzuf.net/jobs/p/6zt7t2emqw7t-marketing-manager-comex-engineering-company-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Social Media Specialist Mazaya Developments Cairo",
+      "url": "https://wuzzuf.net/jobs/p/crmgh4e5oapq-social-media-specialist-mazaya-developments-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Graphic Designer Almorad Amc Alexandria",
+      "url": "https://wuzzuf.net/jobs/p/8rqxosyliagc-graphic-designer-almorad-amc-alexandria-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Graphic Designer Packaging Prepress Egyptian Company For Cosmetics Cairo",
+      "url": "https://wuzzuf.net/jobs/p/ydh416nbfxlz-graphic-designer-packaging-prepress-egyptian-company-for-cosmetics-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Specialist The Dutch Egyptian Capri Alexandria",
+      "url": "https://wuzzuf.net/jobs/p/vwqgbaxukf0m-marketing-specialist-the-dutch-egyptian-capri-alexandria-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Social Media Manager Egyware Cairo",
+      "url": "https://wuzzuf.net/jobs/p/9yjlobu5c8en-social-media-manager-egyware-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Legal Sales Marketing Executive Alexandria",
+      "url": "https://wuzzuf.net/jobs/p/9whkrbbzre6v-legal-sales-marketing-executive-alexandria-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Graphic Designer Junior Full Time On Site Khaled Khoshala For Industry And Trading Co Avanti Cairo",
+      "url": "https://wuzzuf.net/jobs/p/gn1kipiyf76t-graphic-designer-junior-full-time-on-site-khaled-khoshala-for-industry-and-trading-co-avanti-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Account Manager Marketing Palmera Agriculture Investment Cairo",
+      "url": "https://wuzzuf.net/jobs/p/xlzfc4fx4uyw-account-manager-marketing-palmera-agriculture-investment-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Content Creator Specialist Appcorp Cairo",
+      "url": "https://wuzzuf.net/jobs/p/lbldlj2hqpgj-content-creator-specialist-appcorp-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Sales Marketing Executive Winer Plast Sharqia",
+      "url": "https://wuzzuf.net/jobs/p/zcf04plvrn0h-sales-marketing-executive-winer-plast-sharqia-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Manager Africa Advertising Agency Cairo",
+      "url": "https://wuzzuf.net/jobs/p/xmjafjssqcdv-marketing-manager-africa-advertising-agency-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Fashion Content Strategist Social Media Planner Mehrail Cairo",
+      "url": "https://wuzzuf.net/jobs/p/6ct0uetyt1s7-fashion-content-strategist-social-media-planner-mehrail-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Growth Marketing Business Development Specialist Tahalip Cairo",
+      "url": "https://wuzzuf.net/jobs/p/sz83anzwkpsh-growth-marketing-business-development-specialist-tahalip-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Automotive Digital Marketing Manager United Arab Giza",
+      "url": "https://wuzzuf.net/jobs/p/cip5ijrjt3qa-automotive-digital-marketing-manager-united-arab-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Social Media Moderator E Commerce Coordinator Mehrail Cairo",
+      "url": "https://wuzzuf.net/jobs/p/fbhfjarbqmqv-social-media-moderator-e-commerce-coordinator-mehrail-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Manager Power Fast Eg Giza",
+      "url": "https://wuzzuf.net/jobs/p/wdpeesrfqqak-marketing-manager-power-fast-eg-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Graphic Designer Cairo",
+      "url": "https://wuzzuf.net/jobs/p/zcmg9jhzoyre-graphic-designer-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Sales Marketing Executive Nexora Sharjah United Arab Emirates",
+      "url": "https://wuzzuf.net/jobs/p/qltgd7ahadn4-sales-marketing-executive-nexora-sharjah-united-arab-emirates",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Digital Marketing Specialist B2B Tech AI Excellence Gate Cairo",
+      "url": "https://wuzzuf.net/jobs/p/xgkzpp7pbvcf-digital-marketing-specialist-b2b-tech-ai-excellence-gate-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Digital Marketing And Operations Specialist Bse Giza",
+      "url": "https://wuzzuf.net/jobs/p/gjmi0sxucrxv-digital-marketing-and-operations-specialist-bse-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Senior E Marketing Specialist Riyada Cairo",
+      "url": "https://wuzzuf.net/jobs/p/oy830tzbvzjf-senior-e-marketing-specialist-riyada-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Specialist Cairo",
+      "url": "https://wuzzuf.net/jobs/p/cchpshx71eyy-marketing-specialist-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Senior Marketing Executive Karnak Group Giza",
+      "url": "https://wuzzuf.net/jobs/p/npbknnxcuheu-senior-marketing-executive-karnak-group-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Social Media Specialist Era Solutions Cairo",
+      "url": "https://wuzzuf.net/jobs/p/1jdxiqniprmf-social-media-specialist-era-solutions-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Social Media Specialist Cairo",
+      "url": "https://wuzzuf.net/jobs/p/jtep6zf8eqb1-social-media-specialist-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Performance Marketing Specialist Cairo",
+      "url": "https://wuzzuf.net/jobs/p/17py0hpvfpe5-performance-marketing-specialist-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Media Buyer Callcentro Cairo",
+      "url": "https://wuzzuf.net/jobs/p/lj6h6tyi0sg8-media-buyer-callcentro-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Graphic Designer Video Editor Callcentro Cairo",
+      "url": "https://wuzzuf.net/jobs/p/8k95gfdpq6da-graphic-designer-video-editor-callcentro-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Medical Marketing Specialist Cairo Area Infinity Clinic Pharma Cairo",
+      "url": "https://wuzzuf.net/jobs/p/52pfjrm5fsv8-medical-marketing-specialist-cairo-area-infinity-clinic-pharma-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Medical Marketing Specialist Alexandria Area Infinity Clinic Pharma Alexandria",
+      "url": "https://wuzzuf.net/jobs/p/xot6aijfw4dh-medical-marketing-specialist-alexandria-area-infinity-clinic-pharma-alexandria-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Medical Marketing Specialist Delta Area Infinity Clinic Pharma Dakahlia",
+      "url": "https://wuzzuf.net/jobs/p/yoms3ovoycym-medical-marketing-specialist-delta-area-infinity-clinic-pharma-dakahlia-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Medical Marketing Specialist Upper Egypt Area Infinity Clinic Pharma Assiut",
+      "url": "https://wuzzuf.net/jobs/p/oqrzexsmsn8h-medical-marketing-specialist-upper-egypt-area-infinity-clinic-pharma-assiut-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Executive Sharqia",
+      "url": "https://wuzzuf.net/jobs/p/3oswpddeh2sm-marketing-executive-sharqia-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Senior Sales Executive Community ADS Cairo",
+      "url": "https://wuzzuf.net/jobs/p/oyp7xetok6wx-senior-sales-executive-community-ads-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Specialist Cleopatra Developments Cairo",
+      "url": "https://wuzzuf.net/jobs/p/enzu4bxrvlam-marketing-specialist-cleopatra-developments-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Supervisor Cleopatra Developments Cairo",
+      "url": "https://wuzzuf.net/jobs/p/ymsefnklhjlc-marketing-supervisor-cleopatra-developments-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Talent Marketing Professional Cleopatra Developments Cairo",
+      "url": "https://wuzzuf.net/jobs/p/7suumnkf8ls6-talent-marketing-professional-cleopatra-developments-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Graphic Designer Finalizer Horizon Graphic Cairo",
+      "url": "https://wuzzuf.net/jobs/p/wahvaateygkh-graphic-designer-finalizer-horizon-graphic-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Digital Marketer And Video Editor Zero Industries Cairo",
+      "url": "https://wuzzuf.net/jobs/p/0r2gkpvrffyi-digital-marketer-and-video-editor-zero-industries-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Digital Marketing AI Specialist Gmd Giza",
+      "url": "https://wuzzuf.net/jobs/p/bbgr7qpkdxjf-digital-marketing-ai-specialist-gmd-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Specialist Qalubia",
+      "url": "https://wuzzuf.net/jobs/p/t9cltiddl9yy-marketing-specialist-qalubia-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Senior Digital Marketing Specialist Max Muscle Cairo",
+      "url": "https://wuzzuf.net/jobs/p/9whuuqc4rfe2-senior-digital-marketing-specialist-max-muscle-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Trade Marketing Lead Max Muscle Cairo",
+      "url": "https://wuzzuf.net/jobs/p/magvveviipgx-trade-marketing-lead-max-muscle-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Global Trade Marketing Manager Pharmacies Akhnaton Trading And Distribution Eva Group Limted Cairo",
+      "url": "https://wuzzuf.net/jobs/p/i8sgpowhyeqd-global-trade-marketing-manager-pharmacies-akhnaton-trading-and-distribution-eva-group-limted-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Group Marketing Manager Hands On Digital Marketing Futec Cairo",
+      "url": "https://wuzzuf.net/jobs/p/eo63xwxp7mfb-group-marketing-manager-hands-on-digital-marketing-futec-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Senior Executive Digital Marketing Media Buying E Commerce Raya Distribution Cairo",
+      "url": "https://wuzzuf.net/jobs/p/5xtqkzfrmggh-senior-executive-digital-marketing-media-buying-e-commerce-raya-distribution-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Social Media Manager Ezelink Cairo",
+      "url": "https://wuzzuf.net/jobs/p/4nqljqvnsjq2-social-media-manager-ezelink-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Junior Graphic Designer Packaging My Way Cairo",
+      "url": "https://wuzzuf.net/jobs/p/omqyvuaesofd-junior-graphic-designer-packaging-my-way-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Product Marketing Development Specialist Fmcg My Way Cairo",
+      "url": "https://wuzzuf.net/jobs/p/1cpbz2bsicy2-product-marketing-development-specialist-fmcg-my-way-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Senior It Specialist Pdc Cro Cairo",
+      "url": "https://wuzzuf.net/jobs/p/zrbuu3ftevga-senior-it-specialist-pdc-cro-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Senior Strategic Communications Marketing Consultant Cairo",
+      "url": "https://wuzzuf.net/jobs/p/6ygddkzbaxha-senior-strategic-communications-marketing-consultant-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "AI Digital Marketing Paid ADS Specialist Cairo",
+      "url": "https://wuzzuf.net/jobs/p/0isdg0i3epgx-ai-digital-marketing-paid-ads-specialist-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Coordinator Fmcg My Way Cairo",
+      "url": "https://wuzzuf.net/jobs/p/ub7fhwiaqqmp-marketing-coordinator-fmcg-my-way-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Trade Marketing Supervisor Fmcg My Way Cairo",
+      "url": "https://wuzzuf.net/jobs/p/dsdamiixrfym-trade-marketing-supervisor-fmcg-my-way-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Specialist Cairo",
+      "url": "https://wuzzuf.net/jobs/p/cw81nwcggrud-marketing-specialist-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Graphic Designer Charcoal Marketing Cairo",
+      "url": "https://wuzzuf.net/jobs/p/n8utmagxjsk4-graphic-designer-charcoal-marketing-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Sales Marketing Manager Jordan Company For Entertainment Centers Amman Jordan",
+      "url": "https://wuzzuf.net/jobs/p/ubvciodv0wfc-sales-marketing-manager-jordan-company-for-entertainment-centers-amman-jordan",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Manager Airzone Egypt Cairo",
+      "url": "https://wuzzuf.net/jobs/p/h4ejyo5zpfed-marketing-manager-airzone-egypt-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Manager Wadi Group Giza",
+      "url": "https://wuzzuf.net/jobs/p/m3abvd2muqvk-marketing-manager-wadi-group-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Freelance Graphic Designer Real Estate Karnak Group Giza",
+      "url": "https://wuzzuf.net/jobs/p/ruciqieknh5e-freelance-graphic-designer-real-estate-karnak-group-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Business Development Manager B2B Art Work Marketing Solutions Cairo",
+      "url": "https://wuzzuf.net/jobs/p/gkiuyvgx9rzl-business-development-manager-b2b-art-work-marketing-solutions-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Specialist Infinity Clinic Pharma Cairo",
+      "url": "https://wuzzuf.net/jobs/p/ig3c4x22n53f-marketing-specialist-infinity-clinic-pharma-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Videographer And Video Editor Lecico Egypt Alexandria",
+      "url": "https://wuzzuf.net/jobs/p/26lkyv01dhzj-videographer-and-video-editor-lecico-egypt-alexandria-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Visual Written Content Creator Remotely Busma Adv Cairo",
+      "url": "https://wuzzuf.net/jobs/p/jaovmhrpzm0n-visual-written-content-creator-remotely-busma-adv-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Manager Ecemi Giza",
+      "url": "https://wuzzuf.net/jobs/p/9ldxu8wxvbfu-marketing-manager-ecemi-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Manager Electro Pi Cairo",
+      "url": "https://wuzzuf.net/jobs/p/kmgatzozzyme-marketing-manager-electro-pi-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Social Media Moderator Groovy Medical Spa Cairo",
+      "url": "https://wuzzuf.net/jobs/p/ym1u6foncfgf-social-media-moderator-groovy-medical-spa-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Specialist Content Creation Shopify La Maison Cairo",
+      "url": "https://wuzzuf.net/jobs/p/bif8ra8fhy9j-marketing-specialist-content-creation-shopify-la-maison-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Performance Media Buyer Connect 6 Group Cairo",
+      "url": "https://wuzzuf.net/jobs/p/yyr88wganrs0-performance-media-buyer-connect-6-group-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Sales Marketing Executive Intertrade Co Sharqia",
+      "url": "https://wuzzuf.net/jobs/p/3shjmhisdcvz-sales-marketing-executive-intertrade-co-sharqia-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Senior Shopify Developer Kampaign Agency Giza",
+      "url": "https://wuzzuf.net/jobs/p/fqb4yafcq4tf-senior-shopify-developer-kampaign-agency-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Key Account Manager Marketing Agency Giza",
+      "url": "https://wuzzuf.net/jobs/p/oyodkuica2xa-key-account-manager-marketing-agency-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Sales Marketing Executive Cairo",
+      "url": "https://wuzzuf.net/jobs/p/dzay1cw88ftm-sales-marketing-executive-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Digital Marketing Specialist Roseline Cairo",
+      "url": "https://wuzzuf.net/jobs/p/fcmj6kdktiai-digital-marketing-specialist-roseline-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Agent Outdoor Qmove Cairo",
+      "url": "https://wuzzuf.net/jobs/p/igioyofqqem2-marketing-agent-outdoor-qmove-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Tele Marketing Agent Qmove Cairo",
+      "url": "https://wuzzuf.net/jobs/p/nsnbslm9hwv0-tele-marketing-agent-qmove-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Specialist El Mostakbal Co Cairo",
+      "url": "https://wuzzuf.net/jobs/p/n64moampoyki-marketing-specialist-el-mostakbal-co-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Reel Creator Video Editor Almorad Amc Alexandria",
+      "url": "https://wuzzuf.net/jobs/p/kcjtrcfduh0g-reel-creator-video-editor-almorad-amc-alexandria-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "E Commerce Digital Marketing Specialist Galaxy Furniture Cairo",
+      "url": "https://wuzzuf.net/jobs/p/zf1ts3m0bsdi-e-commerce-digital-marketing-specialist-galaxy-furniture-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Specialist Amreyah Cement Cairo",
+      "url": "https://wuzzuf.net/jobs/p/jydrrynx5xcl-marketing-specialist-amreyah-cement-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Video Editor Dubai United Arab Emirates",
+      "url": "https://wuzzuf.net/jobs/p/1zgekwyeopgq-video-editor-dubai-united-arab-emirates",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Digital Marketing Coordinator Aldoly Llaator Dakahlia",
+      "url": "https://wuzzuf.net/jobs/p/cuwxzvoek4jw-digital-marketing-coordinator-aldoly-llaator-dakahlia-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Coordinator Investro Financial Consultant Giza",
+      "url": "https://wuzzuf.net/jobs/p/hphz0doldak9-marketing-coordinator-investro-financial-consultant-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "E Commerce Graphic Designer Oppo Egypt Cairo",
+      "url": "https://wuzzuf.net/jobs/p/7bslpdbgjngq-e-commerce-graphic-designer-oppo-egypt-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Team Leader Dokki Sye English Community Giza",
+      "url": "https://wuzzuf.net/jobs/p/dxjpqvb5dxjq-marketing-team-leader-dokki-sye-english-community-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Specialist Tcs Giza",
+      "url": "https://wuzzuf.net/jobs/p/xqdn5bowxiis-marketing-specialist-tcs-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Senior Graphic Designer Cairo",
+      "url": "https://wuzzuf.net/jobs/p/efovim5tsqud-senior-graphic-designer-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Content Specialist Menu Management Billqode Cairo",
+      "url": "https://wuzzuf.net/jobs/p/6zbelrve2xwr-content-specialist-menu-management-billqode-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Manager Cairo",
+      "url": "https://wuzzuf.net/jobs/p/vuniwjbjfipi-marketing-manager-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Senior Marketing Executive Cairo",
+      "url": "https://wuzzuf.net/jobs/p/wcscqut6h0fa-senior-marketing-executive-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Graphic Designer Canadian International School Cairo",
+      "url": "https://wuzzuf.net/jobs/p/z9kdzc4xzmfc-graphic-designer-canadian-international-school-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Digital Marketing Content Creator Alaa Moussa Association Cairo",
+      "url": "https://wuzzuf.net/jobs/p/jnusyxtuidfl-digital-marketing-content-creator-alaa-moussa-association-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Senior Graphic Designer Gl Print Cairo",
+      "url": "https://wuzzuf.net/jobs/p/xc88av0y5tig-senior-graphic-designer-gl-print-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Executive Abaza Arabian Horses Cairo",
+      "url": "https://wuzzuf.net/jobs/p/xqjunvn5vgqj-marketing-executive-abaza-arabian-horses-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "AI Content Creator Graphic Designer Alfuhod Cairo",
+      "url": "https://wuzzuf.net/jobs/p/do9weojlxlgo-ai-content-creator-graphic-designer-alfuhod-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Sales Marketing Executive Real Promotion Digital Marketing Agency Giza",
+      "url": "https://wuzzuf.net/jobs/p/b28rb14t4clt-sales-marketing-executive-real-promotion-digital-marketing-agency-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Sales Manager Consulrain Company For Training Consulting Giza",
+      "url": "https://wuzzuf.net/jobs/p/7v0bemjdudtl-marketing-sales-manager-consulrain-company-for-training-consulting-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Media Buyer Genpact Cairo",
+      "url": "https://wuzzuf.net/jobs/p/473eahqay3p8-media-buyer-genpact-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Sales Marketing Executive Smart Technology Way Giza",
+      "url": "https://wuzzuf.net/jobs/p/bxn2nlikatgh-sales-marketing-executive-smart-technology-way-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Digital Marketing Business Developer On Air Agency Giza",
+      "url": "https://wuzzuf.net/jobs/p/h4tgqfnew0ih-digital-marketing-business-developer-on-air-agency-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Sales Business Development Digital Marketing Services On Air Agency Giza",
+      "url": "https://wuzzuf.net/jobs/p/g9rulsvibykz-sales-business-development-digital-marketing-services-on-air-agency-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Social Media Community Management Specialist Elsaba Group Co Cairo",
+      "url": "https://wuzzuf.net/jobs/p/jfzkvzy8xvdx-social-media-community-management-specialist-elsaba-group-co-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Content Social Media Specialist Banha Or Cairo Sky City Developments Cairo",
+      "url": "https://wuzzuf.net/jobs/p/2eqi6li2v8mh-content-social-media-specialist-banha-or-cairo-sky-city-developments-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Social Media Moderator Ben Soliman Giza",
+      "url": "https://wuzzuf.net/jobs/p/mbmqx6ywfksk-social-media-moderator-ben-soliman-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Operations Marketing Coordinator Madar Soft Alexandria",
+      "url": "https://wuzzuf.net/jobs/p/j6igwl5o52dv-operations-marketing-coordinator-madar-soft-alexandria-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Pr And Marketing Specialist Infinity Clinic Pharma Cairo",
+      "url": "https://wuzzuf.net/jobs/p/wiewszkgldb0-pr-and-marketing-specialist-infinity-clinic-pharma-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Performance Media Buyer Specialist Sky City Developments Cairo",
+      "url": "https://wuzzuf.net/jobs/p/8yffb2wwslmu-performance-media-buyer-specialist-sky-city-developments-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Social Media Moderator Banha Or Cairo Sky City Developments Cairo",
+      "url": "https://wuzzuf.net/jobs/p/cv6jy8hudytg-social-media-moderator-banha-or-cairo-sky-city-developments-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Video Editor AI Powered Sky City Developments Qalubia",
+      "url": "https://wuzzuf.net/jobs/p/fr3xcauqfrom-video-editor-ai-powered-sky-city-developments-qalubia-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Sales Marketing Executive Euco Cairo",
+      "url": "https://wuzzuf.net/jobs/p/6eaooflfk9uc-sales-marketing-executive-euco-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Social Media Specialist Foto Global Cairo",
+      "url": "https://wuzzuf.net/jobs/p/1ozkyc8esdyx-social-media-specialist-foto-global-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Graphic Designer Foto Tech Cairo",
+      "url": "https://wuzzuf.net/jobs/p/rzptk3ojnwvf-graphic-designer-foto-tech-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Growth Marketing Manager Lazurde For Jewelry Cairo",
+      "url": "https://wuzzuf.net/jobs/p/c6xz6rbijcyu-growth-marketing-manager-lazurde-for-jewelry-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Sales Marketing Executive Physio Spot Cairo",
+      "url": "https://wuzzuf.net/jobs/p/vh5auyllv4km-sales-marketing-executive-physio-spot-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "E Commerce Operations Digital Marketing Manager Paramount Managment Consultancy Cairo",
+      "url": "https://wuzzuf.net/jobs/p/xt2namlqdkh4-e-commerce-operations-digital-marketing-manager-paramount-managment-consultancy-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Affiliate Marketing Partner It And Cybersecurity Training Xeye Security Wyoming United States",
+      "url": "https://wuzzuf.net/jobs/p/me0dj0tju8nv-affiliate-marketing-partner-it-and-cybersecurity-training-xeye-security-wyoming-united-states",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Senior Content Creatorcopywriter Kampaign Agency Giza",
+      "url": "https://wuzzuf.net/jobs/p/gxugnqu6gosm-senior-content-creatorcopywriter-kampaign-agency-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Video Editor Mgmoaa Shrkat Alnmaaa Lhlol Alaaamal Altnfythy Otnmy Dkhol Alafrad Giza",
+      "url": "https://wuzzuf.net/jobs/p/i64wqelqtzui-video-editor-mgmoaa-shrkat-alnmaaa-lhlol-alaaamal-altnfythy-otnmy-dkhol-alafrad-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Graphic Designer Sigma For Import Export Cairo",
+      "url": "https://wuzzuf.net/jobs/p/crozgyqrikuu-graphic-designer-sigma-for-import-export-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Senior Marketing Specialist Mecca Co Cairo",
+      "url": "https://wuzzuf.net/jobs/p/u50g9pn7sxnr-senior-marketing-specialist-mecca-co-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Manager Masar International Trading Agencies Giza",
+      "url": "https://wuzzuf.net/jobs/p/g1oziudotpql-marketing-manager-masar-international-trading-agencies-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Senior Marketing Specialist Alestesmaria Holding Company Cairo",
+      "url": "https://wuzzuf.net/jobs/p/7avgja0gqi7z-senior-marketing-specialist-alestesmaria-holding-company-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Graphic Designer Injaz Digital Cairo",
+      "url": "https://wuzzuf.net/jobs/p/ipyzvh2y6ut9-graphic-designer-injaz-digital-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Senior Marketing Executive Chloride Giza",
+      "url": "https://wuzzuf.net/jobs/p/cni3zbtgtw8n-senior-marketing-executive-chloride-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Social Media Content Lead Chemipharm Cairo",
+      "url": "https://wuzzuf.net/jobs/p/qsxh3vqwr1jn-social-media-content-lead-chemipharm-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Content Creator Specialist Ak Design Concepts Cairo",
+      "url": "https://wuzzuf.net/jobs/p/mwrwospgnyiz-content-creator-specialist-ak-design-concepts-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Short Form Video Creator Content Editor Chemipharm Cairo",
+      "url": "https://wuzzuf.net/jobs/p/fa2wi8yl5aps-short-form-video-creator-content-editor-chemipharm-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Manager Ragab Group Alexandria",
+      "url": "https://wuzzuf.net/jobs/p/phrtfgupitru-marketing-manager-ragab-group-alexandria-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Graphic Designer Nano Shield Cairo",
+      "url": "https://wuzzuf.net/jobs/p/rxdg74z2ypac-graphic-designer-nano-shield-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Restaurant Social Media Manager Florida Air Bb Minneapolis United States",
+      "url": "https://wuzzuf.net/jobs/p/aj9b5tmavj5a-restaurant-social-media-manager-florida-air-bb-minneapolis-united-states",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Content Creator Floe Wear Cairo",
+      "url": "https://wuzzuf.net/jobs/p/o82vwtwllbui-content-creator-floe-wear-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Manager Rd Tcs Giza",
+      "url": "https://wuzzuf.net/jobs/p/xi1h1o6jqfqh-marketing-manager-rd-tcs-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Social Media Specialist Tahya Masr Holding Cairo",
+      "url": "https://wuzzuf.net/jobs/p/aj069yzgxa4w-social-media-specialist-tahya-masr-holding-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Video Editor Tahya Masr Holding Cairo",
+      "url": "https://wuzzuf.net/jobs/p/fj4za95piehn-video-editor-tahya-masr-holding-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Junior Graphic Designer Egyptian Company For Cosmetics Cairo",
+      "url": "https://wuzzuf.net/jobs/p/td4qreywoppo-junior-graphic-designer-egyptian-company-for-cosmetics-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Social Media Digital Marketing Executive Track Advanced Technology Giza",
+      "url": "https://wuzzuf.net/jobs/p/lpp3sulh6sx7-social-media-digital-marketing-executive-track-advanced-technology-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Graphic Designer Orouba Coffee Giza",
+      "url": "https://wuzzuf.net/jobs/p/1sczvihv2yvt-graphic-designer-orouba-coffee-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing And Sales Specialist Arab Importers Trading Cairo",
+      "url": "https://wuzzuf.net/jobs/p/tt2z8xdazhaa-marketing-and-sales-specialist-arab-importers-trading-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Sales And Marketing Supervisor Pharmaceutical Sector Al Ahly Medical Company Giza",
+      "url": "https://wuzzuf.net/jobs/p/rxh1ihuuvgnt-sales-and-marketing-supervisor-pharmaceutical-sector-al-ahly-medical-company-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Communications Manager Oriental Weavers Sharqia",
+      "url": "https://wuzzuf.net/jobs/p/cna91qvuxnen-marketing-communications-manager-oriental-weavers-sharqia-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Manager Gamma International College Giza",
+      "url": "https://wuzzuf.net/jobs/p/evy26we0recz-marketing-manager-gamma-international-college-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Junior Graphic Designer Gemma Cairo",
+      "url": "https://wuzzuf.net/jobs/p/lpnzbyfqorea-junior-graphic-designer-gemma-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Analyst Gemma Cairo",
+      "url": "https://wuzzuf.net/jobs/p/garypi4sxigw-marketing-analyst-gemma-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Manager Ivd Medical Devices Adi Egypt Cairo",
+      "url": "https://wuzzuf.net/jobs/p/glvhek1s4kgn-marketing-manager-ivd-medical-devices-adi-egypt-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "AI Content Creator Yzh Cairo",
+      "url": "https://wuzzuf.net/jobs/p/k80ui1roxn2j-ai-content-creator-yzh-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Supervisor Mobco Civil Construction Cairo",
+      "url": "https://wuzzuf.net/jobs/p/fubuabk6c8dc-marketing-supervisor-mobco-civil-construction-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Senior Graphic Designer Modupay Sharqia",
+      "url": "https://wuzzuf.net/jobs/p/oof0guw8dn4x-senior-graphic-designer-modupay-sharqia-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Senior Social Media Specialist Alsharkiya Sugar Manufacturing Cairo",
+      "url": "https://wuzzuf.net/jobs/p/14swvblh8xv9-senior-social-media-specialist-alsharkiya-sugar-manufacturing-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Brand Marketing Designer Chemipharm Cairo",
+      "url": "https://wuzzuf.net/jobs/p/oj7og8teq2sy-brand-marketing-designer-chemipharm-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Social Media Specialist Pharmascienta Nefertari Body Care Cairo",
+      "url": "https://wuzzuf.net/jobs/p/dbzx3153dr4c-social-media-specialist-pharmascienta-nefertari-body-care-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Lead Generation Specialist Smartcs Technology Cairo",
+      "url": "https://wuzzuf.net/jobs/p/qwe1unxzucgi-marketing-lead-generation-specialist-smartcs-technology-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Sales Marketing Executive Bnaia For E Commerce Cairo",
+      "url": "https://wuzzuf.net/jobs/p/fvq2kb4dahdb-sales-marketing-executive-bnaia-for-e-commerce-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Digital Marketing Agency Manager Remote Hr Co Cairo",
+      "url": "https://wuzzuf.net/jobs/p/c4s6cadokeut-digital-marketing-agency-manager-remote-hr-co-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Social Media Specialist Influencers Cairo",
+      "url": "https://wuzzuf.net/jobs/p/sfygtbg59yj1-social-media-specialist-influencers-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Manager Bridges International Schools Bridges International School Cairo",
+      "url": "https://wuzzuf.net/jobs/p/twga62nk6d9k-marketing-manager-bridges-international-schools-bridges-international-school-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Media Buyer Integration Technology Giza",
+      "url": "https://wuzzuf.net/jobs/p/jt09ofy0jh6s-media-buyer-integration-technology-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Content Manager Cairo",
+      "url": "https://wuzzuf.net/jobs/p/cbfic4bmmxd0-content-manager-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Sales Marketing Executive Screena Factory Cairo",
+      "url": "https://wuzzuf.net/jobs/p/csianed0vztu-sales-marketing-executive-screena-factory-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Social Media Manager Golf Aviation Academy Giza",
+      "url": "https://wuzzuf.net/jobs/p/n9yhvmbbsjo0-social-media-manager-golf-aviation-academy-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Graphic Designer Video Editor Golf Aviation Academy Giza",
+      "url": "https://wuzzuf.net/jobs/p/qhvft4c1crtv-graphic-designer-video-editor-golf-aviation-academy-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Video Editor Motion Designer 3wb Dubai United Arab Emirates",
+      "url": "https://wuzzuf.net/jobs/p/dj55zmbgm8eq-video-editor-motion-designer-3wb-dubai-united-arab-emirates",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Specialist Unique Design Cairo",
+      "url": "https://wuzzuf.net/jobs/p/srba1zdrfqyk-marketing-specialist-unique-design-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Specialist Foto Global Cairo",
+      "url": "https://wuzzuf.net/jobs/p/1jz7pnkvhfdg-marketing-specialist-foto-global-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Sales Marketing Executive Atkan Almthd Llhlol Almtkaml Giza",
+      "url": "https://wuzzuf.net/jobs/p/9f3ms6dba2nt-sales-marketing-executive-atkan-almthd-llhlol-almtkaml-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Business Development Executive Digital Marketing Dubfusion Giza",
+      "url": "https://wuzzuf.net/jobs/p/ks9z1o734bkj-business-development-executive-digital-marketing-dubfusion-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Graphic Designer Zinoxmaster Cairo",
+      "url": "https://wuzzuf.net/jobs/p/mjbqscxmabrh-graphic-designer-zinoxmaster-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Social Media Moderator Coordinator Ecoway For Import And Trading Cairo",
+      "url": "https://wuzzuf.net/jobs/p/jz36gi65rtyd-social-media-moderator-coordinator-ecoway-for-import-and-trading-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Social Media Specialist Giza",
+      "url": "https://wuzzuf.net/jobs/p/6evhziy6susc-social-media-specialist-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Graphic Designer Video Editor Alas Home Sharqia",
+      "url": "https://wuzzuf.net/jobs/p/3bznjczjsnn2-graphic-designer-video-editor-alas-home-sharqia-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Performance Marketing Lead Etisalat Egypt Cairo",
+      "url": "https://wuzzuf.net/jobs/p/bfclpn8al34h-performance-marketing-lead-etisalat-egypt-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Director Abraj Developments Sharqia",
+      "url": "https://wuzzuf.net/jobs/p/x7vfjngewfjm-marketing-director-abraj-developments-sharqia-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Media Buyer Abraj Developments Sharqia",
+      "url": "https://wuzzuf.net/jobs/p/qwzayttbjjnm-media-buyer-abraj-developments-sharqia-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Marketing Communications Specialist 5 Degrees Cairo",
+      "url": "https://wuzzuf.net/jobs/p/iwrpyllrjhre-marketing-communications-specialist-5-degrees-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Sales Marketing Executive Vezzaro Cairo",
+      "url": "https://wuzzuf.net/jobs/p/alqexzhwvice-sales-marketing-executive-vezzaro-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Video Editor Minister Fitness Pharma Cairo",
+      "url": "https://wuzzuf.net/jobs/p/xn9664km3qep-video-editor-minister-fitness-pharma-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Sales Marketing Executive Elsolimany Real Estate Alexandria",
+      "url": "https://wuzzuf.net/jobs/p/iakdjshpqti6-sales-marketing-executive-elsolimany-real-estate-alexandria-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Graphic Designer Bavaria Egypt Cairo",
+      "url": "https://wuzzuf.net/jobs/p/f5odxvhioblh-graphic-designer-bavaria-egypt-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Social Media Content Creator Reels Baan Abu Dhabi United Arab Emirates",
+      "url": "https://wuzzuf.net/jobs/p/qqd1xvdfifww-social-media-content-creator-reels-baan-abu-dhabi-united-arab-emirates",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Creative Content Creator Mobile Videographer Baan Cairo",
+      "url": "https://wuzzuf.net/jobs/p/tevv71bo3jzg-creative-content-creator-mobile-videographer-baan-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Digital Marketing Manager Nahdet Misr Publishing Group Giza",
+      "url": "https://wuzzuf.net/jobs/p/yxhxlkexpzdu-digital-marketing-manager-nahdet-misr-publishing-group-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "B2B Senior Sales Marketing Tech Services Amplify Growth Cairo",
+      "url": "https://wuzzuf.net/jobs/p/r68xirftz0m2-b2b-senior-sales-marketing-tech-services-amplify-growth-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Social Media Content Creator Reels Bubbl Abu Dhabi United Arab Emirates",
+      "url": "https://wuzzuf.net/jobs/p/hlmzz1dni55q-social-media-content-creator-reels-bubbl-abu-dhabi-united-arab-emirates",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Social Media Video Presenter Convocore Minya",
+      "url": "https://wuzzuf.net/jobs/p/u4vwmkueqejp-social-media-video-presenter-convocore-minya-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Video Editor Reels Tiktok Giza",
+      "url": "https://wuzzuf.net/jobs/p/gprire8gqlgi-video-editor-reels-tiktok-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Graphic Designer Giza",
+      "url": "https://wuzzuf.net/jobs/p/62u7jeacsgg7-graphic-designer-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Graphic Designer Part Time Giza",
+      "url": "https://wuzzuf.net/jobs/p/qolf449n8bjl-graphic-designer-part-time-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Sales Admin Social Media Airbnb Agent Rent Rentin Ring Road Real Estate Cairo",
+      "url": "https://wuzzuf.net/jobs/p/kv68qy9fctf8-sales-admin-social-media-airbnb-agent-rent-rentin-ring-road-real-estate-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-27T20:34:55+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
     {
       "title": "تصميم شعار لكافيه تاون مستوحى من قرية مسافي",
       "url": "https://mostaql.com/go/1301283",
@@ -260,6 +3083,18 @@
       "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30083433/",
       "source": "Mourjan Jeddah",
       "published": "2026-12-27T01:10:39+00:00"
+    },
+    {
+      "title": "Marketing & Communications Manager",
+      "url": "https://www.bayt.com/ar/saudi-arabia/jobs/marketing-communications-manager-75770776/",
+      "source": "Bayt Saudi",
+      "published": "2026-12-27T00:34:34.578282+00:00",
+      "company": "Khusheim Industrial Equipment",
+      "location": "السعودية",
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false,
+      "listedAt": "2026-12-27T20:34:34.578282+00:00"
     },
     {
       "title": "تصميم كشك",
@@ -845,18 +3680,6 @@
       "listedAt": "2026-12-23T22:51:31.688130+00:00"
     },
     {
-      "title": "مدير تسويق",
-      "url": "https://www.bayt.com/ar/kuwait/jobs/marketing-manager-5520822/",
-      "source": "Bayt",
-      "published": "2026-12-22T23:26:54.274551+00:00",
-      "company": "SOS HR Solutions",
-      "location": "الكويت، الكويت",
-      "approximate": true,
-      "detailVerified": false,
-      "closed": false,
-      "listedAt": "2026-12-24T23:26:54.274551+00:00"
-    },
-    {
       "title": "Awe Inspired: Full-Time Video Editor (Remote, Overseas)",
       "url": "https://weworkremotely.com/remote-jobs/awe-inspired-full-time-video-editor-remote-overseas",
       "source": "WWR Design",
@@ -891,6 +3714,18 @@
       "url": "https://weworkremotely.com/remote-jobs/m-files-marketing-project-manager-ar-ci-uk-based",
       "source": "WWR Marketing",
       "published": "2026-12-22T21:00:21+00:00"
+    },
+    {
+      "title": "مدير تسويق",
+      "url": "https://www.bayt.com/ar/kuwait/jobs/marketing-manager-5520822/",
+      "source": "Bayt Managers",
+      "published": "2026-12-22T20:34:35.620289+00:00",
+      "company": "SOS HR Solutions",
+      "location": "الكويت، الكويت",
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false,
+      "listedAt": "2026-12-27T20:34:35.620289+00:00"
     },
     {
       "title": "مطلوب مونتاج إبداعي لسلسلة مقاطع قصيرة (رييلز)",
@@ -1033,18 +3868,6 @@
       "published": "2026-12-21T23:29:36+00:00"
     },
     {
-      "title": "مدير تسويق",
-      "url": "https://www.bayt.com/ar/kuwait/jobs/marketing-manager-5520502/",
-      "source": "Bayt",
-      "published": "2026-12-21T23:26:54.274551+00:00",
-      "company": "Goblend",
-      "location": "الكويت",
-      "approximate": true,
-      "detailVerified": false,
-      "closed": false,
-      "listedAt": "2026-12-24T23:26:54.274551+00:00"
-    },
-    {
       "title": "COLE401: Social Media Coordinator/Moderator",
       "url": "https://himalayas.app/companies/jerseystem/jobs/cole401-social-media-coordinator-moderator",
       "source": "Himalayas",
@@ -1067,6 +3890,18 @@
       "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/29086161/",
       "source": "Mourjan Jeddah",
       "published": "2026-12-21T20:39:20+00:00"
+    },
+    {
+      "title": "مدير تسويق",
+      "url": "https://www.bayt.com/ar/kuwait/jobs/marketing-manager-5520502/",
+      "source": "Bayt Managers",
+      "published": "2026-12-21T20:34:35.620289+00:00",
+      "company": "Goblend",
+      "location": "الكويت",
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false,
+      "listedAt": "2026-12-27T20:34:35.620289+00:00"
     },
     {
       "title": "عمل من المنزل في تسويق المنتجات بجدة – الروابي بنظام عمولة",
@@ -1139,30 +3974,6 @@
       "closed": false
     },
     {
-      "title": "مدير تسويق",
-      "url": "https://www.bayt.com/ar/qatar/jobs/marketing-manager-5520276/",
-      "source": "Bayt",
-      "published": "2026-12-20T23:26:54.274551+00:00",
-      "company": "",
-      "location": "الدوحة، قطر",
-      "approximate": true,
-      "detailVerified": false,
-      "closed": false,
-      "listedAt": "2026-12-24T23:26:54.274551+00:00"
-    },
-    {
-      "title": "مدير تسويق أول",
-      "url": "https://www.bayt.com/ar/qatar/jobs/senior-marketing-director-5520309/",
-      "source": "Bayt",
-      "published": "2026-12-20T23:26:54.274551+00:00",
-      "company": "Assets Group",
-      "location": "قطر",
-      "approximate": true,
-      "detailVerified": false,
-      "closed": false,
-      "listedAt": "2026-12-24T23:26:54.274551+00:00"
-    },
-    {
       "title": "أخصائي مبيعات وتسويق – التموين الصناعي",
       "url": "https://www.bayt.com/ar/saudi-arabia/jobs/%D8%A3%D8%AE%D8%B5%D8%A7%D8%A6%D9%8A-%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA-%D9%88%D8%AA%D8%B3%D9%88%D9%8A%D9%82-%D8%A7%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%86-%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D9%8A-5519739/",
       "source": "Bayt Saudi",
@@ -1208,6 +4019,42 @@
       "url": "https://mostaql.com/go/1299211",
       "source": "Mostaql",
       "published": "2026-12-20T20:48:31+00:00"
+    },
+    {
+      "title": "مدير تسويق",
+      "url": "https://www.bayt.com/ar/qatar/jobs/marketing-manager-5520276/",
+      "source": "Bayt Managers",
+      "published": "2026-12-20T20:34:35.620289+00:00",
+      "company": "",
+      "location": "الدوحة، قطر",
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false,
+      "listedAt": "2026-12-27T20:34:35.620289+00:00"
+    },
+    {
+      "title": "مدير تسويق أول",
+      "url": "https://www.bayt.com/ar/qatar/jobs/senior-marketing-director-5520309/",
+      "source": "Bayt Managers",
+      "published": "2026-12-20T20:34:35.620289+00:00",
+      "company": "Assets Group",
+      "location": "قطر",
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false,
+      "listedAt": "2026-12-27T20:34:35.620289+00:00"
+    },
+    {
+      "title": "مدير تسويق",
+      "url": "https://www.bayt.com/ar/saudi-arabia/jobs/%D9%85%D8%AF%D9%8A%D8%B1-%D8%AA%D8%B3%D9%88%D9%8A%D9%82-5520287/",
+      "source": "Bayt Saudi",
+      "published": "2026-12-20T20:34:34.578282+00:00",
+      "company": "Twj Co",
+      "location": "بريدة، السعودية",
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false,
+      "listedAt": "2026-12-27T20:34:34.578282+00:00"
     },
     {
       "title": "مندوب تسويق عقاري بالعمولة – بدون دوام في حي الصفا",
@@ -1310,18 +4157,6 @@
       "url": "https://mostaql.com/go/1046822",
       "source": "Mostaql",
       "published": "2026-12-20T14:59:08+00:00"
-    },
-    {
-      "title": "مدير تسويق",
-      "url": "https://www.bayt.com/ar/saudi-arabia/jobs/%D9%85%D8%AF%D9%8A%D8%B1-%D8%AA%D8%B3%D9%88%D9%8A%D9%82-5520287/",
-      "source": "Bayt Saudi",
-      "published": "2026-12-20T12:52:48.876067+00:00",
-      "company": "Twj Co",
-      "location": "بريدة، السعودية",
-      "approximate": true,
-      "detailVerified": false,
-      "closed": false,
-      "listedAt": "2026-12-27T08:43:46.431362+00:00"
     },
     {
       "title": "أخصائية تسويق في جدة – راتب مجز حسب المؤهل والخبرة",
@@ -1431,22 +4266,22 @@
       "published": "2026-12-19T01:17:40+00:00"
     },
     {
+      "title": "تطوير تطبيق موبايل متكامل (نظام نقاط ومهام، أدوات AI، سوق، وتعاون صناع المحتوى) + لوحة تحكم",
+      "url": "https://mostaql.com/go/1299368",
+      "source": "Mostaql",
+      "published": "2026-12-18T21:37:11+00:00"
+    },
+    {
       "title": "مدير تسويق",
       "url": "https://www.bayt.com/ar/uae/jobs/marketing-manager-no-visa-provided-5519065/",
-      "source": "Bayt",
-      "published": "2026-12-18T23:26:54.274551+00:00",
+      "source": "Bayt Managers",
+      "published": "2026-12-18T20:34:35.620289+00:00",
       "company": "Easy Solutions L.L.C-FZ",
       "location": "دبي، الإمارات",
       "approximate": true,
       "detailVerified": false,
       "closed": false,
-      "listedAt": "2026-12-24T23:26:54.274551+00:00"
-    },
-    {
-      "title": "تطوير تطبيق موبايل متكامل (نظام نقاط ومهام، أدوات AI، سوق، وتعاون صناع المحتوى) + لوحة تحكم",
-      "url": "https://mostaql.com/go/1299368",
-      "source": "Mostaql",
-      "published": "2026-12-18T21:37:11+00:00"
+      "listedAt": "2026-12-27T20:34:35.620289+00:00"
     },
     {
       "title": "تصميم فيديوهات إعلانية قصيرة بالذكاء الاصطناعي لمنتجات أطفال وإضاءة (بطابع سعودي)",
@@ -1574,22 +4409,22 @@
       "published": "2026-12-18T02:01:42+00:00"
     },
     {
+      "title": "Senior Growth Marketing Strategist",
+      "url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/b2cb75a0-cb49-454e-b4d5-3a0b4a1de80e",
+      "source": "Scale Army",
+      "published": "2026-12-17T21:57:37.036000+00:00"
+    },
+    {
       "title": "مستشار تسويق رقمي",
       "url": "https://www.bayt.com/ar/kuwait/jobs/digital-marketing-consultant-5519034/",
-      "source": "Bayt",
-      "published": "2026-12-17T23:26:54.274551+00:00",
+      "source": "Bayt Managers",
+      "published": "2026-12-17T20:34:35.620289+00:00",
       "company": "McDonalds",
       "location": "الكويت",
       "approximate": true,
       "detailVerified": false,
       "closed": false,
-      "listedAt": "2026-12-24T23:26:54.274551+00:00"
-    },
-    {
-      "title": "Senior Growth Marketing Strategist",
-      "url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/b2cb75a0-cb49-454e-b4d5-3a0b4a1de80e",
-      "source": "Scale Army",
-      "published": "2026-12-17T21:57:37.036000+00:00"
+      "listedAt": "2026-12-27T20:34:35.620289+00:00"
     },
     {
       "title": "إدارة حملات إعلانية وحسابات تواصل اجتماعي",
@@ -1736,18 +4571,6 @@
       "published": "2026-12-17T02:09:02+00:00"
     },
     {
-      "title": "أخصائي تسويق رقمي ومطور وسائل التواصل الاجتماعي",
-      "url": "https://www.bayt.com/ar/jordan/jobs/digital-marketing-specialist-social-media-developer-5519527/",
-      "source": "Bayt",
-      "published": "2026-12-16T23:26:54.274551+00:00",
-      "company": "airportfront",
-      "location": "عمان، الأردن",
-      "approximate": true,
-      "detailVerified": false,
-      "closed": false,
-      "listedAt": "2026-12-24T23:26:54.274551+00:00"
-    },
-    {
       "title": "مسوق لاستقطاب عارضين في معرض أوتليت جدة البوادي – عمولة 10%",
       "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30838436/",
       "source": "Mourjan Jeddah",
@@ -1776,6 +4599,18 @@
       "url": "https://weworkremotely.com/remote-jobs/h1-events-marketing-specialist",
       "source": "WWR Marketing",
       "published": "2026-12-16T21:00:06+00:00"
+    },
+    {
+      "title": "أخصائي تسويق رقمي ومطور وسائل التواصل الاجتماعي",
+      "url": "https://www.bayt.com/ar/jordan/jobs/digital-marketing-specialist-social-media-developer-5519527/",
+      "source": "Bayt Managers",
+      "published": "2026-12-16T20:34:35.620289+00:00",
+      "company": "airportfront",
+      "location": "عمان، الأردن",
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false,
+      "listedAt": "2026-12-27T20:34:35.620289+00:00"
     },
     {
       "title": "مصمم صور لخدمة سبا منزلي",
@@ -1963,14 +4798,14 @@
     {
       "title": "مدير المبيعات والتسويق",
       "url": "https://www.bayt.com/ar/zambia/jobs/sales-marketing-manager-zambia-africa-5518952/",
-      "source": "Bayt",
-      "published": "2026-12-15T23:26:54.274551+00:00",
+      "source": "Bayt Managers",
+      "published": "2026-12-15T20:34:35.620289+00:00",
       "company": "PrimeTalent",
       "location": "زامبيا",
       "approximate": true,
       "detailVerified": false,
       "closed": false,
-      "listedAt": "2026-12-24T23:26:54.274551+00:00"
+      "listedAt": "2026-12-27T20:34:35.620289+00:00"
     },
     {
       "title": "E-commerce Operations Coordinator",
@@ -2097,6 +4932,18 @@
       "url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/89be925e-99df-4623-a079-366eb88d60ca",
       "source": "Scale Army",
       "published": "2026-12-14T20:37:03.831000+00:00"
+    },
+    {
+      "title": "مدير التسويق الإقليمي",
+      "url": "https://www.bayt.com/ar/saudi-arabia/jobs/regional-marketing-director-5518509/",
+      "source": "Bayt Saudi",
+      "published": "2026-12-14T20:34:34.578282+00:00",
+      "company": "Alert International",
+      "location": "الرياض، السعودية",
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false,
+      "listedAt": "2026-12-27T20:34:34.578282+00:00"
     },
     {
       "title": "استشارة في بناء العلامة التجارية واستراتيجية التسويق الرقمي",
@@ -2234,18 +5081,6 @@
       "url": "https://baaeed.com/remote-jobs/komonoyasa-%D8%B5%D8%A7%D9%86%D8%B9-%D9%85%D8%AD%D8%AA%D9%88%D9%89",
       "source": "Baaeed",
       "published": "2026-12-14T07:49:55+00:00"
-    },
-    {
-      "title": "مدير التسويق الإقليمي",
-      "url": "https://www.bayt.com/ar/saudi-arabia/jobs/regional-marketing-director-5518509/",
-      "source": "Bayt Saudi",
-      "published": "2026-12-14T05:49:49.739704+00:00",
-      "company": "Alert International",
-      "location": "الرياض، السعودية",
-      "approximate": true,
-      "detailVerified": false,
-      "closed": false,
-      "listedAt": "2026-12-27T08:43:46.431362+00:00"
     },
     {
       "title": "تسويق إلكتروني (خبرة فى سوشيال ميديا)",
