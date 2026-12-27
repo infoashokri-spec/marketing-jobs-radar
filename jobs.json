@@ -1,30 +1,30 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-27T09:00:11+00:00",
+  "generatedAt": "2026-12-27T16:05:57+00:00",
   "sources": {
     "Baaeed": {
-      "ok": false,
-      "checkedAt": "2026-12-27T09:00:11+00:00",
-      "failures": 5,
-      "lastSuccess": "2026-12-26T21:44:12+00:00"
+      "ok": true,
+      "checkedAt": "2026-12-27T16:05:57+00:00",
+      "failures": 0,
+      "lastSuccess": "2026-12-27T16:05:57+00:00"
     },
     "Mostaql": {
-      "ok": false,
-      "checkedAt": "2026-12-27T09:00:11+00:00",
-      "failures": 5,
-      "lastSuccess": "2026-12-26T21:44:12+00:00"
+      "ok": true,
+      "checkedAt": "2026-12-27T16:05:57+00:00",
+      "failures": 0,
+      "lastSuccess": "2026-12-27T16:05:57+00:00"
     },
     "WWR Marketing": {
       "ok": true,
-      "checkedAt": "2026-12-27T08:44:09+00:00",
+      "checkedAt": "2026-12-27T16:05:57+00:00",
       "failures": 0,
-      "lastSuccess": "2026-12-27T08:44:09+00:00"
+      "lastSuccess": "2026-12-27T16:05:57+00:00"
     },
     "WWR Design": {
       "ok": true,
-      "checkedAt": "2026-12-27T08:44:09+00:00",
+      "checkedAt": "2026-12-27T16:05:57+00:00",
       "failures": 0,
-      "lastSuccess": "2026-12-27T08:44:09+00:00"
+      "lastSuccess": "2026-12-27T16:05:57+00:00"
     },
     "Himalayas": {
       "ok": true,
@@ -34,30 +34,30 @@
     },
     "Remotive": {
       "ok": true,
-      "checkedAt": "2026-12-27T08:44:09+00:00",
+      "checkedAt": "2026-12-27T16:05:57+00:00",
       "failures": 0,
-      "lastSuccess": "2026-12-27T08:44:09+00:00"
+      "lastSuccess": "2026-12-27T16:05:57+00:00"
     },
     "Scale Army": {
       "ok": true,
-      "checkedAt": "2026-12-27T08:44:09+00:00",
+      "checkedAt": "2026-12-27T16:05:57+00:00",
       "failures": 0,
-      "lastSuccess": "2026-12-27T08:44:09+00:00"
+      "lastSuccess": "2026-12-27T16:05:57+00:00"
     },
     "Mourjan Jeddah": {
       "ok": true,
-      "checkedAt": "2026-12-27T08:44:09+00:00",
+      "checkedAt": "2026-12-27T16:05:57+00:00",
       "failures": 0,
-      "lastSuccess": "2026-12-27T08:44:09+00:00"
+      "lastSuccess": "2026-12-27T16:05:57+00:00"
     },
     "Forasna": {
       "ok": true,
-      "checkedAt": "2026-12-27T08:44:19+00:00",
-      "lastSuccess": "2026-12-27T08:44:19+00:00"
+      "checkedAt": "2026-12-27T16:05:58+00:00",
+      "lastSuccess": "2026-12-27T16:05:58+00:00"
     },
     "Bayt": {
       "ok": false,
-      "checkedAt": "2026-12-27T08:44:19+00:00",
+      "checkedAt": "2026-12-27T16:05:58+00:00",
       "lastSuccess": "2026-12-24T23:27:26+00:00",
       "checks": [
         {
@@ -70,7 +70,7 @@
     },
     "Bayt Managers": {
       "ok": false,
-      "checkedAt": "2026-12-27T08:44:19+00:00",
+      "checkedAt": "2026-12-27T16:05:58+00:00",
       "lastSuccess": "2026-12-23T22:52:12+00:00",
       "checks": [
         {
@@ -82,8 +82,8 @@
       ]
     },
     "Bayt Saudi": {
-      "ok": true,
-      "checkedAt": "2026-12-27T08:44:19+00:00",
+      "ok": false,
+      "checkedAt": "2026-12-27T16:05:58+00:00",
       "lastSuccess": "2026-12-27T08:44:19+00:00",
       "checks": [
         {
@@ -94,15 +94,15 @@
         },
         {
           "path": "digital",
-          "reason": "ok",
-          "dated": 15,
-          "matched": 4
+          "reason": "http_403",
+          "dated": 0,
+          "matched": 0
         },
         {
           "path": "riyadh",
-          "reason": "ok",
-          "dated": 11,
-          "matched": 5
+          "reason": "http_403",
+          "dated": 0,
+          "matched": 0
         },
         {
           "path": "jeddah",
@@ -115,16 +115,76 @@
     },
     "Sabbar": {
       "ok": true,
-      "checkedAt": "2026-12-27T08:44:19+00:00",
-      "lastSuccess": "2026-12-27T08:44:19+00:00"
+      "checkedAt": "2026-12-27T16:05:58+00:00",
+      "lastSuccess": "2026-12-27T16:05:58+00:00"
     },
     "Tars": {
-      "ok": true,
-      "checkedAt": "2026-12-27T08:44:19+00:00",
+      "ok": false,
+      "checkedAt": "2026-12-27T16:05:58+00:00",
       "lastSuccess": "2026-12-27T08:44:19+00:00"
     }
   },
   "jobs": [
+    {
+      "title": "تسويق على منصات التواصل الإجتماعي",
+      "url": "https://mostaql.com/go/1301251",
+      "source": "Mostaql",
+      "published": "2026-12-27T15:04:40+00:00"
+    },
+    {
+      "title": "مجمع بني ياس الطبي : مصمم جرافيك Graphic Designer",
+      "url": "https://baaeed.com/remote-jobs/baniyasclinicsae-2-%D9%85%D8%B5%D9%85%D9%85-%D8%AC%D8%B1%D8%A7%D9%81%D9%8A%D9%83-graphic-designer",
+      "source": "Baaeed",
+      "published": "2026-12-27T14:16:58+00:00"
+    },
+    {
+      "title": "تصميم 3 منتجات",
+      "url": "https://mostaql.com/go/1301243",
+      "source": "Mostaql",
+      "published": "2026-12-27T14:01:03+00:00"
+    },
+    {
+      "title": "مطلوب مصمم متخصص في تصميم إصدارات الأطفال لتصميم 4 كتيبات",
+      "url": "https://mostaql.com/go/1301241",
+      "source": "Mostaql",
+      "published": "2026-12-27T13:59:30+00:00"
+    },
+    {
+      "title": "إنتاج ريلز إعلانية ومحتوى UGC لمنصة إلكترونية",
+      "url": "https://mostaql.com/go/1301228",
+      "source": "Mostaql",
+      "published": "2026-12-27T12:14:41+00:00"
+    },
+    {
+      "title": "مطلوب مستقلة للعمل بالمبيعات وخدمة العملاء لمتجر إلكتروني",
+      "url": "https://mostaql.com/go/1301223",
+      "source": "Mostaql",
+      "published": "2026-12-27T11:45:56+00:00"
+    },
+    {
+      "title": "مسؤول شحن ومتابعة طلبات لمتجر إلكتروني بخبرة سابقة",
+      "url": "https://mostaql.com/go/1296667",
+      "source": "Mostaql",
+      "published": "2026-12-27T11:37:42+00:00"
+    },
+    {
+      "title": "مطلوب مصمم UI/UX محترف لتطبيق غرف صوتية",
+      "url": "https://mostaql.com/go/1301216",
+      "source": "Mostaql",
+      "published": "2026-12-27T11:25:41+00:00"
+    },
+    {
+      "title": "Nano Club : مصمم أغلفة Instagram Reels",
+      "url": "https://baaeed.com/remote-jobs/nanooclub-%D9%85%D8%B5%D9%85%D9%85-%D8%A3%D8%BA%D9%84%D9%81%D8%A9-instagram-reels",
+      "source": "Baaeed",
+      "published": "2026-12-27T10:54:35+00:00"
+    },
+    {
+      "title": "مدير المبيعات الهاتفية والتسويق في جدة حي النعيم – قيادة فريق من 13 موظفاً",
+      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30635668/",
+      "source": "Mourjan Jeddah",
+      "published": "2026-12-27T10:13:34+00:00"
+    },
     {
       "title": "Senior Marketing & Launch Lead, German Speaking (D2C E-Commerce)",
       "url": "https://himalayas.app/companies/digihyre/jobs/senior-marketing-launch-lead-german-speaking-d2c-e-commerce-204100101",
@@ -475,7 +535,12 @@
       "title": "مدير تسويق - marketing manager",
       "url": "https://forasna.com/job/p/%D9%85%D8%AF%D9%8A%D8%B1-%D8%AA%D8%B3%D9%88%D9%8A%D9%82-marketing-manager-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%D8%A9-%D9%84%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D8%B1%D9%82%D9%8A%D8%A9-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-451958",
       "source": "Forasna",
-      "published": "2026-12-23T23:54:58.954849+00:00"
+      "published": "2026-12-23T23:54:58.954849+00:00",
+      "company": "",
+      "location": "",
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "Middle SEO Specialist | Partner Company",
@@ -654,7 +719,12 @@
       "title": "أخصائي التجارة الإلكترونية والمبيعات عبر المنصات - Senior E-Commerce Marketplaces Specialist",
       "url": "https://forasna.com/job/p/%D8%A3%D8%AE%D8%B5%D8%A7%D8%A6%D9%8A-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA-%D8%B9%D8%A8%D8%B1-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D8%A7%D8%AA-Senior-E-Commerce-Marketplaces-Specialist-EGY-4-PST-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9-451877",
       "source": "Forasna",
-      "published": "2026-12-23T05:43:35.166097+00:00"
+      "published": "2026-12-23T05:43:35.166097+00:00",
+      "company": "",
+      "location": "",
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "Senior Director, Paid Social",
@@ -1426,7 +1496,12 @@
       "title": "Media Buyer & Digital Marketing Specialist - ﻣﯾدﯾﺎ باير أخصائى تسويق إلكترونى",
       "url": "https://forasna.com/job/p/Media-Buyer-ampamp-Digital-Marketing-Specialist-%EF%BB%A3%EF%AF%BE%D8%AF%EF%AF%BE%EF%BA%8E-%D8%A8%D8%A7%D9%8A%D8%B1-%D8%A3%D8%AE%D8%B5%D8%A7%D8%A6%D9%89-%D8%AA%D8%B3%D9%88%D9%8A%D9%82-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%89-%D8%A7%D9%84%D9%81%D8%A4%D8%A7%D8%AF-%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7-%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-451294",
       "source": "Forasna",
-      "published": "2026-12-18T07:52:06.320269+00:00"
+      "published": "2026-12-18T07:52:06.320269+00:00",
+      "company": "",
+      "location": "",
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "Marketing Agent - SAUDIS ONLY",
@@ -1815,13 +1890,23 @@
       "title": "اخصائي تسويق اول - Senior Marketing Specialist",
       "url": "https://forasna.com/job/p/%D8%A7%D8%AE%D8%B5%D8%A7%D8%A6%D9%8A-%D8%AA%D8%B3%D9%88%D9%8A%D9%82-%D8%A7%D9%88%D9%84-Senior-Marketing-Specialist-%D8%A5%D9%85%D8%A8%D8%B1%D8%A7%D8%B7%D9%88%D8%B1-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A%D8%A9-451124",
       "source": "Forasna",
-      "published": "2026-12-16T05:43:35.166097+00:00"
+      "published": "2026-12-16T05:43:35.166097+00:00",
+      "company": "",
+      "location": "",
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "Content Writer",
       "url": "https://forasna.com/job/p/Content-Writer-%D9%84%D9%88%D8%AA%D8%B3-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-451071",
       "source": "Forasna",
-      "published": "2026-12-16T02:13:03.144734+00:00"
+      "published": "2026-12-16T02:13:03.144734+00:00",
+      "company": "",
+      "location": "",
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "مدير المبيعات والتسويق",
@@ -2049,7 +2134,12 @@
       "title": "مسئول مبيعات وتسويق سوشيال ميديا",
       "url": "https://forasna.com/job/p/%D9%85%D8%B3%D8%A6%D9%88%D9%84-%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA-%D9%88%D8%AA%D8%B3%D9%88%D9%8A%D9%82-%D8%B3%D9%88%D8%B4%D9%8A%D8%A7%D9%84-%D9%85%D9%8A%D8%AF%D9%8A%D8%A7-%D8%AD%D9%88%D8%A7-%D8%A7%D9%83%D8%AA%D9%8A%D9%81-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-450887",
       "source": "Forasna",
-      "published": "2026-12-14T10:19:25.228440+00:00"
+      "published": "2026-12-14T10:19:25.228440+00:00",
+      "company": "",
+      "location": "",
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "مسوقين عقاريين بجدة حي السلامة – دوام كامل وعمولات عالية",
@@ -2109,25 +2199,34 @@
       "title": "تسويق إلكتروني (خبرة فى سوشيال ميديا)",
       "url": "https://forasna.com/job/p/%D8%AA%D8%B3%D9%88%D9%8A%D9%82-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D8%AE%D8%A8%D8%B1%D8%A9-%D9%81%D9%89-%D8%B3%D9%88%D8%B4%D9%8A%D8%A7%D9%84-%D9%85%D9%8A%D8%AF%D9%8A%D8%A7-%D8%A8%D8%B1%D8%A7%D9%8A%D9%85-%D8%B4%D9%8A%D9%84%D8%AF-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-450838",
       "source": "Forasna",
-      "published": "2026-12-14T05:43:35.166097+00:00"
+      "published": "2026-12-14T05:43:35.166097+00:00",
+      "company": "",
+      "location": "",
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "media buyer - ميديا باير",
       "url": "https://forasna.com/job/p/media-buyer-%D9%85%D9%8A%D8%AF%D9%8A%D8%A7-%D8%A8%D8%A7%D9%8A%D8%B1-Zevora-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-450185",
       "source": "Forasna",
-      "published": "2026-12-14T01:26:40.110212+00:00"
+      "published": "2026-12-14T01:26:40.110212+00:00",
+      "company": "",
+      "location": "",
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "مسئول تسويق ومبيعات الكترونية - Online Sales Executive",
       "url": "https://forasna.com/job/p/%D9%85%D8%B3%D8%A6%D9%88%D9%84-%D8%AA%D8%B3%D9%88%D9%8A%D9%82-%D9%88%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-Online-Sales-Executive-%D8%AA%D8%A7%D8%AA%D8%B4-%D8%A7%D9%84%D8%B2%D9%86%D9%88%D9%83%D9%8A-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A%D8%A9-450736",
       "source": "Forasna",
-      "published": "2026-12-13T21:25:37.669621+00:00"
-    },
-    {
-      "title": "خبير أدوات جوجل للأعمال وتحسين محركات البحث SEO-Expert & Google Business Tools",
-      "url": "https://forasna.com/job/p/%D8%AE%D8%A8%D9%8A%D8%B1-%D8%A3%D8%AF%D9%88%D8%A7%D8%AA-%D8%AC%D9%88%D8%AC%D9%84-%D9%84%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D9%88%D8%AA%D8%AD%D8%B3%D9%8A%D9%86-%D9%85%D8%AD%D8%B1%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB-SEO-Expert-amp-Google-Business-Tools-%D8%A7%D9%84%D9%81%D8%A4%D8%A7%D8%AF-%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7-%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-450730",
-      "source": "Forasna",
-      "published": "2026-12-13T12:52:30.433266+00:00"
+      "published": "2026-12-13T21:25:37.669621+00:00",
+      "company": "",
+      "location": "",
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     }
   ]
 }
