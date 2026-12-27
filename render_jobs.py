@@ -8,6 +8,8 @@ from urllib.parse import quote, urlsplit, unquote, urljoin
 from scan import select, UTC, CONTACT, date_of
 
 BOARDS = {
+    "WUZZUF Egypt": ("https://wuzzuf.net/a/Marketing-Jobs-in-Egypt", "wuzzuf.net", "/jobs/p/"),
+    "WUZZUF Saudi": ("https://wuzzuf.net/saudi/a/jobs-in-saudi-arabia", "wuzzuf.net", "/saudi/jobs/p/"),
     "Bayt": ("https://www.bayt.com/ar/international/jobs/digital-marketing-jobs/", "www.bayt.com", ("/ar/", "/en/")),
     "Bayt Managers": ("https://www.bayt.com/ar/international/jobs/marketing-manager-jobs/", "www.bayt.com", ("/ar/", "/en/")),
     "Bayt Saudi": ("https://www.bayt.com/ar/saudi-arabia/jobs/marketing-jobs/", "www.bayt.com", ("/ar/saudi-arabia/", "/en/saudi-arabia/")),
@@ -79,7 +81,18 @@ def job_schemas(node, depth=0):
                 yield from job_schemas(node[field],depth+1)
 
 
+WUZZUF_CARDS = r"""nodes=>nodes.slice(0,100).map(a=>{
+ const title=a.innerText.trim(), h=a.closest("h2"), meta=h?.nextElementSibling;
+ if(!meta)return null;
+ const employer=meta.querySelector('a[href*="/jobs/careers/"]');
+ const place=meta.innerText.match(/(?:^|[-\n])\s*([^\n-]{1,60},\s*(?:Egypt|Saudi Arabia))/i);
+ const remote=/\bRemote\b/i.test(h.parentElement.innerText);
+ return {title, url:a.href, age:meta.innerText, company:(employer?.innerText||'').replace(/[\s-]+$/,''),
+ location:(place?place[1]:a.pathname.startsWith('/saudi/')?'Saudi Arabia':'Egypt')+(remote?' · Remote':'')};
+}).filter(Boolean)"""
 SELECTORS = {
+    "WUZZUF Egypt": 'h2 a[href*="/jobs/p/"]',
+    "WUZZUF Saudi": 'h2 a[href*="/saudi/jobs/p/"]',
     "Bayt": 'a[href*="/jobs/"]',
     "Sabbar": 'a[href*="/id-"][title]',
     "Forasna": 'h2.job-title a[href]',
@@ -158,6 +171,12 @@ def listings(name, cards, now):
             continue
         if name.startswith('Bayt') and not re.fullmatch(r'/(?:ar|en)/[a-z-]+/jobs/[^/]+-\d{6,}/?', path):
             continue
+        if name.startswith('WUZZUF'):
+            if not re.fullmatch(BOARDS[name][2]+r'[a-zA-Z0-9]{8,24}-[a-zA-Z0-9_-]+/?',path):
+                continue
+            url=url.split('?')[0].split('#')[0].rstrip('/')
+            if re.match(r'confidential\b',str(card.get('company','')),re.I):
+                card=dict(card,company='')
         if name == 'Sabbar' and '/id-' not in path:
             continue
         if name == 'Tars' and not re.fullmatch(r'/jobs/(?:opportunity-[a-z0-9-]+|\d+)/?',path):
@@ -213,6 +232,8 @@ async def collect(names):
     if "Bayt Saudi" in names:
         targets[SA_DIGITAL]="Bayt Saudi"
         targets.update({url:"Bayt Saudi" for url in SA_CITIES})
+    if "WUZZUF Saudi" in names:
+        targets[BOARDS["WUZZUF Saudi"][0]+"?filters%5Bworkplace_arrangement%5D%5B0%5D=remote"]="WUZZUF Saudi"
     bayt_runs={}
     for url,name in targets.items():
         if name.startswith("Bayt"):
@@ -347,11 +368,19 @@ async def collect(names):
         else:
             loc = ctx.page.locator(SELECTORS.get(name, SELECTORS['Bayt']))
             await loc.first.wait_for(state='attached',timeout=7000)
-            cards = await loc.evaluate_all(CARDS)
+            cards = await loc.evaluate_all(WUZZUF_CARDS if name.startswith("WUZZUF") else CARDS)
             now = dt.datetime.now(UTC)
             valid = listings(name,cards,now)
             dated = sum(bool(when(card,now)[0]) for card in cards)
-            result[name] = dict(ok=bool(dated), jobs=list(valid.values()), dated=dated)
+            if name.startswith("WUZZUF"):
+                part=result[name]
+                part["dated"]=part.get("dated",0)+dated
+                part["ok"]=bool(part["dated"])
+                combined={item["url"]:item for item in part["jobs"]}
+                combined.update(valid)
+                part["jobs"]=list(combined.values())
+            else:
+                result[name] = dict(ok=bool(dated), jobs=list(valid.values()), dated=dated)
         if name.startswith("Bayt") or name in ("Forasna", "Sabbar"):
             # Small, public data sample only. No login or employer contact data.
             pool = [u for u in valid if u not in details]
