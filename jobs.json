@@ -1,30 +1,30 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-27T20:58:14+00:00",
+  "generatedAt": "2026-12-28T00:58:27+00:00",
   "sources": {
     "Baaeed": {
-      "ok": true,
-      "checkedAt": "2026-12-27T20:58:14+00:00",
-      "failures": 0,
+      "ok": false,
+      "checkedAt": "2026-12-28T00:58:27+00:00",
+      "failures": 1,
       "lastSuccess": "2026-12-27T20:58:14+00:00"
     },
     "Mostaql": {
-      "ok": true,
-      "checkedAt": "2026-12-27T20:58:14+00:00",
-      "failures": 0,
+      "ok": false,
+      "checkedAt": "2026-12-28T00:58:27+00:00",
+      "failures": 1,
       "lastSuccess": "2026-12-27T20:58:14+00:00"
     },
     "WWR Marketing": {
       "ok": true,
-      "checkedAt": "2026-12-27T20:29:17+00:00",
+      "checkedAt": "2026-12-28T00:58:27+00:00",
       "failures": 0,
-      "lastSuccess": "2026-12-27T20:29:17+00:00"
+      "lastSuccess": "2026-12-28T00:58:27+00:00"
     },
     "WWR Design": {
       "ok": true,
-      "checkedAt": "2026-12-27T20:29:17+00:00",
+      "checkedAt": "2026-12-28T00:58:27+00:00",
       "failures": 0,
-      "lastSuccess": "2026-12-27T20:29:17+00:00"
+      "lastSuccess": "2026-12-28T00:58:27+00:00"
     },
     "Himalayas": {
       "ok": true,
@@ -34,38 +34,32 @@
     },
     "Remotive": {
       "ok": true,
-      "checkedAt": "2026-12-27T16:05:57+00:00",
+      "checkedAt": "2026-12-28T00:58:27+00:00",
       "failures": 0,
-      "lastSuccess": "2026-12-27T16:05:57+00:00"
+      "lastSuccess": "2026-12-28T00:58:27+00:00"
     },
     "Scale Army": {
       "ok": true,
-      "checkedAt": "2026-12-27T20:29:17+00:00",
+      "checkedAt": "2026-12-28T00:58:27+00:00",
       "failures": 0,
-      "lastSuccess": "2026-12-27T20:29:17+00:00"
+      "lastSuccess": "2026-12-28T00:58:27+00:00"
     },
     "Mourjan Jeddah": {
       "ok": true,
-      "checkedAt": "2026-12-27T20:29:17+00:00",
+      "checkedAt": "2026-12-28T00:58:27+00:00",
       "failures": 0,
-      "lastSuccess": "2026-12-27T20:29:17+00:00"
+      "lastSuccess": "2026-12-28T00:58:27+00:00"
     },
     "Forasna": {
       "ok": true,
-      "checkedAt": "2026-12-27T20:38:31+00:00",
-      "lastSuccess": "2026-12-27T20:38:31+00:00"
+      "checkedAt": "2026-12-28T00:58:38+00:00",
+      "lastSuccess": "2026-12-28T00:58:38+00:00"
     },
     "WUZZUF Egypt": {
       "ok": true,
-      "checkedAt": "2026-12-27T20:58:15+00:00",
-      "lastSuccess": "2026-12-27T20:58:15+00:00",
+      "checkedAt": "2026-12-28T00:58:38+00:00",
+      "lastSuccess": "2026-12-28T00:58:38+00:00",
       "observed": {
-        "lktwjyumjwbs": "2026-12-27T20:34:55+00:00",
-        "nbtxnnaelk2k": "2026-12-27T20:34:55+00:00",
-        "u2s6ukjwltzk": "2026-12-27T20:34:55+00:00",
-        "thffxan1l8km": "2026-12-27T20:34:55+00:00",
-        "qns6yjjvp2z6": "2026-12-27T20:34:55+00:00",
-        "59jsdkrpgbye": "2026-12-27T20:34:55+00:00",
         "wp5rwvhrxuwc": "2026-12-27T20:34:55+00:00",
         "t3eqo4kk392v": "2026-12-27T20:34:55+00:00",
         "euqeehbi9abc": "2026-12-27T20:34:55+00:00",
@@ -291,7 +285,6 @@
         "6eaooflfk9uc": "2026-12-27T20:34:55+00:00",
         "1ozkyc8esdyx": "2026-12-27T20:34:55+00:00",
         "rzptk3ojnwvf": "2026-12-27T20:34:55+00:00",
-        "c6xz6rbijcyu": "2026-12-27T20:34:55+00:00",
         "vh5auyllv4km": "2026-12-27T20:34:55+00:00",
         "xt2namlqdkh4": "2026-12-27T20:34:55+00:00",
         "me0dj0tju8nv": "2026-12-27T20:34:55+00:00",
@@ -332,7 +325,6 @@
         "qwe1unxzucgi": "2026-12-27T20:34:55+00:00",
         "fvq2kb4dahdb": "2026-12-27T20:34:55+00:00",
         "c4s6cadokeut": "2026-12-27T20:34:55+00:00",
-        "sfygtbg59yj1": "2026-12-27T20:34:55+00:00",
         "twga62nk6d9k": "2026-12-27T20:34:55+00:00",
         "jt09ofy0jh6s": "2026-12-27T20:34:55+00:00",
         "cbfic4bmmxd0": "2026-12-27T20:34:55+00:00",
@@ -347,7 +339,6 @@
         "mjbqscxmabrh": "2026-12-27T20:34:55+00:00",
         "jz36gi65rtyd": "2026-12-27T20:34:55+00:00",
         "6evhziy6susc": "2026-12-27T20:34:55+00:00",
-        "3bznjczjsnn2": "2026-12-27T20:34:55+00:00",
         "bfclpn8al34h": "2026-12-27T20:34:55+00:00",
         "x7vfjngewfjm": "2026-12-27T20:34:55+00:00",
         "qwzayttbjjnm": "2026-12-27T20:34:55+00:00",
@@ -365,14 +356,21 @@
         "gprire8gqlgi": "2026-12-27T20:34:55+00:00",
         "62u7jeacsgg7": "2026-12-27T20:34:55+00:00",
         "qolf449n8bjl": "2026-12-27T20:34:55+00:00",
-        "kv68qy9fctf8": "2026-12-27T20:34:55+00:00"
+        "kv68qy9fctf8": "2026-12-27T20:34:55+00:00",
+        "ol04kznf95l4": "2026-12-28T00:58:38+00:00",
+        "3mzdoyurkjaz": "2026-12-28T00:58:38+00:00",
+        "hephbuagssl4": "2026-12-28T00:58:38+00:00",
+        "u4p5s77glkb4": "2026-12-28T00:58:38+00:00",
+        "1jzuj3wunqxa": "2026-12-28T00:58:38+00:00",
+        "aywg8tt2oejk": "2026-12-28T00:58:38+00:00",
+        "i3gdcoodeyp7": "2026-12-28T00:58:38+00:00"
       },
       "method": "sitemap"
     },
     "WUZZUF Saudi": {
       "ok": true,
-      "checkedAt": "2026-12-27T20:58:15+00:00",
-      "lastSuccess": "2026-12-27T20:58:15+00:00",
+      "checkedAt": "2026-12-28T00:58:38+00:00",
+      "lastSuccess": "2026-12-28T00:58:38+00:00",
       "observed": {
         "sg28fu2zdybx": "2026-12-27T20:34:55+00:00",
         "wddymau8ogmo": "2026-12-27T20:34:55+00:00",
@@ -380,13 +378,14 @@
         "ey7qkk16tz0i": "2026-12-27T20:34:55+00:00",
         "innujlhjxc2r": "2026-12-27T20:34:55+00:00",
         "umsi55u2oigu": "2026-12-27T20:34:55+00:00",
-        "a7d9krr8sucx": "2026-12-27T20:34:55+00:00"
+        "a7d9krr8sucx": "2026-12-27T20:34:55+00:00",
+        "ktkkypjny1ss": "2026-12-28T00:58:38+00:00"
       },
       "method": "sitemap"
     },
     "Bayt": {
       "ok": false,
-      "checkedAt": "2026-12-27T20:38:31+00:00",
+      "checkedAt": "2026-12-28T00:58:38+00:00",
       "lastSuccess": "2026-12-24T23:27:26+00:00",
       "checks": [
         {
@@ -399,7 +398,7 @@
     },
     "Bayt Managers": {
       "ok": false,
-      "checkedAt": "2026-12-27T20:38:31+00:00",
+      "checkedAt": "2026-12-28T00:58:38+00:00",
       "lastSuccess": "2026-12-27T20:34:55+00:00",
       "checks": [
         {
@@ -411,9 +410,9 @@
       ]
     },
     "Bayt Saudi": {
-      "ok": false,
-      "checkedAt": "2026-12-27T20:38:31+00:00",
-      "lastSuccess": "2026-12-27T20:34:55+00:00",
+      "ok": true,
+      "checkedAt": "2026-12-28T00:58:38+00:00",
+      "lastSuccess": "2026-12-28T00:58:38+00:00",
       "checks": [
         {
           "path": "main",
@@ -423,9 +422,9 @@
         },
         {
           "path": "digital",
-          "reason": "http_403",
-          "dated": 0,
-          "matched": 0
+          "reason": "ok",
+          "dated": 15,
+          "matched": 3
         },
         {
           "path": "riyadh",
@@ -444,16 +443,80 @@
     },
     "Sabbar": {
       "ok": true,
-      "checkedAt": "2026-12-27T20:38:31+00:00",
-      "lastSuccess": "2026-12-27T20:38:31+00:00"
+      "checkedAt": "2026-12-28T00:58:38+00:00",
+      "lastSuccess": "2026-12-28T00:58:38+00:00"
     },
     "Tars": {
       "ok": false,
-      "checkedAt": "2026-12-27T20:38:31+00:00",
+      "checkedAt": "2026-12-28T00:58:38+00:00",
       "lastSuccess": "2026-12-27T08:44:19+00:00"
     }
   },
   "jobs": [
+    {
+      "title": "Digital Marketing Specialist",
+      "url": "https://wuzzuf.net/saudi/jobs/p/ktkkypjny1ss-digital-marketing-specialist-mk-almkrm-almmlk-alaarby-alsaaody",
+      "source": "WUZZUF Saudi",
+      "published": "2026-12-28T00:58:38+00:00",
+      "location": "Saudi Arabia · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Senior Digital Marketing Growth Specialist AI Saas Novatrix Consultings Abu Dhabi United Arab Emirates",
+      "url": "https://wuzzuf.net/jobs/p/ol04kznf95l4-senior-digital-marketing-growth-specialist-ai-saas-novatrix-consultings-abu-dhabi-united-arab-emirates",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-28T00:58:38+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "B2B Sales Executive Scopious Marketing Giza",
+      "url": "https://wuzzuf.net/jobs/p/3mzdoyurkjaz-b2b-sales-executive-scopious-marketing-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-28T00:58:38+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Customer Service Ecommerce Cairo",
+      "url": "https://wuzzuf.net/jobs/p/hephbuagssl4-customer-service-ecommerce-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-28T00:58:38+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Digital Marketing Manager AI Innovation Ben Soliman Giza",
+      "url": "https://wuzzuf.net/jobs/p/u4p5s77glkb4-digital-marketing-manager-ai-innovation-ben-soliman-giza-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-28T00:58:38+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Senior Graphic Designer Im Rubiks Cairo",
+      "url": "https://wuzzuf.net/jobs/p/1jzuj3wunqxa-senior-graphic-designer-im-rubiks-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-28T00:58:38+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "Social Media Specialist Grouhy Cairo",
+      "url": "https://wuzzuf.net/jobs/p/aywg8tt2oejk-social-media-specialist-grouhy-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-28T00:58:38+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
+    {
+      "title": "B2B Marketing Specialist Hr Time And Attendance Software Advanced Solutions Cairo",
+      "url": "https://wuzzuf.net/jobs/p/i3gdcoodeyp7-b2b-marketing-specialist-hr-time-and-attendance-software-advanced-solutions-cairo-egypt",
+      "source": "WUZZUF Egypt",
+      "published": "2026-12-28T00:58:38+00:00",
+      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
+      "observedOnly": true
+    },
     {
       "title": "مونتاج فيديوهات ألعاب لقناة يوتيوب بعقد شهري متجدد",
       "url": "https://mostaql.com/go/1301314",
@@ -514,54 +577,6 @@
       "source": "WUZZUF Saudi",
       "published": "2026-12-27T20:34:55+00:00",
       "location": "Saudi Arabia · تاريخ الرصد من خريطة الوظائف",
-      "observedOnly": true
-    },
-    {
-      "title": "Product Marketing Specialist Al Amal Al Sharif For Plastic Cairo",
-      "url": "https://wuzzuf.net/jobs/p/lktwjyumjwbs-product-marketing-specialist-al-amal-al-sharif-for-plastic-cairo-egypt",
-      "source": "WUZZUF Egypt",
-      "published": "2026-12-27T20:34:55+00:00",
-      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
-      "observedOnly": true
-    },
-    {
-      "title": "Motion Graphics Designer Ifm Marketing Cairo",
-      "url": "https://wuzzuf.net/jobs/p/nbtxnnaelk2k-motion-graphics-designer-ifm-marketing-cairo-egypt",
-      "source": "WUZZUF Egypt",
-      "published": "2026-12-27T20:34:55+00:00",
-      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
-      "observedOnly": true
-    },
-    {
-      "title": "Performance Marketer Media Buyer Kasrkabaw Al Gibaly Group Cairo",
-      "url": "https://wuzzuf.net/jobs/p/u2s6ukjwltzk-performance-marketer-media-buyer-kasrkabaw-al-gibaly-group-cairo-egypt",
-      "source": "WUZZUF Egypt",
-      "published": "2026-12-27T20:34:55+00:00",
-      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
-      "observedOnly": true
-    },
-    {
-      "title": "Performance Marketing Specialist Carina Wear Cairo",
-      "url": "https://wuzzuf.net/jobs/p/thffxan1l8km-performance-marketing-specialist-carina-wear-cairo-egypt",
-      "source": "WUZZUF Egypt",
-      "published": "2026-12-27T20:34:55+00:00",
-      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
-      "observedOnly": true
-    },
-    {
-      "title": "Marketing And Business Development Specialist Leap Development Hub Cairo",
-      "url": "https://wuzzuf.net/jobs/p/qns6yjjvp2z6-marketing-and-business-development-specialist-leap-development-hub-cairo-egypt",
-      "source": "WUZZUF Egypt",
-      "published": "2026-12-27T20:34:55+00:00",
-      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
-      "observedOnly": true
-    },
-    {
-      "title": "Social Media Specialist Leap Development Hub Cairo",
-      "url": "https://wuzzuf.net/jobs/p/59jsdkrpgbye-social-media-specialist-leap-development-hub-cairo-egypt",
-      "source": "WUZZUF Egypt",
-      "published": "2026-12-27T20:34:55+00:00",
-      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
       "observedOnly": true
     },
     {
@@ -2365,14 +2380,6 @@
       "observedOnly": true
     },
     {
-      "title": "Growth Marketing Manager Lazurde For Jewelry Cairo",
-      "url": "https://wuzzuf.net/jobs/p/c6xz6rbijcyu-growth-marketing-manager-lazurde-for-jewelry-cairo-egypt",
-      "source": "WUZZUF Egypt",
-      "published": "2026-12-27T20:34:55+00:00",
-      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
-      "observedOnly": true
-    },
-    {
       "title": "Sales Marketing Executive Physio Spot Cairo",
       "url": "https://wuzzuf.net/jobs/p/vh5auyllv4km-sales-marketing-executive-physio-spot-cairo-egypt",
       "source": "WUZZUF Egypt",
@@ -2693,14 +2700,6 @@
       "observedOnly": true
     },
     {
-      "title": "Social Media Specialist Influencers Cairo",
-      "url": "https://wuzzuf.net/jobs/p/sfygtbg59yj1-social-media-specialist-influencers-cairo-egypt",
-      "source": "WUZZUF Egypt",
-      "published": "2026-12-27T20:34:55+00:00",
-      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
-      "observedOnly": true
-    },
-    {
       "title": "Marketing Manager Bridges International Schools Bridges International School Cairo",
       "url": "https://wuzzuf.net/jobs/p/twga62nk6d9k-marketing-manager-bridges-international-schools-bridges-international-school-cairo-egypt",
       "source": "WUZZUF Egypt",
@@ -2807,14 +2806,6 @@
     {
       "title": "Social Media Specialist Giza",
       "url": "https://wuzzuf.net/jobs/p/6evhziy6susc-social-media-specialist-giza-egypt",
-      "source": "WUZZUF Egypt",
-      "published": "2026-12-27T20:34:55+00:00",
-      "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
-      "observedOnly": true
-    },
-    {
-      "title": "Graphic Designer Video Editor Alas Home Sharqia",
-      "url": "https://wuzzuf.net/jobs/p/3bznjczjsnn2-graphic-designer-video-editor-alas-home-sharqia-egypt",
       "source": "WUZZUF Egypt",
       "published": "2026-12-27T20:34:55+00:00",
       "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
@@ -3091,6 +3082,18 @@
       "published": "2026-12-27T01:10:39+00:00"
     },
     {
+      "title": "Field Marketing Manager",
+      "url": "https://www.bayt.com/ar/saudi-arabia/jobs/field-marketing-manager-75769946/",
+      "source": "Bayt Saudi",
+      "published": "2026-12-27T00:58:09.416886+00:00",
+      "company": "Jisr",
+      "location": "الرياض، السعودية",
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false,
+      "listedAt": "2026-12-28T00:58:09.416886+00:00"
+    },
+    {
       "title": "Marketing & Communications Manager",
       "url": "https://www.bayt.com/ar/saudi-arabia/jobs/marketing-communications-manager-75770776/",
       "source": "Bayt Saudi",
@@ -3100,7 +3103,7 @@
       "approximate": true,
       "detailVerified": false,
       "closed": false,
-      "listedAt": "2026-12-27T20:34:34.578282+00:00"
+      "listedAt": "2026-12-28T00:58:09.416886+00:00"
     },
     {
       "title": "تصميم كشك",
@@ -3428,7 +3431,12 @@
       "title": "مدير تسويق - marketing manager",
       "url": "https://forasna.com/job/p/%D9%85%D8%AF%D9%8A%D8%B1-%D8%AA%D8%B3%D9%88%D9%8A%D9%82-marketing-manager-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%D8%A9-%D9%84%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D8%B1%D9%82%D9%8A%D8%A9-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-451958",
       "source": "Forasna",
-      "published": "2026-12-23T23:54:58.954849+00:00"
+      "published": "2026-12-23T23:54:58.954849+00:00",
+      "company": "",
+      "location": "",
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "Middle SEO Specialist | Partner Company",
@@ -3607,7 +3615,12 @@
       "title": "أخصائي التجارة الإلكترونية والمبيعات عبر المنصات - Senior E-Commerce Marketplaces Specialist",
       "url": "https://forasna.com/job/p/%D8%A3%D8%AE%D8%B5%D8%A7%D8%A6%D9%8A-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA-%D8%B9%D8%A8%D8%B1-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D8%A7%D8%AA-Senior-E-Commerce-Marketplaces-Specialist-EGY-4-PST-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9-451877",
       "source": "Forasna",
-      "published": "2026-12-23T05:43:35.166097+00:00"
+      "published": "2026-12-23T05:43:35.166097+00:00",
+      "company": "",
+      "location": "",
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "Senior Director, Paid Social",
@@ -4050,7 +4063,7 @@
       "approximate": true,
       "detailVerified": false,
       "closed": false,
-      "listedAt": "2026-12-27T20:34:34.578282+00:00"
+      "listedAt": "2026-12-28T00:58:09.416886+00:00"
     },
     {
       "title": "مندوب تسويق عقاري بالعمولة – بدون دوام في حي الصفا",
@@ -4379,7 +4392,12 @@
       "title": "Media Buyer & Digital Marketing Specialist - ﻣﯾدﯾﺎ باير أخصائى تسويق إلكترونى",
       "url": "https://forasna.com/job/p/Media-Buyer-ampamp-Digital-Marketing-Specialist-%EF%BB%A3%EF%AF%BE%D8%AF%EF%AF%BE%EF%BA%8E-%D8%A8%D8%A7%D9%8A%D8%B1-%D8%A3%D8%AE%D8%B5%D8%A7%D8%A6%D9%89-%D8%AA%D8%B3%D9%88%D9%8A%D9%82-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%89-%D8%A7%D9%84%D9%81%D8%A4%D8%A7%D8%AF-%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7-%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-451294",
       "source": "Forasna",
-      "published": "2026-12-18T07:52:06.320269+00:00"
+      "published": "2026-12-18T07:52:06.320269+00:00",
+      "company": "",
+      "location": "",
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "Marketing Agent - SAUDIS ONLY",
@@ -4768,13 +4786,23 @@
       "title": "اخصائي تسويق اول - Senior Marketing Specialist",
       "url": "https://forasna.com/job/p/%D8%A7%D8%AE%D8%B5%D8%A7%D8%A6%D9%8A-%D8%AA%D8%B3%D9%88%D9%8A%D9%82-%D8%A7%D9%88%D9%84-Senior-Marketing-Specialist-%D8%A5%D9%85%D8%A8%D8%B1%D8%A7%D8%B7%D9%88%D8%B1-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A%D8%A9-451124",
       "source": "Forasna",
-      "published": "2026-12-16T05:43:35.166097+00:00"
+      "published": "2026-12-16T05:43:35.166097+00:00",
+      "company": "",
+      "location": "",
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "Content Writer",
       "url": "https://forasna.com/job/p/Content-Writer-%D9%84%D9%88%D8%AA%D8%B3-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-451071",
       "source": "Forasna",
-      "published": "2026-12-16T02:13:03.144734+00:00"
+      "published": "2026-12-16T02:13:03.144734+00:00",
+      "company": "",
+      "location": "",
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "مدير المبيعات والتسويق",
@@ -5014,7 +5042,12 @@
       "title": "مسئول مبيعات وتسويق سوشيال ميديا",
       "url": "https://forasna.com/job/p/%D9%85%D8%B3%D8%A6%D9%88%D9%84-%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA-%D9%88%D8%AA%D8%B3%D9%88%D9%8A%D9%82-%D8%B3%D9%88%D8%B4%D9%8A%D8%A7%D9%84-%D9%85%D9%8A%D8%AF%D9%8A%D8%A7-%D8%AD%D9%88%D8%A7-%D8%A7%D9%83%D8%AA%D9%8A%D9%81-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-450887",
       "source": "Forasna",
-      "published": "2026-12-14T10:19:25.228440+00:00"
+      "published": "2026-12-14T10:19:25.228440+00:00",
+      "company": "",
+      "location": "",
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "مسوقين عقاريين بجدة حي السلامة – دوام كامل وعمولات عالية",
@@ -5062,19 +5095,18 @@
       "title": "تسويق إلكتروني (خبرة فى سوشيال ميديا)",
       "url": "https://forasna.com/job/p/%D8%AA%D8%B3%D9%88%D9%8A%D9%82-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D8%AE%D8%A8%D8%B1%D8%A9-%D9%81%D9%89-%D8%B3%D9%88%D8%B4%D9%8A%D8%A7%D9%84-%D9%85%D9%8A%D8%AF%D9%8A%D8%A7-%D8%A8%D8%B1%D8%A7%D9%8A%D9%85-%D8%B4%D9%8A%D9%84%D8%AF-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-450838",
       "source": "Forasna",
-      "published": "2026-12-14T05:43:35.166097+00:00"
+      "published": "2026-12-14T05:43:35.166097+00:00",
+      "company": "",
+      "location": "",
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "media buyer - ميديا باير",
       "url": "https://forasna.com/job/p/media-buyer-%D9%85%D9%8A%D8%AF%D9%8A%D8%A7-%D8%A8%D8%A7%D9%8A%D8%B1-Zevora-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-450185",
       "source": "Forasna",
       "published": "2026-12-14T01:26:40.110212+00:00"
-    },
-    {
-      "title": "مسئول تسويق ومبيعات الكترونية - Online Sales Executive",
-      "url": "https://forasna.com/job/p/%D9%85%D8%B3%D8%A6%D9%88%D9%84-%D8%AA%D8%B3%D9%88%D9%8A%D9%82-%D9%88%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-Online-Sales-Executive-%D8%AA%D8%A7%D8%AA%D8%B4-%D8%A7%D9%84%D8%B2%D9%86%D9%88%D9%83%D9%8A-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A%D8%A9-450736",
-      "source": "Forasna",
-      "published": "2026-12-13T21:25:37.669621+00:00"
     }
   ]
 }
