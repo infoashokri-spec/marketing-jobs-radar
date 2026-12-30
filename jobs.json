@@ -1,36 +1,36 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T07:52:05+00:00",
+  "generatedAt": "2026-12-30T11:22:09+00:00",
   "sources": {
     "Baaeed": {
       "ok": false,
-      "checkedAt": "2026-12-30T07:52:05+00:00",
-      "failures": 1,
+      "checkedAt": "2026-12-30T11:22:09+00:00",
+      "failures": 2,
       "lastSuccess": "2026-12-30T03:49:04+00:00"
     },
     "Mostaql": {
       "ok": false,
-      "checkedAt": "2026-12-30T07:52:05+00:00",
-      "failures": 1,
+      "checkedAt": "2026-12-30T11:22:09+00:00",
+      "failures": 2,
       "lastSuccess": "2026-12-30T03:49:04+00:00"
     },
     "WWR Marketing": {
       "ok": true,
-      "checkedAt": "2026-12-30T07:52:05+00:00",
+      "checkedAt": "2026-12-30T11:22:09+00:00",
       "failures": 0,
-      "lastSuccess": "2026-12-30T07:52:05+00:00"
+      "lastSuccess": "2026-12-30T11:22:09+00:00"
     },
     "WWR Design": {
       "ok": true,
-      "checkedAt": "2026-12-30T07:52:05+00:00",
+      "checkedAt": "2026-12-30T11:22:09+00:00",
       "failures": 0,
-      "lastSuccess": "2026-12-30T07:52:05+00:00"
+      "lastSuccess": "2026-12-30T11:22:09+00:00"
     },
     "Himalayas": {
       "ok": true,
-      "checkedAt": "2026-12-29T09:59:22+00:00",
+      "checkedAt": "2026-12-30T11:22:09+00:00",
       "failures": 0,
-      "lastSuccess": "2026-12-29T09:59:22+00:00"
+      "lastSuccess": "2026-12-30T11:22:09+00:00"
     },
     "Remotive": {
       "ok": true,
@@ -40,25 +40,26 @@
     },
     "Scale Army": {
       "ok": true,
-      "checkedAt": "2026-12-30T07:52:05+00:00",
+      "checkedAt": "2026-12-30T11:22:09+00:00",
       "failures": 0,
-      "lastSuccess": "2026-12-30T07:52:05+00:00"
+      "lastSuccess": "2026-12-30T11:22:09+00:00"
     },
     "Mourjan Jeddah": {
       "ok": true,
-      "checkedAt": "2026-12-30T07:52:05+00:00",
+      "checkedAt": "2026-12-30T11:22:09+00:00",
       "failures": 0,
-      "lastSuccess": "2026-12-30T07:52:05+00:00"
+      "lastSuccess": "2026-12-30T11:22:09+00:00"
     },
     "Forasna": {
-      "ok": true,
-      "checkedAt": "2026-12-30T07:52:16+00:00",
+      "ok": false,
+      "checkedAt": "2026-12-30T11:22:09+00:00",
+      "failures": 1,
       "lastSuccess": "2026-12-30T07:52:16+00:00"
     },
     "WUZZUF Egypt": {
       "ok": true,
-      "checkedAt": "2026-12-30T07:52:16+00:00",
-      "lastSuccess": "2026-12-30T07:52:16+00:00",
+      "checkedAt": "2026-12-30T11:22:19+00:00",
+      "lastSuccess": "2026-12-30T11:22:19+00:00",
       "observed": {
         "wuibwc7fbuui": "2026-12-27T20:34:55+00:00",
         "xm4cmvx4izji": "2026-12-27T20:34:55+00:00",
@@ -370,8 +371,8 @@
     },
     "WUZZUF Saudi": {
       "ok": true,
-      "checkedAt": "2026-12-30T07:52:16+00:00",
-      "lastSuccess": "2026-12-30T07:52:16+00:00",
+      "checkedAt": "2026-12-30T11:22:19+00:00",
+      "lastSuccess": "2026-12-30T11:22:19+00:00",
       "observed": {
         "sg28fu2zdybx": "2026-12-27T20:34:55+00:00",
         "wddymau8ogmo": "2026-12-27T20:34:55+00:00",
@@ -454,6 +455,24 @@
     }
   },
   "jobs": [
+    {
+      "title": "Email & SMS Marketing Specialist, Executive & Personal Assistant to the Founder",
+      "url": "https://himalayas.app/companies/community-sports-partners/jobs/email-sms-marketing-specialist-executive-personal-assistant-to-the-founder-4383347276",
+      "source": "Himalayas",
+      "published": "2026-12-30T11:02:36+00:00"
+    },
+    {
+      "title": "Email & SMS Marketing Specialist, Executive & Personal Assistant to the Founder",
+      "url": "https://himalayas.app/companies/community-sports-partners/jobs/email-sms-marketing-specialist-executive-personal-assistant-to-the-founder",
+      "source": "Himalayas",
+      "published": "2026-12-30T10:53:24+00:00"
+    },
+    {
+      "title": "صانعة محتوى خبرة في التصوير وإدارة التسويق في جدة",
+      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30914770/",
+      "source": "Mourjan Jeddah",
+      "published": "2026-12-30T10:00:51+00:00"
+    },
     {
       "title": "مسوقون ميدانيون في جدة – 2000 ريال وعمولة 20% لكل عقد",
       "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30913100/",
@@ -702,12 +721,7 @@
       "title": "مسؤول تسويق الكتروني",
       "url": "https://forasna.com/job/p/%D9%85%D8%B3%D8%A4%D9%88%D9%84-%D8%AA%D8%B3%D9%88%D9%8A%D9%82-%D8%A7%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D8%A7%D9%8A%D8%AC%D9%8A%D8%A8%D8%AA-%D9%84%D9%84%D9%87%D9%86%D8%AF%D8%B3%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9-452368",
       "source": "Forasna",
-      "published": "2026-12-29T02:45:57.520948+00:00",
-      "company": "",
-      "location": "",
-      "approximate": true,
-      "detailVerified": false,
-      "closed": false
+      "published": "2026-12-29T02:45:57.520948+00:00"
     },
     {
       "title": "Marketing Administrator Red Sea",
@@ -3780,12 +3794,7 @@
       "title": "مدير تسويق - marketing manager",
       "url": "https://forasna.com/job/p/%D9%85%D8%AF%D9%8A%D8%B1-%D8%AA%D8%B3%D9%88%D9%8A%D9%82-marketing-manager-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%D8%A9-%D9%84%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D8%B1%D9%82%D9%8A%D8%A9-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-451958",
       "source": "Forasna",
-      "published": "2026-12-23T23:54:58.954849+00:00",
-      "company": "",
-      "location": "",
-      "approximate": true,
-      "detailVerified": false,
-      "closed": false
+      "published": "2026-12-23T23:54:58.954849+00:00"
     },
     {
       "title": "Middle SEO Specialist | Partner Company",
@@ -3964,12 +3973,7 @@
       "title": "أخصائي التجارة الإلكترونية والمبيعات عبر المنصات - Senior E-Commerce Marketplaces Specialist",
       "url": "https://forasna.com/job/p/%D8%A3%D8%AE%D8%B5%D8%A7%D8%A6%D9%8A-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA-%D8%B9%D8%A8%D8%B1-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D8%A7%D8%AA-Senior-E-Commerce-Marketplaces-Specialist-EGY-4-PST-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9-451877",
       "source": "Forasna",
-      "published": "2026-12-23T02:20:46.136705+00:00",
-      "company": "",
-      "location": "",
-      "approximate": true,
-      "detailVerified": false,
-      "closed": false
+      "published": "2026-12-23T02:20:46.136705+00:00"
     },
     {
       "title": "Senior Director, Paid Social",
@@ -4747,12 +4751,7 @@
       "title": "Media Buyer & Digital Marketing Specialist - ﻣﯾدﯾﺎ باير أخصائى تسويق إلكترونى",
       "url": "https://forasna.com/job/p/Media-Buyer-ampamp-Digital-Marketing-Specialist-%EF%BB%A3%EF%AF%BE%D8%AF%EF%AF%BE%EF%BA%8E-%D8%A8%D8%A7%D9%8A%D8%B1-%D8%A3%D8%AE%D8%B5%D8%A7%D8%A6%D9%89-%D8%AA%D8%B3%D9%88%D9%8A%D9%82-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%89-%D8%A7%D9%84%D9%81%D8%A4%D8%A7%D8%AF-%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7-%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-451294",
       "source": "Forasna",
-      "published": "2026-12-18T07:51:23.152753+00:00",
-      "company": "",
-      "location": "",
-      "approximate": true,
-      "detailVerified": false,
-      "closed": false
+      "published": "2026-12-18T07:51:23.152753+00:00"
     },
     {
       "title": "The Core Collab: Digital Marketing Officer",
@@ -5088,18 +5087,6 @@
       "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30835367/",
       "source": "Mourjan Jeddah",
       "published": "2026-12-16T12:09:29+00:00"
-    },
-    {
-      "title": "مبيعات وتسويق بشركة دعاية وإعلان بجدة – خبرة وكفاءة وللبنات فقط",
-      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30834774/",
-      "source": "Mourjan Jeddah",
-      "published": "2026-12-16T10:45:15+00:00"
-    },
-    {
-      "title": "وظيفة مسوقة عبر الهاتف لشركة إيطالية في جدة",
-      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30646235/",
-      "source": "Mourjan Jeddah",
-      "published": "2026-12-16T08:07:08+00:00"
     }
   ]
 }
