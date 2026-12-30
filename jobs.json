@@ -1,30 +1,30 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T11:22:09+00:00",
+  "generatedAt": "2026-12-30T16:01:31+00:00",
   "sources": {
     "Baaeed": {
-      "ok": false,
-      "checkedAt": "2026-12-30T11:22:09+00:00",
-      "failures": 2,
-      "lastSuccess": "2026-12-30T03:49:04+00:00"
+      "ok": true,
+      "checkedAt": "2026-12-30T16:01:31+00:00",
+      "failures": 0,
+      "lastSuccess": "2026-12-30T16:01:31+00:00"
     },
     "Mostaql": {
-      "ok": false,
-      "checkedAt": "2026-12-30T11:22:09+00:00",
-      "failures": 2,
-      "lastSuccess": "2026-12-30T03:49:04+00:00"
+      "ok": true,
+      "checkedAt": "2026-12-30T16:01:31+00:00",
+      "failures": 0,
+      "lastSuccess": "2026-12-30T16:01:31+00:00"
     },
     "WWR Marketing": {
       "ok": true,
-      "checkedAt": "2026-12-30T11:22:09+00:00",
+      "checkedAt": "2026-12-30T16:01:31+00:00",
       "failures": 0,
-      "lastSuccess": "2026-12-30T11:22:09+00:00"
+      "lastSuccess": "2026-12-30T16:01:31+00:00"
     },
     "WWR Design": {
       "ok": true,
-      "checkedAt": "2026-12-30T11:22:09+00:00",
+      "checkedAt": "2026-12-30T16:01:31+00:00",
       "failures": 0,
-      "lastSuccess": "2026-12-30T11:22:09+00:00"
+      "lastSuccess": "2026-12-30T16:01:31+00:00"
     },
     "Himalayas": {
       "ok": true,
@@ -34,32 +34,31 @@
     },
     "Remotive": {
       "ok": true,
-      "checkedAt": "2026-12-30T07:52:05+00:00",
+      "checkedAt": "2026-12-30T16:01:31+00:00",
       "failures": 0,
-      "lastSuccess": "2026-12-30T07:52:05+00:00"
+      "lastSuccess": "2026-12-30T16:01:31+00:00"
     },
     "Scale Army": {
       "ok": true,
-      "checkedAt": "2026-12-30T11:22:09+00:00",
+      "checkedAt": "2026-12-30T16:01:31+00:00",
       "failures": 0,
-      "lastSuccess": "2026-12-30T11:22:09+00:00"
+      "lastSuccess": "2026-12-30T16:01:31+00:00"
     },
     "Mourjan Jeddah": {
       "ok": true,
-      "checkedAt": "2026-12-30T11:22:09+00:00",
+      "checkedAt": "2026-12-30T16:01:31+00:00",
       "failures": 0,
-      "lastSuccess": "2026-12-30T11:22:09+00:00"
+      "lastSuccess": "2026-12-30T16:01:31+00:00"
     },
     "Forasna": {
-      "ok": false,
-      "checkedAt": "2026-12-30T11:22:09+00:00",
-      "failures": 1,
-      "lastSuccess": "2026-12-30T07:52:16+00:00"
+      "ok": true,
+      "checkedAt": "2026-12-30T16:01:32+00:00",
+      "lastSuccess": "2026-12-30T16:01:32+00:00"
     },
     "WUZZUF Egypt": {
       "ok": true,
-      "checkedAt": "2026-12-30T11:22:19+00:00",
-      "lastSuccess": "2026-12-30T11:22:19+00:00",
+      "checkedAt": "2026-12-30T16:01:33+00:00",
+      "lastSuccess": "2026-12-30T16:01:33+00:00",
       "observed": {
         "wuibwc7fbuui": "2026-12-27T20:34:55+00:00",
         "xm4cmvx4izji": "2026-12-27T20:34:55+00:00",
@@ -371,8 +370,8 @@
     },
     "WUZZUF Saudi": {
       "ok": true,
-      "checkedAt": "2026-12-30T11:22:19+00:00",
-      "lastSuccess": "2026-12-30T11:22:19+00:00",
+      "checkedAt": "2026-12-30T16:01:33+00:00",
+      "lastSuccess": "2026-12-30T16:01:33+00:00",
       "observed": {
         "sg28fu2zdybx": "2026-12-27T20:34:55+00:00",
         "wddymau8ogmo": "2026-12-27T20:34:55+00:00",
@@ -386,21 +385,21 @@
       "method": "sitemap"
     },
     "Bayt": {
-      "ok": true,
-      "checkedAt": "2026-12-30T07:52:16+00:00",
+      "ok": false,
+      "checkedAt": "2026-12-30T16:01:32+00:00",
       "lastSuccess": "2026-12-30T07:52:16+00:00",
       "checks": [
         {
           "path": "main",
-          "reason": "ok",
-          "dated": 19,
-          "matched": 10
+          "reason": "http_403",
+          "dated": 0,
+          "matched": 0
         }
       ]
     },
     "Bayt Managers": {
       "ok": false,
-      "checkedAt": "2026-12-30T07:52:16+00:00",
+      "checkedAt": "2026-12-30T16:01:32+00:00",
       "lastSuccess": "2026-12-27T20:34:55+00:00",
       "checks": [
         {
@@ -412,8 +411,8 @@
       ]
     },
     "Bayt Saudi": {
-      "ok": true,
-      "checkedAt": "2026-12-30T07:52:16+00:00",
+      "ok": false,
+      "checkedAt": "2026-12-30T16:01:32+00:00",
       "lastSuccess": "2026-12-30T07:52:16+00:00",
       "checks": [
         {
@@ -424,9 +423,9 @@
         },
         {
           "path": "digital",
-          "reason": "ok",
-          "dated": 17,
-          "matched": 4
+          "reason": "http_403",
+          "dated": 0,
+          "matched": 0
         },
         {
           "path": "riyadh",
@@ -445,16 +444,40 @@
     },
     "Sabbar": {
       "ok": true,
-      "checkedAt": "2026-12-30T07:52:16+00:00",
-      "lastSuccess": "2026-12-30T07:52:16+00:00"
+      "checkedAt": "2026-12-30T16:01:32+00:00",
+      "lastSuccess": "2026-12-30T16:01:32+00:00"
     },
     "Tars": {
       "ok": false,
-      "checkedAt": "2026-12-30T07:52:16+00:00",
+      "checkedAt": "2026-12-30T16:01:32+00:00",
       "lastSuccess": "2026-12-27T08:44:19+00:00"
     }
   },
   "jobs": [
+    {
+      "title": "إدارة الحملات الإعلانية بهدف زيادة مبيعات متجر عبايات وجلابيات على سلة",
+      "url": "https://mostaql.com/go/1301728",
+      "source": "Mostaql",
+      "published": "2026-12-30T14:55:54+00:00"
+    },
+    {
+      "title": "تصميم حزمة قوالب إعلانية قابلة للتعديل على Canva",
+      "url": "https://mostaql.com/go/1301045",
+      "source": "Mostaql",
+      "published": "2026-12-30T14:54:23+00:00"
+    },
+    {
+      "title": "إنتاج 5 فيديوهات تسويقية وتوعوية باستخدام الذكاء الاصطناعي",
+      "url": "https://mostaql.com/go/1301707",
+      "source": "Mostaql",
+      "published": "2026-12-30T12:57:55+00:00"
+    },
+    {
+      "title": "تصميم بوست سوشيال ميديا لمتجر عبايات - حملة رمضان",
+      "url": "https://mostaql.com/go/1301698",
+      "source": "Mostaql",
+      "published": "2026-12-30T12:10:44+00:00"
+    },
     {
       "title": "Email & SMS Marketing Specialist, Executive & Personal Assistant to the Founder",
       "url": "https://himalayas.app/companies/community-sports-partners/jobs/email-sms-marketing-specialist-executive-personal-assistant-to-the-founder-4383347276",
@@ -468,10 +491,69 @@
       "published": "2026-12-30T10:53:24+00:00"
     },
     {
+      "title": "مدير حملات تسويقية رقمية محترف للعمل على عدة مشاريع",
+      "url": "https://mostaql.com/go/1301640",
+      "source": "Mostaql",
+      "published": "2026-12-30T10:14:58+00:00"
+    },
+    {
       "title": "صانعة محتوى خبرة في التصوير وإدارة التسويق في جدة",
       "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30914770/",
       "source": "Mourjan Jeddah",
       "published": "2026-12-30T10:00:51+00:00"
+    },
+    {
+      "title": "مسؤول تسويق - Marketing Specialist",
+      "url": "https://forasna.com/job/p/%D9%85%D8%B3%D8%A4%D9%88%D9%84-%D8%AA%D8%B3%D9%88%D9%8A%D9%82-Marketing-Specialist-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D9%86%D8%B5%D8%B1-452487",
+      "source": "Forasna",
+      "published": "2026-12-30T09:56:35+00:00",
+      "company": "شركة غير معلنة",
+      "location": "مدينة نصر, EG",
+      "approximate": false,
+      "detailVerified": true,
+      "closed": false
+    },
+    {
+      "title": "ميديا باير لإعلانات مطاعم على ميتا هدفها المبيعات عبر الرسائل (عمل شهري مستمر)",
+      "url": "https://mostaql.com/go/1301691",
+      "source": "Mostaql",
+      "published": "2026-12-30T09:20:27+00:00"
+    },
+    {
+      "title": "ارشادنا بطريقة انشاء حساب مطور لرفع تطبيق على متجر أبل App Store",
+      "url": "https://mostaql.com/go/1301673",
+      "source": "Mostaql",
+      "published": "2026-12-30T09:14:00+00:00"
+    },
+    {
+      "title": "أخصائي تسويق في جدة – خبرة 7 سنوات في المطاعم والأغذية",
+      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30914208/",
+      "source": "Mourjan Jeddah",
+      "published": "2026-12-30T08:38:08+00:00"
+    },
+    {
+      "title": "تصميم اضاءة في الجبس بناءا على توزيع اثاث",
+      "url": "https://mostaql.com/go/1301686",
+      "source": "Mostaql",
+      "published": "2026-12-30T08:31:32+00:00"
+    },
+    {
+      "title": "تصميم هوية بصرية متكاملة وعبوات منتجات وتصاميم تسويقية لعلامة تجارية متخصصة في إكسسوارات الهواتف",
+      "url": "https://mostaql.com/go/1301684",
+      "source": "Mostaql",
+      "published": "2026-12-30T08:17:16+00:00"
+    },
+    {
+      "title": "فيديو إعلاني سينمائي بالذكاء الاصطناعي وبفويس أوفر سعودي لمتجر عطور ومنتجات تجميل",
+      "url": "https://mostaql.com/go/1301677",
+      "source": "Mostaql",
+      "published": "2026-12-30T07:44:08+00:00"
+    },
+    {
+      "title": "مطور Next.js لربط واجهة شبه جاهزة بـ Supabase و Gemini API ولوحة تحكم seo",
+      "url": "https://mostaql.com/go/1301651",
+      "source": "Mostaql",
+      "published": "2026-12-30T07:39:54+00:00"
     },
     {
       "title": "مسوقون ميدانيون في جدة – 2000 ريال وعمولة 20% لكل عقد",
@@ -718,12 +800,6 @@
       "published": "2026-12-29T06:57:09+00:00"
     },
     {
-      "title": "مسؤول تسويق الكتروني",
-      "url": "https://forasna.com/job/p/%D9%85%D8%B3%D8%A4%D9%88%D9%84-%D8%AA%D8%B3%D9%88%D9%8A%D9%82-%D8%A7%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D8%A7%D9%8A%D8%AC%D9%8A%D8%A8%D8%AA-%D9%84%D9%84%D9%87%D9%86%D8%AF%D8%B3%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9-452368",
-      "source": "Forasna",
-      "published": "2026-12-29T02:45:57.520948+00:00"
-    },
-    {
       "title": "Marketing Administrator Red Sea",
       "url": "https://wuzzuf.net/jobs/p/wh4jbvbdmuha-marketing-administrator-red-sea-egypt",
       "source": "WUZZUF Egypt",
@@ -772,6 +848,17 @@
       "url": "https://weworkremotely.com/remote-jobs/mondo-sr-manager-product-marketing",
       "source": "WWR Marketing",
       "published": "2026-12-28T16:05:16+00:00"
+    },
+    {
+      "title": "مسؤول تسويق الكتروني",
+      "url": "https://forasna.com/job/p/%D9%85%D8%B3%D8%A4%D9%88%D9%84-%D8%AA%D8%B3%D9%88%D9%8A%D9%82-%D8%A7%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D8%A7%D9%8A%D8%AC%D9%8A%D8%A8%D8%AA-%D9%84%D9%84%D9%87%D9%86%D8%AF%D8%B3%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9-452368",
+      "source": "Forasna",
+      "published": "2026-12-28T16:00:26.622972+00:00",
+      "company": "",
+      "location": "",
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "أخصائي تسويق إلكتروني في جدة – الأولوية للسعوديين",
@@ -3794,7 +3881,12 @@
       "title": "مدير تسويق - marketing manager",
       "url": "https://forasna.com/job/p/%D9%85%D8%AF%D9%8A%D8%B1-%D8%AA%D8%B3%D9%88%D9%8A%D9%82-marketing-manager-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%D8%A9-%D9%84%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D8%B1%D9%82%D9%8A%D8%A9-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-451958",
       "source": "Forasna",
-      "published": "2026-12-23T23:54:58.954849+00:00"
+      "published": "2026-12-23T23:54:58.954849+00:00",
+      "company": "",
+      "location": "",
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "Middle SEO Specialist | Partner Company",
@@ -3973,7 +4065,12 @@
       "title": "أخصائي التجارة الإلكترونية والمبيعات عبر المنصات - Senior E-Commerce Marketplaces Specialist",
       "url": "https://forasna.com/job/p/%D8%A3%D8%AE%D8%B5%D8%A7%D8%A6%D9%8A-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA-%D8%B9%D8%A8%D8%B1-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D8%A7%D8%AA-Senior-E-Commerce-Marketplaces-Specialist-EGY-4-PST-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9-451877",
       "source": "Forasna",
-      "published": "2026-12-23T02:20:46.136705+00:00"
+      "published": "2026-12-23T02:20:46.136705+00:00",
+      "company": "",
+      "location": "",
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "Senior Director, Paid Social",
@@ -4751,7 +4848,12 @@
       "title": "Media Buyer & Digital Marketing Specialist - ﻣﯾدﯾﺎ باير أخصائى تسويق إلكترونى",
       "url": "https://forasna.com/job/p/Media-Buyer-ampamp-Digital-Marketing-Specialist-%EF%BB%A3%EF%AF%BE%D8%AF%EF%AF%BE%EF%BA%8E-%D8%A8%D8%A7%D9%8A%D8%B1-%D8%A3%D8%AE%D8%B5%D8%A7%D8%A6%D9%89-%D8%AA%D8%B3%D9%88%D9%8A%D9%82-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%89-%D8%A7%D9%84%D9%81%D8%A4%D8%A7%D8%AF-%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7-%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-451294",
       "source": "Forasna",
-      "published": "2026-12-18T07:51:23.152753+00:00"
+      "published": "2026-12-18T07:51:23.152753+00:00",
+      "company": "",
+      "location": "",
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "The Core Collab: Digital Marketing Officer",
@@ -5040,53 +5142,6 @@
       "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30700639/",
       "source": "Mourjan Jeddah",
       "published": "2026-12-16T16:13:49+00:00"
-    },
-    {
-      "title": "Cloudinity : Digital Marketing & Growth Manager",
-      "url": "https://baaeed.com/remote-jobs/cloudinitysa-digital-marketing-growth-manager",
-      "source": "Baaeed",
-      "published": "2026-12-16T15:56:40+00:00"
-    },
-    {
-      "title": "أخصائي تسويق إلكتروني في جدة – حي الرويس، خبرة 5 سنوات",
-      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/28968617/",
-      "source": "Mourjan Jeddah",
-      "published": "2026-12-16T15:48:26+00:00"
-    },
-    {
-      "title": "أنطلاقة للأعمال الأدارية : مدير تسويق ومبيعات",
-      "url": "https://baaeed.com/remote-jobs/entelaka-%D9%85%D8%AF%D9%8A%D8%B1-%D8%AA%D8%B3%D9%88%D9%8A%D9%82-%D9%88%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA",
-      "source": "Baaeed",
-      "published": "2026-12-16T15:35:17+00:00"
-    },
-    {
-      "title": "مصمم دعاية وإعلان في جدة – خبرة 3 سنوات وسكن مؤمَّن",
-      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/28489338/",
-      "source": "Mourjan Jeddah",
-      "published": "2026-12-16T15:33:11+00:00"
-    },
-    {
-      "title": "موظفة تسويق إلكتروني وباريستا محترفة في جدة حي الصفا",
-      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30836376/",
-      "source": "Mourjan Jeddah",
-      "published": "2026-12-16T14:51:28+00:00"
-    },
-    {
-      "title": "مدير المبيعات والتسويق الرقمي",
-      "url": "https://forasna.com/job/p/%D9%85%D8%AF%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%AA%D8%B3%D9%88%D9%8A%D9%82-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-451121",
-      "source": "Forasna",
-      "published": "2026-12-16T14:20:56+00:00",
-      "company": "شركة غير معلنة",
-      "location": "الزيتون, EG",
-      "approximate": false,
-      "detailVerified": true,
-      "closed": false
-    },
-    {
-      "title": "مسوقة لمعرض مستلزمات النوم في جدة سوبر دوم لمدة 3 أيام",
-      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30835367/",
-      "source": "Mourjan Jeddah",
-      "published": "2026-12-16T12:09:29+00:00"
     }
   ]
 }
