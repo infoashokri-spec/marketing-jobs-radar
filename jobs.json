@@ -1,30 +1,30 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T15:29:01+00:00",
+  "generatedAt": "2026-12-31T18:39:50+00:00",
   "sources": {
     "Baaeed": {
       "ok": false,
-      "checkedAt": "2026-12-31T15:29:01+00:00",
-      "failures": 7,
+      "checkedAt": "2026-12-31T18:39:50+00:00",
+      "failures": 8,
       "lastSuccess": "2026-12-30T16:01:31+00:00"
     },
     "Mostaql": {
       "ok": false,
-      "checkedAt": "2026-12-31T15:29:01+00:00",
-      "failures": 7,
+      "checkedAt": "2026-12-31T18:39:50+00:00",
+      "failures": 8,
       "lastSuccess": "2026-12-30T16:01:31+00:00"
     },
     "WWR Marketing": {
       "ok": true,
-      "checkedAt": "2026-12-31T15:29:01+00:00",
+      "checkedAt": "2026-12-31T18:39:50+00:00",
       "failures": 0,
-      "lastSuccess": "2026-12-31T15:29:01+00:00"
+      "lastSuccess": "2026-12-31T18:39:50+00:00"
     },
     "WWR Design": {
       "ok": true,
-      "checkedAt": "2026-12-31T15:29:01+00:00",
+      "checkedAt": "2026-12-31T18:39:50+00:00",
       "failures": 0,
-      "lastSuccess": "2026-12-31T15:29:01+00:00"
+      "lastSuccess": "2026-12-31T18:39:50+00:00"
     },
     "Himalayas": {
       "ok": true,
@@ -40,26 +40,25 @@
     },
     "Scale Army": {
       "ok": true,
-      "checkedAt": "2026-12-31T15:29:01+00:00",
+      "checkedAt": "2026-12-31T18:39:50+00:00",
       "failures": 0,
-      "lastSuccess": "2026-12-31T15:29:01+00:00"
+      "lastSuccess": "2026-12-31T18:39:50+00:00"
     },
     "Mourjan Jeddah": {
       "ok": true,
-      "checkedAt": "2026-12-31T15:29:01+00:00",
+      "checkedAt": "2026-12-31T18:39:50+00:00",
       "failures": 0,
-      "lastSuccess": "2026-12-31T15:29:01+00:00"
+      "lastSuccess": "2026-12-31T18:39:50+00:00"
     },
     "Forasna": {
-      "ok": false,
-      "checkedAt": "2026-12-31T15:29:01+00:00",
-      "failures": 1,
-      "lastSuccess": "2026-12-31T10:40:05+00:00"
+      "ok": true,
+      "checkedAt": "2026-12-31T18:40:01+00:00",
+      "lastSuccess": "2026-12-31T18:40:01+00:00"
     },
     "WUZZUF Egypt": {
       "ok": true,
-      "checkedAt": "2026-12-31T15:29:11+00:00",
-      "lastSuccess": "2026-12-31T15:29:11+00:00",
+      "checkedAt": "2026-12-31T18:40:01+00:00",
+      "lastSuccess": "2026-12-31T18:40:01+00:00",
       "observed": {
         "xm4cmvx4izji": "2026-12-27T20:34:55+00:00",
         "hxqqyblys8qf": "2026-12-27T20:34:55+00:00",
@@ -377,8 +376,8 @@
     },
     "WUZZUF Saudi": {
       "ok": true,
-      "checkedAt": "2026-12-31T15:29:11+00:00",
-      "lastSuccess": "2026-12-31T15:29:11+00:00",
+      "checkedAt": "2026-12-31T18:40:01+00:00",
+      "lastSuccess": "2026-12-31T18:40:01+00:00",
       "observed": {
         "hqmjk9jijw72": "2026-12-27T20:34:55+00:00",
         "ey7qkk16tz0i": "2026-12-27T20:34:55+00:00",
@@ -390,21 +389,21 @@
       "method": "sitemap"
     },
     "Bayt": {
-      "ok": false,
-      "checkedAt": "2026-12-31T10:40:05+00:00",
-      "lastSuccess": "2026-12-31T02:34:32+00:00",
+      "ok": true,
+      "checkedAt": "2026-12-31T18:40:01+00:00",
+      "lastSuccess": "2026-12-31T18:40:01+00:00",
       "checks": [
         {
           "path": "main",
-          "reason": "http_403",
-          "dated": 0,
-          "matched": 0
+          "reason": "ok",
+          "dated": 18,
+          "matched": 10
         }
       ]
     },
     "Bayt Managers": {
       "ok": false,
-      "checkedAt": "2026-12-31T10:40:05+00:00",
+      "checkedAt": "2026-12-31T18:40:01+00:00",
       "lastSuccess": "2026-12-31T02:34:32+00:00",
       "checks": [
         {
@@ -417,8 +416,8 @@
     },
     "Bayt Saudi": {
       "ok": true,
-      "checkedAt": "2026-12-31T10:40:05+00:00",
-      "lastSuccess": "2026-12-31T10:40:05+00:00",
+      "checkedAt": "2026-12-31T18:40:01+00:00",
+      "lastSuccess": "2026-12-31T18:40:01+00:00",
       "checks": [
         {
           "path": "main",
@@ -429,7 +428,7 @@
         {
           "path": "digital",
           "reason": "ok",
-          "dated": 16,
+          "dated": 14,
           "matched": 5
         },
         {
@@ -449,16 +448,22 @@
     },
     "Sabbar": {
       "ok": true,
-      "checkedAt": "2026-12-31T10:40:05+00:00",
-      "lastSuccess": "2026-12-31T10:40:05+00:00"
+      "checkedAt": "2026-12-31T18:40:01+00:00",
+      "lastSuccess": "2026-12-31T18:40:01+00:00"
     },
     "Tars": {
-      "ok": false,
-      "checkedAt": "2026-12-31T10:40:05+00:00",
-      "lastSuccess": "2026-12-27T08:44:19+00:00"
+      "ok": true,
+      "checkedAt": "2026-12-31T18:40:01+00:00",
+      "lastSuccess": "2026-12-31T18:40:01+00:00"
     }
   },
   "jobs": [
+    {
+      "title": "مسؤولة مبيعات لدى وكالة إعلانية في جدة – خبرة في المبيعات",
+      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30921844/",
+      "source": "Mourjan Jeddah",
+      "published": "2026-12-31T15:44:54+00:00"
+    },
     {
       "title": "Graphic Designer - inVision",
       "url": "https://himalayas.app/companies/indrive/jobs/graphic-designer-invision",
@@ -493,13 +498,13 @@
       "title": "رئيس قسم التسويق (الرياض)",
       "url": "https://www.bayt.com/ar/saudi-arabia/jobs/head-of-marketing-riyadh-5522964/",
       "source": "Bayt Saudi",
-      "published": "2026-12-31T06:39:36.749051+00:00",
+      "published": "2026-12-31T06:39:28.333568+00:00",
       "company": "Michael Page",
       "location": "الرياض، السعودية",
       "approximate": true,
       "detailVerified": false,
       "closed": false,
-      "listedAt": "2026-12-31T10:39:36.749051+00:00"
+      "listedAt": "2026-12-31T18:39:28.333568+00:00"
     },
     {
       "title": "Marketing Communications Manager Egyptian Tabletop Trading Company Giza",
@@ -825,6 +830,18 @@
       "published": "2026-12-29T18:59:52+00:00"
     },
     {
+      "title": "مدير تسويق المؤثرين (متحدث بالعربية)",
+      "url": "https://www.bayt.com/ar/uae/jobs/influencer-marketing-manager-arabic-speaker-5522564/",
+      "source": "Bayt",
+      "published": "2026-12-29T18:39:29.439006+00:00",
+      "company": "Altara LLC FZ",
+      "location": "دبي، الإمارات",
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false,
+      "listedAt": "2026-12-31T18:39:29.439006+00:00"
+    },
+    {
       "title": "تصميم غلاف كتاب مع خلفية الكتاب",
       "url": "https://mostaql.com/go/1289046",
       "source": "Mostaql",
@@ -925,18 +942,6 @@
       "url": "https://baaeed.com/remote-jobs/rakhaakitchens-tiktok-media-buyer",
       "source": "Baaeed",
       "published": "2026-12-29T13:28:04+00:00"
-    },
-    {
-      "title": "مدير تسويق المؤثرين (متحدث بالعربية)",
-      "url": "https://www.bayt.com/ar/uae/jobs/influencer-marketing-manager-arabic-speaker-5522564/",
-      "source": "Bayt Managers",
-      "published": "2026-12-29T11:51:42.682043+00:00",
-      "company": "Altara LLC FZ",
-      "location": "دبي، الإمارات",
-      "approximate": true,
-      "detailVerified": false,
-      "closed": false,
-      "listedAt": "2026-12-31T02:33:59.353897+00:00"
     },
     {
       "title": "موظف مبيعات وتسويق في فندق بجدة – حي الأندلس، خبرة 5 سنوات",
@@ -1043,6 +1048,18 @@
       "listedAt": "2026-12-30T22:00:58.456424+00:00"
     },
     {
+      "title": "مدير تسويق",
+      "url": "https://www.bayt.com/ar/uae/jobs/marketing-manager-5522217/",
+      "source": "Bayt",
+      "published": "2026-12-28T18:39:29.439006+00:00",
+      "company": "Al Futtaim Group",
+      "location": "دبي، الإمارات",
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false,
+      "listedAt": "2026-12-31T18:39:29.439006+00:00"
+    },
+    {
       "title": "AI-Driven Social Media Manager",
       "url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/d2529356-c450-4e78-a05e-d663c0b93a05",
       "source": "Scale Army",
@@ -1058,7 +1075,12 @@
       "title": "مسؤول تسويق الكتروني",
       "url": "https://forasna.com/job/p/%D9%85%D8%B3%D8%A4%D9%88%D9%84-%D8%AA%D8%B3%D9%88%D9%8A%D9%82-%D8%A7%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D8%A7%D9%8A%D8%AC%D9%8A%D8%A8%D8%AA-%D9%84%D9%84%D9%87%D9%86%D8%AF%D8%B3%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9-452368",
       "source": "Forasna",
-      "published": "2026-12-28T16:00:26.622972+00:00"
+      "published": "2026-12-28T16:00:26.622972+00:00",
+      "company": "",
+      "location": "",
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "أخصائي تسويق إلكتروني في جدة – الأولوية للسعوديين",
@@ -1071,18 +1093,6 @@
       "url": "https://weworkremotely.com/remote-jobs/serpnames-com-marketing-partner-facebook-google-ads",
       "source": "WWR Marketing",
       "published": "2026-12-28T12:40:32+00:00"
-    },
-    {
-      "title": "مدير تسويق",
-      "url": "https://www.bayt.com/ar/uae/jobs/marketing-manager-5522217/",
-      "source": "Bayt Managers",
-      "published": "2026-12-28T11:47:04.952129+00:00",
-      "company": "Al Futtaim Group",
-      "location": "دبي، الإمارات",
-      "approximate": true,
-      "detailVerified": false,
-      "closed": false,
-      "listedAt": "2026-12-31T02:33:59.353897+00:00"
     },
     {
       "title": "Easy Supply : أخصائي إدارة وتهيئة متاجر Zid وحملات Google Ads",
@@ -1218,7 +1228,7 @@
       "approximate": true,
       "detailVerified": false,
       "closed": false,
-      "listedAt": "2026-12-31T10:39:36.749051+00:00"
+      "listedAt": "2026-12-31T18:39:28.333568+00:00"
     },
     {
       "title": "مسوق بصري",
@@ -3745,7 +3755,7 @@
       "approximate": true,
       "detailVerified": false,
       "closed": false,
-      "listedAt": "2026-12-31T10:39:36.749051+00:00"
+      "listedAt": "2026-12-31T18:39:28.333568+00:00"
     },
     {
       "title": "Marketing & Communications Manager",
@@ -3757,7 +3767,7 @@
       "approximate": true,
       "detailVerified": false,
       "closed": false,
-      "listedAt": "2026-12-31T10:39:36.749051+00:00"
+      "listedAt": "2026-12-31T18:39:28.333568+00:00"
     },
     {
       "title": "تصميم كشك",
@@ -4097,7 +4107,12 @@
       "title": "مدير تسويق - marketing manager",
       "url": "https://forasna.com/job/p/%D9%85%D8%AF%D9%8A%D8%B1-%D8%AA%D8%B3%D9%88%D9%8A%D9%82-marketing-manager-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%D8%A9-%D9%84%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D8%B1%D9%82%D9%8A%D8%A9-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-451958",
       "source": "Forasna",
-      "published": "2026-12-23T23:54:58.954849+00:00"
+      "published": "2026-12-23T23:54:58.954849+00:00",
+      "company": "",
+      "location": "",
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "Middle SEO Specialist | Partner Company",
@@ -4276,7 +4291,12 @@
       "title": "أخصائي التجارة الإلكترونية والمبيعات عبر المنصات - Senior E-Commerce Marketplaces Specialist",
       "url": "https://forasna.com/job/p/%D8%A3%D8%AE%D8%B5%D8%A7%D8%A6%D9%8A-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA-%D8%B9%D8%A8%D8%B1-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D8%A7%D8%AA-Senior-E-Commerce-Marketplaces-Specialist-EGY-4-PST-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9-451877",
       "source": "Forasna",
-      "published": "2026-12-23T02:20:46.136705+00:00"
+      "published": "2026-12-23T02:20:46.136705+00:00",
+      "company": "",
+      "location": "",
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "Senior Director, Paid Social",
@@ -4381,6 +4401,18 @@
       "published": "2026-12-22T21:00:21+00:00"
     },
     {
+      "title": "مدير تسويق",
+      "url": "https://www.bayt.com/ar/kuwait/jobs/marketing-manager-5520822/",
+      "source": "Bayt",
+      "published": "2026-12-22T18:39:29.439006+00:00",
+      "company": "SOS HR Solutions",
+      "location": "الكويت، الكويت",
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false,
+      "listedAt": "2026-12-31T18:39:29.439006+00:00"
+    },
+    {
       "title": "مطلوب مونتاج إبداعي لسلسلة مقاطع قصيرة (رييلز)",
       "url": "https://mostaql.com/go/1300407",
       "source": "Mostaql",
@@ -4432,18 +4464,6 @@
       "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30870291/",
       "source": "Mourjan Jeddah",
       "published": "2026-12-22T11:44:49+00:00"
-    },
-    {
-      "title": "مدير تسويق",
-      "url": "https://www.bayt.com/ar/kuwait/jobs/marketing-manager-5520822/",
-      "source": "Bayt Managers",
-      "published": "2026-12-22T10:47:04.952129+00:00",
-      "company": "SOS HR Solutions",
-      "location": "الكويت، الكويت",
-      "approximate": true,
-      "detailVerified": false,
-      "closed": false,
-      "listedAt": "2026-12-31T02:33:59.353897+00:00"
     },
     {
       "title": "أخصائي خدمات حكومية إلكترونية وتسويق في جدة - الحمراء",
@@ -4557,6 +4577,18 @@
       "published": "2026-12-21T20:39:20+00:00"
     },
     {
+      "title": "مدير تسويق",
+      "url": "https://www.bayt.com/ar/kuwait/jobs/marketing-manager-5520502/",
+      "source": "Bayt",
+      "published": "2026-12-21T18:39:29.439006+00:00",
+      "company": "Goblend",
+      "location": "الكويت",
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false,
+      "listedAt": "2026-12-31T18:39:29.439006+00:00"
+    },
+    {
       "title": "عمل من المنزل في تسويق المنتجات بجدة – الروابي بنظام عمولة",
       "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30866010/",
       "source": "Mourjan Jeddah",
@@ -4585,18 +4617,6 @@
       "url": "https://weworkremotely.com/remote-jobs/halo-collar-copywriter",
       "source": "WWR Marketing",
       "published": "2026-12-21T11:51:24+00:00"
-    },
-    {
-      "title": "مدير تسويق",
-      "url": "https://www.bayt.com/ar/kuwait/jobs/marketing-manager-5520502/",
-      "source": "Bayt Managers",
-      "published": "2026-12-21T10:47:04.952129+00:00",
-      "company": "Goblend",
-      "location": "الكويت",
-      "approximate": true,
-      "detailVerified": false,
-      "closed": false,
-      "listedAt": "2026-12-31T02:33:59.353897+00:00"
     },
     {
       "title": "5 مسوقات للعمل من المنزل – تسويق منتجات طبيعية بالعمولة",
@@ -4722,6 +4742,42 @@
       "published": "2026-12-20T19:30:41+00:00"
     },
     {
+      "title": "مدير تسويق",
+      "url": "https://www.bayt.com/ar/qatar/jobs/marketing-manager-5520276/",
+      "source": "Bayt",
+      "published": "2026-12-20T18:39:29.439006+00:00",
+      "company": "",
+      "location": "الدوحة، قطر",
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false,
+      "listedAt": "2026-12-31T18:39:29.439006+00:00"
+    },
+    {
+      "title": "مدير تسويق أول",
+      "url": "https://www.bayt.com/ar/qatar/jobs/senior-marketing-director-5520309/",
+      "source": "Bayt",
+      "published": "2026-12-20T18:39:29.439006+00:00",
+      "company": "Assets Group",
+      "location": "قطر",
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false,
+      "listedAt": "2026-12-31T18:39:29.439006+00:00"
+    },
+    {
+      "title": "مدير تسويق",
+      "url": "https://www.bayt.com/ar/saudi-arabia/jobs/%D9%85%D8%AF%D9%8A%D8%B1-%D8%AA%D8%B3%D9%88%D9%8A%D9%82-5520287/",
+      "source": "Bayt Saudi",
+      "published": "2026-12-20T18:39:28.333568+00:00",
+      "company": "Twj Co",
+      "location": "بريدة، السعودية",
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false,
+      "listedAt": "2026-12-31T18:39:28.333568+00:00"
+    },
+    {
       "title": "Media Buyer محترف في التجارة الإلكترونية (E-commerce)",
       "url": "https://mostaql.com/go/1300037",
       "source": "Mostaql",
@@ -4786,42 +4842,6 @@
       "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30858471/",
       "source": "Mourjan Jeddah",
       "published": "2026-12-20T11:53:10+00:00"
-    },
-    {
-      "title": "مدير تسويق أول",
-      "url": "https://www.bayt.com/ar/qatar/jobs/senior-marketing-director-5520309/",
-      "source": "Bayt Managers",
-      "published": "2026-12-20T10:47:04.952129+00:00",
-      "company": "Assets Group",
-      "location": "قطر",
-      "approximate": true,
-      "detailVerified": false,
-      "closed": false,
-      "listedAt": "2026-12-31T02:33:59.353897+00:00"
-    },
-    {
-      "title": "مدير تسويق",
-      "url": "https://www.bayt.com/ar/saudi-arabia/jobs/%D9%85%D8%AF%D9%8A%D8%B1-%D8%AA%D8%B3%D9%88%D9%8A%D9%82-5520287/",
-      "source": "Bayt Saudi",
-      "published": "2026-12-20T10:39:36.749051+00:00",
-      "company": "Twj Co",
-      "location": "بريدة، السعودية",
-      "approximate": true,
-      "detailVerified": false,
-      "closed": false,
-      "listedAt": "2026-12-31T10:39:36.749051+00:00"
-    },
-    {
-      "title": "مدير تسويق",
-      "url": "https://www.bayt.com/ar/qatar/jobs/marketing-manager-5520276/",
-      "source": "Bayt Managers",
-      "published": "2026-12-20T07:51:42.682043+00:00",
-      "company": "",
-      "location": "الدوحة، قطر",
-      "approximate": true,
-      "detailVerified": false,
-      "closed": false,
-      "listedAt": "2026-12-31T02:33:59.353897+00:00"
     },
     {
       "title": "أخصائي تسويق",
@@ -4937,22 +4957,22 @@
       "published": "2026-12-18T19:48:52+00:00"
     },
     {
+      "title": "مطلوب خبير تسويق ونمو متاجر إلكترونية لإدارة التسويق بشكل متكامل",
+      "url": "https://mostaql.com/go/1299721",
+      "source": "Mostaql",
+      "published": "2026-12-18T18:42:17+00:00"
+    },
+    {
       "title": "مدير تسويق",
       "url": "https://www.bayt.com/ar/uae/jobs/marketing-manager-no-visa-provided-5519065/",
-      "source": "Bayt Managers",
-      "published": "2026-12-18T18:55:58.723079+00:00",
+      "source": "Bayt",
+      "published": "2026-12-18T18:39:29.439006+00:00",
       "company": "Easy Solutions L.L.C-FZ",
       "location": "دبي، الإمارات",
       "approximate": true,
       "detailVerified": false,
       "closed": false,
-      "listedAt": "2026-12-31T02:33:59.353897+00:00"
-    },
-    {
-      "title": "مطلوب خبير تسويق ونمو متاجر إلكترونية لإدارة التسويق بشكل متكامل",
-      "url": "https://mostaql.com/go/1299721",
-      "source": "Mostaql",
-      "published": "2026-12-18T18:42:17+00:00"
+      "listedAt": "2026-12-31T18:39:29.439006+00:00"
     },
     {
       "title": "Tithely: Marketing Coordinator",
@@ -5054,7 +5074,12 @@
       "title": "Media Buyer & Digital Marketing Specialist - ﻣﯾدﯾﺎ باير أخصائى تسويق إلكترونى",
       "url": "https://forasna.com/job/p/Media-Buyer-ampamp-Digital-Marketing-Specialist-%EF%BB%A3%EF%AF%BE%D8%AF%EF%AF%BE%EF%BA%8E-%D8%A8%D8%A7%D9%8A%D8%B1-%D8%A3%D8%AE%D8%B5%D8%A7%D8%A6%D9%89-%D8%AA%D8%B3%D9%88%D9%8A%D9%82-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%89-%D8%A7%D9%84%D9%81%D8%A4%D8%A7%D8%AF-%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7-%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-451294",
       "source": "Forasna",
-      "published": "2026-12-18T07:51:23.152753+00:00"
+      "published": "2026-12-18T07:51:23.152753+00:00",
+      "company": "",
+      "location": "",
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "The Core Collab: Digital Marketing Officer",
@@ -5097,48 +5122,6 @@
       "detailVerified": false,
       "closed": false,
       "listedAt": "2026-12-31T02:33:59.353897+00:00"
-    },
-    {
-      "title": "تصميم معماري متكامل لفيلا",
-      "url": "https://mostaql.com/go/1299546",
-      "source": "Mostaql",
-      "published": "2026-12-17T18:19:10+00:00"
-    },
-    {
-      "title": "تصميم 3 منتجات",
-      "url": "https://mostaql.com/go/1299540",
-      "source": "Mostaql",
-      "published": "2026-12-17T17:35:31+00:00"
-    },
-    {
-      "title": "تصميم أثاث و اختيار ألوان الديكورات",
-      "url": "https://mostaql.com/go/1299526",
-      "source": "Mostaql",
-      "published": "2026-12-17T17:12:06+00:00"
-    },
-    {
-      "title": "خبير متجر سلة في السعودية – شحن وتغليف ومراقبة المخزون",
-      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30843156/",
-      "source": "Mourjan Jeddah",
-      "published": "2026-12-17T16:50:29+00:00"
-    },
-    {
-      "title": "مطلوب مسوق رقمي محترف لإدارة الحملات الإعلانية وتحليل الأداء",
-      "url": "https://mostaql.com/go/1299532",
-      "source": "Mostaql",
-      "published": "2026-12-17T16:09:28+00:00"
-    },
-    {
-      "title": "garden3d: Head of Marketing & Communications",
-      "url": "https://weworkremotely.com/remote-jobs/garden3d-head-of-marketing-communications-1",
-      "source": "WWR Marketing",
-      "published": "2026-12-17T16:06:01+00:00"
-    },
-    {
-      "title": "مفلح الحربي : أخصائية مبيعات وتسويق إلكتروني",
-      "url": "https://baaeed.com/remote-jobs/alha-rbi-%D8%A3%D8%AE%D8%B5%D8%A7%D8%A6%D9%8A%D8%A9-%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA-%D9%88%D8%AA%D8%B3%D9%88%D9%8A%D9%82-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A",
-      "source": "Baaeed",
-      "published": "2026-12-17T15:59:00+00:00"
     }
   ]
 }
