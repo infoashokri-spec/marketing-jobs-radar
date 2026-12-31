@@ -1,64 +1,65 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T10:39:54+00:00",
+  "generatedAt": "2026-12-31T15:29:01+00:00",
   "sources": {
     "Baaeed": {
       "ok": false,
-      "checkedAt": "2026-12-31T10:39:54+00:00",
-      "failures": 6,
+      "checkedAt": "2026-12-31T15:29:01+00:00",
+      "failures": 7,
       "lastSuccess": "2026-12-30T16:01:31+00:00"
     },
     "Mostaql": {
       "ok": false,
-      "checkedAt": "2026-12-31T10:39:54+00:00",
-      "failures": 6,
+      "checkedAt": "2026-12-31T15:29:01+00:00",
+      "failures": 7,
       "lastSuccess": "2026-12-30T16:01:31+00:00"
     },
     "WWR Marketing": {
       "ok": true,
-      "checkedAt": "2026-12-31T10:39:54+00:00",
+      "checkedAt": "2026-12-31T15:29:01+00:00",
       "failures": 0,
-      "lastSuccess": "2026-12-31T10:39:54+00:00"
+      "lastSuccess": "2026-12-31T15:29:01+00:00"
     },
     "WWR Design": {
       "ok": true,
-      "checkedAt": "2026-12-31T10:39:54+00:00",
+      "checkedAt": "2026-12-31T15:29:01+00:00",
       "failures": 0,
-      "lastSuccess": "2026-12-31T10:39:54+00:00"
+      "lastSuccess": "2026-12-31T15:29:01+00:00"
     },
     "Himalayas": {
       "ok": true,
-      "checkedAt": "2026-12-30T11:22:09+00:00",
+      "checkedAt": "2026-12-31T15:29:01+00:00",
       "failures": 0,
-      "lastSuccess": "2026-12-30T11:22:09+00:00"
+      "lastSuccess": "2026-12-31T15:29:01+00:00"
     },
     "Remotive": {
       "ok": true,
-      "checkedAt": "2026-12-31T06:53:06+00:00",
+      "checkedAt": "2026-12-31T15:29:01+00:00",
       "failures": 0,
-      "lastSuccess": "2026-12-31T06:53:06+00:00"
+      "lastSuccess": "2026-12-31T15:29:01+00:00"
     },
     "Scale Army": {
       "ok": true,
-      "checkedAt": "2026-12-31T10:39:54+00:00",
+      "checkedAt": "2026-12-31T15:29:01+00:00",
       "failures": 0,
-      "lastSuccess": "2026-12-31T10:39:54+00:00"
+      "lastSuccess": "2026-12-31T15:29:01+00:00"
     },
     "Mourjan Jeddah": {
       "ok": true,
-      "checkedAt": "2026-12-31T10:39:54+00:00",
+      "checkedAt": "2026-12-31T15:29:01+00:00",
       "failures": 0,
-      "lastSuccess": "2026-12-31T10:39:54+00:00"
+      "lastSuccess": "2026-12-31T15:29:01+00:00"
     },
     "Forasna": {
-      "ok": true,
-      "checkedAt": "2026-12-31T10:40:05+00:00",
+      "ok": false,
+      "checkedAt": "2026-12-31T15:29:01+00:00",
+      "failures": 1,
       "lastSuccess": "2026-12-31T10:40:05+00:00"
     },
     "WUZZUF Egypt": {
       "ok": true,
-      "checkedAt": "2026-12-31T10:40:05+00:00",
-      "lastSuccess": "2026-12-31T10:40:05+00:00",
+      "checkedAt": "2026-12-31T15:29:11+00:00",
+      "lastSuccess": "2026-12-31T15:29:11+00:00",
       "observed": {
         "xm4cmvx4izji": "2026-12-27T20:34:55+00:00",
         "hxqqyblys8qf": "2026-12-27T20:34:55+00:00",
@@ -376,8 +377,8 @@
     },
     "WUZZUF Saudi": {
       "ok": true,
-      "checkedAt": "2026-12-31T10:40:05+00:00",
-      "lastSuccess": "2026-12-31T10:40:05+00:00",
+      "checkedAt": "2026-12-31T15:29:11+00:00",
+      "lastSuccess": "2026-12-31T15:29:11+00:00",
       "observed": {
         "hqmjk9jijw72": "2026-12-27T20:34:55+00:00",
         "ey7qkk16tz0i": "2026-12-27T20:34:55+00:00",
@@ -458,6 +459,36 @@
     }
   },
   "jobs": [
+    {
+      "title": "Graphic Designer - inVision",
+      "url": "https://himalayas.app/companies/indrive/jobs/graphic-designer-invision",
+      "source": "Himalayas",
+      "published": "2026-12-31T15:18:40+00:00"
+    },
+    {
+      "title": "Analista Jurídico (Cadastro) - SEM OAB",
+      "url": "https://himalayas.app/companies/lbca-lee-brock-camargo-advogados/jobs/analista-juridico-cadastro-sem-oab",
+      "source": "Himalayas",
+      "published": "2026-12-31T13:42:36+00:00"
+    },
+    {
+      "title": "Community & Content Manager",
+      "url": "https://himalayas.app/companies/freebird-club/jobs/community-content-manager-2585217379",
+      "source": "Himalayas",
+      "published": "2026-12-31T13:20:50+00:00"
+    },
+    {
+      "title": "Senior Product Marketing Manager (m/f/d)",
+      "url": "https://himalayas.app/companies/meisterlabs-software-gmbh/jobs/senior-product-marketing-manager-m-f-d",
+      "source": "Himalayas",
+      "published": "2026-12-31T13:08:30+00:00"
+    },
+    {
+      "title": "Graphic Designer (KGM)",
+      "url": "https://himalayas.app/companies/rma-group-company-limited/jobs/graphic-designer-kgm",
+      "source": "Himalayas",
+      "published": "2026-12-31T13:02:03+00:00"
+    },
     {
       "title": "رئيس قسم التسويق (الرياض)",
       "url": "https://www.bayt.com/ar/saudi-arabia/jobs/head-of-marketing-riyadh-5522964/",
@@ -1027,12 +1058,7 @@
       "title": "مسؤول تسويق الكتروني",
       "url": "https://forasna.com/job/p/%D9%85%D8%B3%D8%A4%D9%88%D9%84-%D8%AA%D8%B3%D9%88%D9%8A%D9%82-%D8%A7%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D8%A7%D9%8A%D8%AC%D9%8A%D8%A8%D8%AA-%D9%84%D9%84%D9%87%D9%86%D8%AF%D8%B3%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9-452368",
       "source": "Forasna",
-      "published": "2026-12-28T16:00:26.622972+00:00",
-      "company": "",
-      "location": "",
-      "approximate": true,
-      "detailVerified": false,
-      "closed": false
+      "published": "2026-12-28T16:00:26.622972+00:00"
     },
     {
       "title": "أخصائي تسويق إلكتروني في جدة – الأولوية للسعوديين",
@@ -4071,12 +4097,7 @@
       "title": "مدير تسويق - marketing manager",
       "url": "https://forasna.com/job/p/%D9%85%D8%AF%D9%8A%D8%B1-%D8%AA%D8%B3%D9%88%D9%8A%D9%82-marketing-manager-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%D8%A9-%D9%84%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D8%B1%D9%82%D9%8A%D8%A9-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-451958",
       "source": "Forasna",
-      "published": "2026-12-23T23:54:58.954849+00:00",
-      "company": "",
-      "location": "",
-      "approximate": true,
-      "detailVerified": false,
-      "closed": false
+      "published": "2026-12-23T23:54:58.954849+00:00"
     },
     {
       "title": "Middle SEO Specialist | Partner Company",
@@ -4255,12 +4276,7 @@
       "title": "أخصائي التجارة الإلكترونية والمبيعات عبر المنصات - Senior E-Commerce Marketplaces Specialist",
       "url": "https://forasna.com/job/p/%D8%A3%D8%AE%D8%B5%D8%A7%D8%A6%D9%8A-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA-%D8%B9%D8%A8%D8%B1-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D8%A7%D8%AA-Senior-E-Commerce-Marketplaces-Specialist-EGY-4-PST-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9-451877",
       "source": "Forasna",
-      "published": "2026-12-23T02:20:46.136705+00:00",
-      "company": "",
-      "location": "",
-      "approximate": true,
-      "detailVerified": false,
-      "closed": false
+      "published": "2026-12-23T02:20:46.136705+00:00"
     },
     {
       "title": "Senior Director, Paid Social",
@@ -5038,12 +5054,7 @@
       "title": "Media Buyer & Digital Marketing Specialist - ﻣﯾدﯾﺎ باير أخصائى تسويق إلكترونى",
       "url": "https://forasna.com/job/p/Media-Buyer-ampamp-Digital-Marketing-Specialist-%EF%BB%A3%EF%AF%BE%D8%AF%EF%AF%BE%EF%BA%8E-%D8%A8%D8%A7%D9%8A%D8%B1-%D8%A3%D8%AE%D8%B5%D8%A7%D8%A6%D9%89-%D8%AA%D8%B3%D9%88%D9%8A%D9%82-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%89-%D8%A7%D9%84%D9%81%D8%A4%D8%A7%D8%AF-%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7-%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-451294",
       "source": "Forasna",
-      "published": "2026-12-18T07:51:23.152753+00:00",
-      "company": "",
-      "location": "",
-      "approximate": true,
-      "detailVerified": false,
-      "closed": false
+      "published": "2026-12-18T07:51:23.152753+00:00"
     },
     {
       "title": "The Core Collab: Digital Marketing Officer",
@@ -5128,60 +5139,6 @@
       "url": "https://baaeed.com/remote-jobs/alha-rbi-%D8%A3%D8%AE%D8%B5%D8%A7%D8%A6%D9%8A%D8%A9-%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA-%D9%88%D8%AA%D8%B3%D9%88%D9%8A%D9%82-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A",
       "source": "Baaeed",
       "published": "2026-12-17T15:59:00+00:00"
-    },
-    {
-      "title": "مطلوب مصمم UI/UX لتطبيق تواصل اجتماعي وغرف صوتيه",
-      "url": "https://mostaql.com/go/1299527",
-      "source": "Mostaql",
-      "published": "2026-12-17T15:28:19+00:00"
-    },
-    {
-      "title": "Graphic Designer (Contract)",
-      "url": "https://himalayas.app/companies/pepper-construction/jobs/graphic-designer-contract",
-      "source": "Himalayas",
-      "published": "2026-12-17T15:15:30+00:00"
-    },
-    {
-      "title": "Digital Marketing Specialist - AI & Automation",
-      "url": "https://himalayas.app/companies/legalmatch-com/jobs/digital-marketing-specialist-ai-automation",
-      "source": "Himalayas",
-      "published": "2026-12-17T15:08:52+00:00"
-    },
-    {
-      "title": "Senior EMEA Marketing Manager",
-      "url": "https://himalayas.app/companies/flare-io/jobs/senior-emea-marketing-manager",
-      "source": "Himalayas",
-      "published": "2026-12-17T15:05:27+00:00"
-    },
-    {
-      "title": "Head of Global Downstream Marketing- Fertility Solutions",
-      "url": "https://himalayas.app/companies/coopercompanies/jobs/head-of-global-downstream-marketing-fertility-solutions",
-      "source": "Himalayas",
-      "published": "2026-12-17T15:03:59+00:00"
-    },
-    {
-      "title": "Director, Product Marketing - Portfolio",
-      "url": "https://himalayas.app/companies/outreach-io/jobs/director-product-marketing-portfolio",
-      "source": "Himalayas",
-      "published": "2026-12-17T14:49:33+00:00"
-    },
-    {
-      "title": "تصميم شعار مؤسسة فاعل خير",
-      "url": "https://mostaql.com/go/1299349",
-      "source": "Mostaql",
-      "published": "2026-12-17T14:20:27+00:00"
-    },
-    {
-      "title": "SEO and Partnerships Lead",
-      "url": "https://himalayas.app/companies/awesome-solutions/jobs/marketing-and-partnerships-manager",
-      "source": "Himalayas",
-      "published": "2026-12-17T14:19:44+00:00"
-    },
-    {
-      "title": "متجر واو تريند Wow Trend : أخصائية إدارة وتشغيل متاجر شوبيفاي",
-      "url": "https://baaeed.com/remote-jobs/wowtrend-store-%D8%A3%D8%AE%D8%B5%D8%A7%D8%A6%D9%8A%D8%A9-%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D9%88%D8%AA%D8%B4%D8%BA%D9%8A%D9%84-%D9%85%D8%AA%D8%A7%D8%AC%D8%B1-%D8%B4%D9%88%D8%A8%D9%8A%D9%81%D8%A7%D9%8A",
-      "source": "Baaeed",
-      "published": "2026-12-17T11:32:00+00:00"
     }
   ]
 }
