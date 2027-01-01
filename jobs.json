@@ -1,30 +1,30 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T08:07:47+00:00",
+  "generatedAt": "2027-01-01T09:55:57+00:00",
   "sources": {
     "Baaeed": {
       "ok": false,
-      "checkedAt": "2027-01-01T08:07:47+00:00",
-      "failures": 12,
+      "checkedAt": "2027-01-01T09:55:57+00:00",
+      "failures": 13,
       "lastSuccess": "2026-12-30T16:01:31+00:00"
     },
     "Mostaql": {
       "ok": false,
-      "checkedAt": "2027-01-01T08:07:47+00:00",
-      "failures": 12,
+      "checkedAt": "2027-01-01T09:55:57+00:00",
+      "failures": 13,
       "lastSuccess": "2026-12-30T16:01:31+00:00"
     },
     "WWR Marketing": {
       "ok": true,
-      "checkedAt": "2027-01-01T08:07:47+00:00",
+      "checkedAt": "2027-01-01T09:55:57+00:00",
       "failures": 0,
-      "lastSuccess": "2027-01-01T08:07:47+00:00"
+      "lastSuccess": "2027-01-01T09:55:57+00:00"
     },
     "WWR Design": {
       "ok": true,
-      "checkedAt": "2027-01-01T08:07:47+00:00",
+      "checkedAt": "2027-01-01T09:55:57+00:00",
       "failures": 0,
-      "lastSuccess": "2027-01-01T08:07:47+00:00"
+      "lastSuccess": "2027-01-01T09:55:57+00:00"
     },
     "Himalayas": {
       "ok": true,
@@ -46,9 +46,9 @@
     },
     "Mourjan Jeddah": {
       "ok": true,
-      "checkedAt": "2027-01-01T08:07:47+00:00",
+      "checkedAt": "2027-01-01T09:55:57+00:00",
       "failures": 0,
-      "lastSuccess": "2027-01-01T08:07:47+00:00"
+      "lastSuccess": "2027-01-01T09:55:57+00:00"
     },
     "Forasna": {
       "ok": true,
@@ -57,8 +57,8 @@
     },
     "WUZZUF Egypt": {
       "ok": true,
-      "checkedAt": "2027-01-01T08:07:58+00:00",
-      "lastSuccess": "2027-01-01T08:07:58+00:00",
+      "checkedAt": "2027-01-01T09:56:08+00:00",
+      "lastSuccess": "2027-01-01T09:56:08+00:00",
       "observed": {
         "mfqf6ypndfrf": "2026-12-27T20:34:55+00:00",
         "wpr7js7k8j9z": "2026-12-27T20:34:55+00:00",
@@ -373,8 +373,8 @@
     },
     "WUZZUF Saudi": {
       "ok": true,
-      "checkedAt": "2027-01-01T08:07:58+00:00",
-      "lastSuccess": "2027-01-01T08:07:58+00:00",
+      "checkedAt": "2027-01-01T09:56:08+00:00",
+      "lastSuccess": "2027-01-01T09:56:08+00:00",
       "observed": {
         "innujlhjxc2r": "2026-12-27T20:34:55+00:00",
         "umsi55u2oigu": "2026-12-27T20:34:55+00:00",
@@ -1096,12 +1096,7 @@
       "title": "مسؤول تسويق الكتروني",
       "url": "https://forasna.com/job/p/%D9%85%D8%B3%D8%A4%D9%88%D9%84-%D8%AA%D8%B3%D9%88%D9%8A%D9%82-%D8%A7%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D8%A7%D9%8A%D8%AC%D9%8A%D8%A8%D8%AA-%D9%84%D9%84%D9%87%D9%86%D8%AF%D8%B3%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9-452368",
       "source": "Forasna",
-      "published": "2026-12-28T16:00:26.622972+00:00",
-      "company": "",
-      "location": "",
-      "approximate": true,
-      "detailVerified": false,
-      "closed": false
+      "published": "2026-12-28T16:00:26.622972+00:00"
     },
     {
       "title": "أخصائي تسويق إلكتروني في جدة – الأولوية للسعوديين",
@@ -4080,12 +4075,7 @@
       "title": "مدير تسويق - marketing manager",
       "url": "https://forasna.com/job/p/%D9%85%D8%AF%D9%8A%D8%B1-%D8%AA%D8%B3%D9%88%D9%8A%D9%82-marketing-manager-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%D8%A9-%D9%84%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D8%B1%D9%82%D9%8A%D8%A9-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-451958",
       "source": "Forasna",
-      "published": "2026-12-23T23:54:58.954849+00:00",
-      "company": "",
-      "location": "",
-      "approximate": true,
-      "detailVerified": false,
-      "closed": false
+      "published": "2026-12-23T23:54:58.954849+00:00"
     },
     {
       "title": "Middle SEO Specialist | Partner Company",
@@ -4264,12 +4254,7 @@
       "title": "أخصائي التجارة الإلكترونية والمبيعات عبر المنصات - Senior E-Commerce Marketplaces Specialist",
       "url": "https://forasna.com/job/p/%D8%A3%D8%AE%D8%B5%D8%A7%D8%A6%D9%8A-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA-%D8%B9%D8%A8%D8%B1-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D8%A7%D8%AA-Senior-E-Commerce-Marketplaces-Specialist-EGY-4-PST-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9-451877",
       "source": "Forasna",
-      "published": "2026-12-23T02:20:46.136705+00:00",
-      "company": "",
-      "location": "",
-      "approximate": true,
-      "detailVerified": false,
-      "closed": false
+      "published": "2026-12-23T02:20:46.136705+00:00"
     },
     {
       "title": "Senior Director, Paid Social",
