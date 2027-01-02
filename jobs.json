@@ -1,30 +1,30 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-02T06:49:07+00:00",
+  "generatedAt": "2027-01-02T11:22:47+00:00",
   "sources": {
     "Baaeed": {
-      "ok": true,
-      "checkedAt": "2027-01-02T06:49:07+00:00",
-      "failures": 0,
+      "ok": false,
+      "checkedAt": "2027-01-02T11:22:47+00:00",
+      "failures": 1,
       "lastSuccess": "2027-01-02T06:49:07+00:00"
     },
     "Mostaql": {
-      "ok": true,
-      "checkedAt": "2027-01-02T06:49:07+00:00",
-      "failures": 0,
+      "ok": false,
+      "checkedAt": "2027-01-02T11:22:47+00:00",
+      "failures": 1,
       "lastSuccess": "2027-01-02T06:49:07+00:00"
     },
     "WWR Marketing": {
       "ok": true,
-      "checkedAt": "2027-01-02T06:49:07+00:00",
+      "checkedAt": "2027-01-02T11:22:47+00:00",
       "failures": 0,
-      "lastSuccess": "2027-01-02T06:49:07+00:00"
+      "lastSuccess": "2027-01-02T11:22:47+00:00"
     },
     "WWR Design": {
       "ok": true,
-      "checkedAt": "2027-01-02T06:49:07+00:00",
+      "checkedAt": "2027-01-02T11:22:47+00:00",
       "failures": 0,
-      "lastSuccess": "2027-01-02T06:49:07+00:00"
+      "lastSuccess": "2027-01-02T11:22:47+00:00"
     },
     "Himalayas": {
       "ok": true,
@@ -40,26 +40,25 @@
     },
     "Scale Army": {
       "ok": true,
-      "checkedAt": "2027-01-02T06:49:07+00:00",
+      "checkedAt": "2027-01-02T11:22:47+00:00",
       "failures": 0,
-      "lastSuccess": "2027-01-02T06:49:07+00:00"
+      "lastSuccess": "2027-01-02T11:22:47+00:00"
     },
     "Mourjan Jeddah": {
       "ok": true,
-      "checkedAt": "2027-01-02T06:49:07+00:00",
+      "checkedAt": "2027-01-02T11:22:47+00:00",
       "failures": 0,
-      "lastSuccess": "2027-01-02T06:49:07+00:00"
+      "lastSuccess": "2027-01-02T11:22:47+00:00"
     },
     "Forasna": {
-      "ok": false,
-      "checkedAt": "2027-01-02T06:49:07+00:00",
-      "failures": 1,
-      "lastSuccess": "2027-01-02T03:23:57+00:00"
+      "ok": true,
+      "checkedAt": "2027-01-02T11:22:58+00:00",
+      "lastSuccess": "2027-01-02T11:22:58+00:00"
     },
     "WUZZUF Egypt": {
       "ok": true,
-      "checkedAt": "2027-01-02T06:49:08+00:00",
-      "lastSuccess": "2027-01-02T06:49:08+00:00",
+      "checkedAt": "2027-01-02T11:22:58+00:00",
+      "lastSuccess": "2027-01-02T11:22:58+00:00",
       "observed": {
         "zt3wgs9kqc2e": "2026-12-27T20:34:55+00:00",
         "ruuabtyo1bsa": "2026-12-27T20:34:55+00:00",
@@ -366,8 +365,8 @@
     },
     "WUZZUF Saudi": {
       "ok": true,
-      "checkedAt": "2027-01-02T06:49:08+00:00",
-      "lastSuccess": "2027-01-02T06:49:08+00:00",
+      "checkedAt": "2027-01-02T11:22:58+00:00",
+      "lastSuccess": "2027-01-02T11:22:58+00:00",
       "observed": {
         "innujlhjxc2r": "2026-12-27T20:34:55+00:00",
         "umsi55u2oigu": "2026-12-27T20:34:55+00:00",
@@ -378,7 +377,7 @@
     },
     "Bayt": {
       "ok": false,
-      "checkedAt": "2027-01-02T03:23:57+00:00",
+      "checkedAt": "2027-01-02T11:22:58+00:00",
       "lastSuccess": "2027-01-01T22:42:03+00:00",
       "checks": [
         {
@@ -391,7 +390,7 @@
     },
     "Bayt Managers": {
       "ok": false,
-      "checkedAt": "2027-01-02T03:23:57+00:00",
+      "checkedAt": "2027-01-02T11:22:58+00:00",
       "lastSuccess": "2026-12-31T02:34:32+00:00",
       "checks": [
         {
@@ -404,7 +403,7 @@
     },
     "Bayt Saudi": {
       "ok": false,
-      "checkedAt": "2027-01-02T03:23:57+00:00",
+      "checkedAt": "2027-01-02T11:22:58+00:00",
       "lastSuccess": "2027-01-01T22:42:03+00:00",
       "checks": [
         {
@@ -436,16 +435,39 @@
     },
     "Sabbar": {
       "ok": true,
-      "checkedAt": "2027-01-02T03:23:57+00:00",
-      "lastSuccess": "2027-01-02T03:23:57+00:00"
+      "checkedAt": "2027-01-02T11:22:58+00:00",
+      "lastSuccess": "2027-01-02T11:22:58+00:00"
     },
     "Tars": {
       "ok": true,
-      "checkedAt": "2027-01-02T03:23:57+00:00",
-      "lastSuccess": "2027-01-02T03:23:57+00:00"
+      "checkedAt": "2027-01-02T11:22:58+00:00",
+      "lastSuccess": "2027-01-02T11:22:58+00:00"
     }
   },
   "jobs": [
+    {
+      "title": "مجتمع تسويق وريادة أعمال في جدة – تبادل أفكار وخبرات",
+      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30751863/",
+      "source": "Mourjan Jeddah",
+      "published": "2027-01-02T11:06:46+00:00"
+    },
+    {
+      "title": "مسؤوله مبيعات وتسويق الكتروني (اناث)",
+      "url": "https://forasna.com/job/p/%D9%85%D8%B3%D8%A4%D9%88%D9%84%D9%87-%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA-%D9%88%D8%AA%D8%B3%D9%88%D9%8A%D9%82-%D8%A7%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D8%A7%D9%86%D8%A7%D8%AB-%D9%85%D9%8A%D8%AF%D9%84-%D8%A3%D9%8A%D8%B3%D8%AA-%D8%AA%D8%B1%D9%8A%D8%AF%D9%86%D8%AC-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-452690",
+      "source": "Forasna",
+      "published": "2027-01-02T10:22:17.921372+00:00",
+      "company": "",
+      "location": "",
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
+    },
+    {
+      "title": "مطلوب بائع معرض أثاث في جدة حي الأجاويد – خبرة وتصميم اسكتش أب",
+      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30928349/",
+      "source": "Mourjan Jeddah",
+      "published": "2027-01-02T08:01:06+00:00"
+    },
     {
       "title": "مطلوبة صانعة محتوى تسويقي سعودية (بالظهور والصوت) لتجربة 10 أيام قابلة للتمديد",
       "url": "https://mostaql.com/go/1302075",
@@ -757,6 +779,17 @@
       "published": "2026-12-31T00:11:42+00:00",
       "location": "Egypt · تاريخ الرصد من خريطة الوظائف",
       "observedOnly": true
+    },
+    {
+      "title": "Lighting Marketing & Sales Specialist",
+      "url": "https://sabbar.com/ar/jobs/c-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-r-lighting-marketing-sales-specialist/id-b100bfa2-0271-4e01-a171-1c71cd695d6a",
+      "source": "Sabbar",
+      "published": "2026-12-31T00:00:00+00:00",
+      "company": "Ideolux",
+      "location": "الرياض, SA",
+      "approximate": false,
+      "detailVerified": true,
+      "closed": false
     },
     {
       "title": "مطلوب مندوبو تسويق لأنظمة الأمن والسلامة بجدة – حي الربوة",
@@ -1263,7 +1296,12 @@
       "title": "مسؤول تسويق الكتروني",
       "url": "https://forasna.com/job/p/%D9%85%D8%B3%D8%A4%D9%88%D9%84-%D8%AA%D8%B3%D9%88%D9%8A%D9%82-%D8%A7%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D8%A7%D9%8A%D8%AC%D9%8A%D8%A8%D8%AA-%D9%84%D9%84%D9%87%D9%86%D8%AF%D8%B3%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9-452368",
       "source": "Forasna",
-      "published": "2026-12-28T16:00:26.622972+00:00"
+      "published": "2026-12-28T16:00:26.622972+00:00",
+      "company": "",
+      "location": "",
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "أخصائي تسويق إلكتروني في جدة – الأولوية للسعوديين",
@@ -4037,12 +4075,6 @@
       "closed": false
     },
     {
-      "title": "مجتمع تسويق وريادة أعمال في جدة – تبادل أفكار وخبرات",
-      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30751863/",
-      "source": "Mourjan Jeddah",
-      "published": "2026-12-24T16:39:20+00:00"
-    },
-    {
       "title": "Marketing Operations & Administrative Assistant",
       "url": "https://jobs.ashbyhq.com/Scale%20Army%20Careers/2add0a55-f128-4b33-b0cc-9dda1bf69465",
       "source": "Scale Army",
@@ -4178,7 +4210,12 @@
       "title": "مدير تسويق - marketing manager",
       "url": "https://forasna.com/job/p/%D9%85%D8%AF%D9%8A%D8%B1-%D8%AA%D8%B3%D9%88%D9%8A%D9%82-marketing-manager-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB%D8%A9-%D9%84%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D8%B1%D9%82%D9%8A%D8%A9-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-451958",
       "source": "Forasna",
-      "published": "2026-12-23T23:54:58.954849+00:00"
+      "published": "2026-12-23T23:54:58.954849+00:00",
+      "company": "",
+      "location": "",
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "Middle SEO Specialist | Partner Company",
@@ -4357,7 +4394,12 @@
       "title": "أخصائي التجارة الإلكترونية والمبيعات عبر المنصات - Senior E-Commerce Marketplaces Specialist",
       "url": "https://forasna.com/job/p/%D8%A3%D8%AE%D8%B5%D8%A7%D8%A6%D9%8A-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA-%D8%B9%D8%A8%D8%B1-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D8%A7%D8%AA-Senior-E-Commerce-Marketplaces-Specialist-EGY-4-PST-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9-451877",
       "source": "Forasna",
-      "published": "2026-12-23T02:20:46.136705+00:00"
+      "published": "2026-12-23T02:20:46.136705+00:00",
+      "company": "",
+      "location": "",
+      "approximate": true,
+      "detailVerified": false,
+      "closed": false
     },
     {
       "title": "Senior Director, Paid Social",
@@ -4956,36 +4998,6 @@
       "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30852269/",
       "source": "Mourjan Jeddah",
       "published": "2026-12-19T11:25:50+00:00"
-    },
-    {
-      "title": "تسويق منتجات العناية عن بعد للنساء في جدة – السليمانية",
-      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30429003/",
-      "source": "Mourjan Jeddah",
-      "published": "2026-12-19T11:12:12+00:00"
-    },
-    {
-      "title": "مسوق طبي ميداني في جدة – خبرة في التسويق الطبي",
-      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30852135/",
-      "source": "Mourjan Jeddah",
-      "published": "2026-12-19T11:06:25+00:00"
-    },
-    {
-      "title": "ClickHouse: Senior Lifecycle Marketing Manager",
-      "url": "https://weworkremotely.com/remote-jobs/clickhouse-senior-lifecycle-marketing-manager",
-      "source": "WWR Marketing",
-      "published": "2026-12-19T10:00:07+00:00"
-    },
-    {
-      "title": "تسويق منتجات عن بعد للسيدات داخل السعودية والإمارات",
-      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/29973576/",
-      "source": "Mourjan Jeddah",
-      "published": "2026-12-19T09:30:10+00:00"
-    },
-    {
-      "title": "مسوقات ميدانيات للعمل بجدة التحلية – عمولة فورية",
-      "url": "https://www.mourjan.com/sa/jeddah/sales-and-marketing/vacancies/30773200/",
-      "source": "Mourjan Jeddah",
-      "published": "2026-12-19T09:04:45+00:00"
     }
   ]
 }
